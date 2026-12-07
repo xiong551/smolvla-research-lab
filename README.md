@@ -8,7 +8,7 @@
 
 - [SmolVLA 架构与数据流](docs/architecture.md)：视觉语言部分、动作专家和动作生成过程。
 - [轻量化方法与论文代码](docs/research-methods.md)：方法梳理、实现出处和固定版本。
-- [本轮文献阅读](docs/literature-notes-20261207.md)：执行者交接、参数输出与运动门控。
+- [论文阅读与开源代码详情](docs/literature-notes-20261207.md)：八篇论文的方法、固定代码版本，以及与现有仿真/控制/数据链路的对应关系。
 - [F系列初测结果](docs/lightweight-results.md)：类别与成功率，重点为 F02、F08。
 - [传统控制融合研究](docs/control-integration.md)：仿真、自动规划、LQR/MPC与反馈执行。
 - [示范数据平台](docs/data-platform.md)：调用接口、监督标签与数据读取。

@@ -749,8 +749,8 @@
     },
     {
       "path": "docs/literature-notes-20261207.md",
-      "bytes": 5485,
-      "sha256": "ae7aec311657391f63829e2b0d14d3de070b4deea6e51ae4f49a33e086bd16ed"
+      "bytes": 9766,
+      "sha256": "c1a07df4343ced829484007f430fcabb3ed14085d982192d3674cdf9d4d5b994"
     },
     {
       "path": "docs/reproduction.md",
@@ -794,8 +794,8 @@
     },
     {
       "path": "evidence/literature_sources_20261207.json",
-      "bytes": 5706,
-      "sha256": "c7d2b6ace524bf59537795a5953f4cfb4dc6933c2b1ec88b97a117a73943688c"
+      "bytes": 7654,
+      "sha256": "066886f92d8d6cd4e46ee60515697143e9bf9191a680548d2be97fc6db5c4ff5"
     },
     {
       "path": "evidence/pilot_data.json",
@@ -814,8 +814,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1931,
-      "sha256": "f63c9552ac03170584afaadb5aaaf3cc85dc219f770ad3e85db7dbe0b25e9957"
+      "bytes": 2002,
+      "sha256": "ab78450d503df0b10f3e83658e21c27267e6b4797afccce058460508ad22ba85"
     },
     {
       "path": "simulation/tools/gpu_idle_guard.py",
