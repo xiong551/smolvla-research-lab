@@ -734,8 +734,8 @@
     },
     {
       "path": "docs/data-content.md",
-      "bytes": 2019,
-      "sha256": "d85332b9cb67e11162197a013c25de3e5122f4772f21d01813acd9a32a0c7fbb"
+      "bytes": 1989,
+      "sha256": "94bb16b3a5ee46893ab9b81de8cc461afebaa378e52df53eca8e88c303c6a83b"
     },
     {
       "path": "docs/data-platform.md",
@@ -744,8 +744,8 @@
     },
     {
       "path": "docs/lightweight-results.md",
-      "bytes": 928,
-      "sha256": "cb916d8e3e1ed0013e74a73669537f10c6685ef4e42be5d0e4d64c6cc3b6ef83"
+      "bytes": 912,
+      "sha256": "5680f27c65fa0aa639e610f068a882518481c44140eb452b7876194a517168a6"
     },
     {
       "path": "docs/literature-notes-20261207.md",
@@ -789,13 +789,13 @@
     },
     {
       "path": "evidence/lightweight_summary.json",
-      "bytes": 2288,
-      "sha256": "4ff453c3cb52529181789489fa60ba0f004803f41980bad435e4f22abff115d6"
+      "bytes": 2199,
+      "sha256": "e9f1a15e44687df5ed1fb3a9e00eaa99da665a0744ed1b05e5033e592fb18592"
     },
     {
       "path": "evidence/literature_sources_20261207.json",
-      "bytes": 7654,
-      "sha256": "066886f92d8d6cd4e46ee60515697143e9bf9191a680548d2be97fc6db5c4ff5"
+      "bytes": 7463,
+      "sha256": "79f40b52588bdc556d567ef8cd3fe0b45d238b7efc91234cacf9c00b6baf740b"
     },
     {
       "path": "evidence/pilot_data.json",
@@ -814,8 +814,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2002,
-      "sha256": "ab78450d503df0b10f3e83658e21c27267e6b4797afccce058460508ad22ba85"
+      "bytes": 1976,
+      "sha256": "1a6b3ede7e598ee2a8f9b554f3199acf1480646e710cc6b25ba13504ed8a4478"
     },
     {
       "path": "simulation/tools/gpu_idle_guard.py",
