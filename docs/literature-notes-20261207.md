@@ -1,6 +1,11 @@
 # 文献搜寻与阅读进展
 
-2026-12-07。本轮围绕三个问题阅读：谁来执行、怎样按场景选控制参数、怎样按运动状态安排视觉计算。
+2026-12-07。围绕模型与程序交接、参数输出、轨迹与反馈控制、视觉计算安排整理六篇论文。
+
+## 开源代码核对
+
+- **已核对论文对应实现**：STAGE、Realtime-VLA V2、VoxPoser、VLMPC、VLA-ADP。以下各项保留实际方法入口、固定提交和本次核对范围。
+- **论文方法已读，代码证据继续补齐**：APPLV。已查论文、作者主页及公开仓库线索，当前按本项目第二类材料归档。
 
 ## STAGE：模型与程序怎样交接
 
@@ -24,6 +29,26 @@
 
 论文按窗口运动量组织视觉预算；代码提供净位移与累计路程两种统计，并记录连续剪枝窗口。它属于“别人已经做了的”。本项目F08后续围绕运动统计、切换迟滞与连续窗口安排调优，视觉配置沿用已确认规格。
 
+## Realtime-VLA V2：轨迹时间优化与反馈执行
+
+[论文](https://arxiv.org/html/2603.26360)第3、4节介绍时序辨识、轨迹时间分配与跟踪。已核对[时间优化器](https://github.com/dexmal/realtime-vla-v2/blob/a36d02a7b241de1129af2048e749de58f95ead9c/server/optimizer.py)中的`TimeParameterizationMPC.solve_qp`和[执行器](https://github.com/dexmal/realtime-vla-v2/blob/a36d02a7b241de1129af2048e749de58f95ead9c/client/executor.py)中的跟踪与MPC入口。
+
+其时间优化使用OSQP求解，再对轨迹重采样；执行端根据反馈跟踪。按本项目分类列为“别人已经做了的”，本次实现核对范围为轨迹处理与执行模块。对本项目的参考是衔接模型动作块、连续轨迹和已有LQR/MPC反馈。
+
+## VoxPoser：从语言目标到空间代价与控制
+
+[论文](https://arxiv.org/html/2307.05973)第3节把语言与视觉信息转成三维价值图，再供规划和闭环执行使用。已核对[路径规划](https://github.com/huangwl18/VoxPoser/blob/e3a4c9e57b6ecb45f91e19c80510091c8cbbcbce/src/planners.py)中的`PathPlanner.optimize`，以及[控制器](https://github.com/huangwl18/VoxPoser/blob/e3a4c9e57b6ecb45f91e19c80510091c8cbbcbce/src/controllers.py)的`execute`和`random_shooting_MPC`。
+
+按本项目分类列为“别人已经做了的”。它属于语言模型、感知与传统规划的相邻框架，可帮助我们研究目标、避障要求和速度等信息怎样传给规划执行层。
+
+## VLMPC：视觉语言信息参与候选动作选择
+
+[论文](https://arxiv.org/html/2407.09829)第III节介绍条件动作采样、动作条件视频预测和代价评估。已核对固定提交`44898abdd01b6986fb9c29e2e4c5364ccf875bf2`的[规划与评分实现](https://github.com/PPjmchen/vlmpc/blob/44898abdd01b6986fb9c29e2e4c5364ccf875bf2/vlmpc.py)和[动作采样器](https://github.com/PPjmchen/vlmpc/blob/44898abdd01b6986fb9c29e2e4c5364ccf875bf2/sampler.py)。
+
+公开Language-Table示例提供候选动作采样、预测、目标/障碍评分与动作选择路径，按本项目分类列为“别人已经做了的”。它可参考于让视觉语义目标参与控制器的候选动作评价。
+
 ## 接回当前工作
 
-STAGE提供执行者交接参考，APPLV提供参数输出与监督参考，VLA-ADP提供计算时机参考。现有仿真、执行反馈和数据接口分别承接这三层研究；本轮结果为文献与实现阅读记录。
+STAGE对应执行交接，APPLV对应参数输出，Realtime-VLA V2对应轨迹与反馈衔接，VoxPoser和VLMPC对应空间目标与代价设计，VLA-ADP对应视觉计算安排。现有仿真、控制与数据接口为这些方向提供接入基础。
+
+[结构化来源记录](../evidence/literature_sources_20261207.json)保存章节、代码版本和摘要信息。

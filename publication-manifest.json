@@ -749,8 +749,8 @@
     },
     {
       "path": "docs/literature-notes-20261207.md",
-      "bytes": 2813,
-      "sha256": "b58649f0e713249fb697a48740c901869f2d315710078710896040df89e93e3d"
+      "bytes": 5485,
+      "sha256": "ae7aec311657391f63829e2b0d14d3de070b4deea6e51ae4f49a33e086bd16ed"
     },
     {
       "path": "docs/reproduction.md",
@@ -794,8 +794,8 @@
     },
     {
       "path": "evidence/literature_sources_20261207.json",
-      "bytes": 2700,
-      "sha256": "7a955e2a0c0db4e12abd7158d95c9f3c21cfc245202362f5185826566339d433"
+      "bytes": 5706,
+      "sha256": "c7d2b6ace524bf59537795a5953f4cfb4dc6933c2b1ec88b97a117a73943688c"
     },
     {
       "path": "evidence/pilot_data.json",
