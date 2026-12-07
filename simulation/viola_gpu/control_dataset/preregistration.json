@@ -1,0 +1,23 @@
+{
+  "user_date": "2026-12-07 America/Phoenix",
+  "scope": "Build pre-training simulator/data pipeline; no model training and no real robot",
+  "confirmed": ["reuse the measured scene and frozen automatic three-stage LQR", "unified control command interface", "automatic demonstrations and labels", "data checks and layout/episode split", "structured data; no charts"],
+  "controller_parameters_changed": false,
+  "jitter_xy_half_range_m": 0.003,
+  "new_live_cases": [
+    {"seed": 2026120741, "split": "train"},
+    {"seed": 2026120742, "split": "validation"}
+  ],
+  "replay_only": [
+    {"source": "results/staged_control_20261207_development_v9", "split": "train"},
+    {"source": "results/staged_control_20261207_frozen_validation_v2/lqr_position_2026120731", "split": "validation"},
+    {"source": "results/staged_control_20261207_frozen_validation_v2/lqr_position_2026120732", "split": "test"},
+    {"source": "results/staged_control_20261207_frozen_validation_v2/lqr_position_2026120733", "split": "test"}
+  ],
+  "negative_audit_only": ["results/staged_control_20261207_frozen_validation_v2/nominal_ablation"],
+  "rule": "Look up complete seed/controller keys first, reuse both successes and failures; do not tune from these cases or rerun completed keys. Failed commands are not positive expert labels.",
+  "model_inputs": ["RGB image without overlays", "six measured joint angles", "two finger positions", "task instruction", "previous controller result"],
+  "teacher_only": ["cube ground-truth position/orientation", "tray geometry", "known-state planning", "contact/proof-lift success adjudication"],
+  "labels": ["discrete control ID", "requested TCP position and quaternion in robot_base", "target reference", "goal-valid mask"],
+  "boundaries": ["pilot data for interface verification, not sufficient evidence of training coverage", "fixed scene/camera and only millimetre position changes", "single fixed grasp-transfer-place sequence allows sequence shortcuts", "no VLA fallback or automatic recovery expert demonstrated", "real robot and language-vocabulary token generation remain separate work"]
+}

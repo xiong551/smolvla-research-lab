@@ -1,0 +1,142 @@
+{
+  "status": "expanded_demonstrations_complete",
+  "version": "viola-control-dataset-expanded-v1",
+  "source_plan_sha256": "0b1b06ec5b894879dc6c04a0f3b3046eeafb7f4afb99c93d8e3b9f650019be1e",
+  "physics_episodes_replayed_not_rerun": 29,
+  "new_physics_episodes_during_export": 0,
+  "source_complete_episodes": 29,
+  "positive_samples": 73,
+  "negative_or_audit_samples": 21,
+  "quarantined_identical_inputs": 0,
+  "samples_by_split": {
+    "train": 45,
+    "validation": 17,
+    "test": 11
+  },
+  "labels_by_token": {
+    "<GRASP>": 16,
+    "<TRANSFER>": 16,
+    "<PLACE>": 16,
+    "<STOP>": 25
+  },
+  "maximum_saved_observation_error": 0.0,
+  "maximum_render_assignment_error": 0.0,
+  "render_wall_seconds": 4.837727511301637,
+  "physical_gpu": 1,
+  "image_shape": [
+    480,
+    640,
+    3
+  ],
+  "image_contains": "raw RGB camera; no overlays or phase/status labels",
+  "state_layout": [
+    "q1_rad",
+    "q2_rad",
+    "q3_rad",
+    "q4_rad",
+    "q5_rad",
+    "q6_rad",
+    "left_finger_m",
+    "right_finger_m"
+  ],
+  "goal_frame": "robot_base",
+  "world_to_base_translation_m": [
+    0.0,
+    0.0,
+    -0.72
+  ],
+  "labels_are_requested_reference_not_eventual_actual_pose": true,
+  "split_rule": "preregistered whole episodes; shared exact initial layout forbidden across splits; not random frames",
+  "model_training_started": false,
+  "real_robot_connected": false,
+  "limitations": [
+    "known-state teacher, not VLA inference",
+    "fixed tray/camera/blue cube task",
+    "22 explicitly assigned new scenarios, not a broad generalization benchmark",
+    "only successful whole tasks supply positive action supervision",
+    "failed tasks supply audit data and valid terminal halt samples where available",
+    "no automatic recovery expert or new target-task instruction",
+    "sequential task structure still permits shortcuts; no model trained"
+  ],
+  "not_native_unmodified_lerobot_action_dataset": true,
+  "new_scenario_plan_sha256": "41785473e8e9bbf8e19df4f4dbff81a0f21742aedee69b7c11aff5ba5ea3adff",
+  "whole_task_failed_action_samples_demoted": 10,
+  "curation": "non-STOP action labels come only from successful complete tasks; failed action attempts remain audit-only",
+  "new_scenarios": 22,
+  "new_scenario_successes": 11,
+  "new_scenario_failures": 11,
+  "new_scenario_samples": 52,
+  "new_scenario_samples_by_split": {
+    "train": 40,
+    "validation": 9,
+    "test": 3
+  },
+  "new_successful_tasks_by_split": {
+    "train": 9,
+    "validation": 2
+  },
+  "cube_requested_xy_range_m": [
+    [
+      0.2175,
+      0.2625
+    ],
+    [
+      0.03,
+      0.0675
+    ]
+  ],
+  "cube_requested_yaw_range_deg": [
+    -22.0,
+    22.0
+  ],
+  "initial_arm_posture_varied": true,
+  "cameras_and_tray_unchanged": true,
+  "physical_gpus_used_for_collection": [
+    0,
+    1
+  ],
+  "physical_gpu_for_rendering": 1,
+  "historical_cases_replayed_without_physics": 7,
+  "previous_pilot_preserved": "results/control_dataset_20261207_pilot_v1",
+  "new_successful_scenario_coverage_by_split": {
+    "train": {
+      "successful_tasks": 9,
+      "xy_range_m": [
+        [
+          0.225,
+          0.24
+        ],
+        [
+          0.03,
+          0.06
+        ]
+      ],
+      "cube_yaw_range_deg": [
+        -15.0,
+        15.0
+      ]
+    },
+    "validation": {
+      "successful_tasks": 2,
+      "xy_range_m": [
+        [
+          0.24,
+          0.2475
+        ],
+        [
+          0.0425,
+          0.0525
+        ]
+      ],
+      "cube_yaw_range_deg": [
+        0.0,
+        8.0
+      ]
+    },
+    "test": {
+      "successful_tasks": 0,
+      "xy_range_m": null,
+      "cube_yaw_range_deg": null
+    }
+  }
+}

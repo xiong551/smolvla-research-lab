@@ -1,0 +1,70 @@
+{
+  "mode": "official_urdf_range_nominal",
+  "verified": false,
+  "user_selected_for_simulation_prototype": true,
+  "source": "Pinned official Viola joint limits plus official driver's normalized motor ranges",
+  "robot_repository": "https://github.com/Seeed-Projects/fashionstar-starai-arm-ros2",
+  "robot_commit": "be498c0034f30bfbe1ceacafeb773ffd95309a69",
+  "urdf_sha256": "23d542e57b37deb521931683260f1bf5a6dcab1b37774d56a26d79afaf9e14bf",
+  "normalization_source": "https://github.com/servodevelop/fashionstar-lerobot-robot-viola/blob/main/lerobot_robot_viola/starai_viola.py",
+  "channels": [
+    {
+      "name": "Motor_0.pos",
+      "sim_joint": "joint1",
+      "scale_rad_per_unit": 0.0227,
+      "offset_rad": 0.0,
+      "official_lower_rad": -2.27,
+      "official_upper_rad": 2.27
+    },
+    {
+      "name": "Motor_1.pos",
+      "sim_joint": "joint2",
+      "scale_rad_per_unit": 0.015700000000000002,
+      "offset_rad": 0.0,
+      "official_lower_rad": -1.57,
+      "official_upper_rad": 1.57
+    },
+    {
+      "name": "Motor_2.pos",
+      "sim_joint": "joint3",
+      "scale_rad_per_unit": 0.015700000000000002,
+      "offset_rad": 0.0,
+      "official_lower_rad": -1.57,
+      "official_upper_rad": 1.57
+    },
+    {
+      "name": "Motor_3.pos",
+      "sim_joint": "joint4",
+      "scale_rad_per_unit": 0.0227,
+      "offset_rad": 0.0,
+      "official_lower_rad": -2.27,
+      "official_upper_rad": 2.27
+    },
+    {
+      "name": "Motor_4.pos",
+      "sim_joint": "joint5",
+      "scale_rad_per_unit": 0.015700000000000002,
+      "offset_rad": 0.0,
+      "official_lower_rad": -1.57,
+      "official_upper_rad": 1.57
+    },
+    {
+      "name": "Motor_5.pos",
+      "sim_joint": "joint6",
+      "scale_rad_per_unit": 0.0227,
+      "offset_rad": 0.0,
+      "official_lower_rad": -2.27,
+      "official_upper_rad": 2.27
+    }
+  ],
+  "gripper_normalized_closed": 0.0,
+  "gripper_normalized_open": 100.0,
+  "mapping_rule": "Map -100..100 linearly to each official URDF joint range; inverse mapping supplies observation.state",
+  "assumptions": [
+    "Motor_0..5 correspond to joint1..6, with the same positive direction.",
+    "Collected motor normalization spans the nominal URDF limits; midpoint is nominal zero.",
+    "Gripper 0 is closed and 100 is open; this is a prototype polarity assumption.",
+    "This is a generated nominal mapping, not a factory calibration file or measured collection-time calibration."
+  ],
+  "evaluation_scope": "Original experiment-one checkpoint controlling the prototype only; no real-robot accuracy claim"
+}

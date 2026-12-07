@@ -1,0 +1,3091 @@
+{
+  "status": "publication_snapshot",
+  "target_repository": "https://github.com/xiong551/smolvla-research-lab",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 98,
+      "sha256": "d10f54481e0688b91e0b16c72d43ff8b766c94082d04a69e04da9f0d2e216e26"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 169,
+      "sha256": "fed04b3eee15ba186a4fc2a9829a62c50a73248b656072e57ba361ca56f5027b"
+    },
+    {
+      "path": "data/expanded/audit/command_outcomes.jsonl",
+      "bytes": 255552,
+      "sha256": "b7645369751f26a931705f001d38caea054f9d797771082fc23b3a27b46fa647"
+    },
+    {
+      "path": "data/expanded/audit/negative_commands.jsonl",
+      "bytes": 35413,
+      "sha256": "a38d501da63e5e759ded1f87a9ec7b63676e7bd0f697dedc31741b66b6581439"
+    },
+    {
+      "path": "data/expanded/audit/planning_failures.jsonl",
+      "bytes": 29771,
+      "sha256": "1f8eba91d9b50436303ccc2dcf0172f8981ce447bcebb93b65a3cf6a9cfde502"
+    },
+    {
+      "path": "data/expanded/audit/quarantine.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/expanded/images/005879f8a011ceb720bac39b.png",
+      "bytes": 19570,
+      "sha256": "f954f8fa006c9f727a7ba6b8d8292bba1023d69f75f9f10349f5eee5bfdfbc13"
+    },
+    {
+      "path": "data/expanded/images/01b255cc59fb57ae098a828b.png",
+      "bytes": 19654,
+      "sha256": "8089d889892e2373a430fa70e212e7213d7c3ca6ba36f95da6f0208c0d041752"
+    },
+    {
+      "path": "data/expanded/images/01f452208c27966d3d244c28.png",
+      "bytes": 16980,
+      "sha256": "d2f4c5e07db5d3ebc73a15a104fe26a36e6ff8b2e66a1bbfe268d91a19b587d0"
+    },
+    {
+      "path": "data/expanded/images/04c15b72f01e32d2f4e5efb1.png",
+      "bytes": 17462,
+      "sha256": "bbe561b9f9cc4dfeafce8b1286e38515ef453674d14371eaa5b3125504df2590"
+    },
+    {
+      "path": "data/expanded/images/0b218e4df4a812884257e3dd.png",
+      "bytes": 17119,
+      "sha256": "903876a949e27189f432b2470f5fafaacb0811d2587ec0e31ac72af873ea44d7"
+    },
+    {
+      "path": "data/expanded/images/0bdfa9f2deefadb00c49561c.png",
+      "bytes": 16843,
+      "sha256": "d915eb3dd9888c53c3eb9066a571a332c87eadf6c9da828d937a70407a19b8d0"
+    },
+    {
+      "path": "data/expanded/images/0e01d6a1d00a1f9ef8980fd4.png",
+      "bytes": 18146,
+      "sha256": "dea57ac1eb881ce99dc9032b46caa8d5c5af3ff0ca4b400bd88d85ba9e384fec"
+    },
+    {
+      "path": "data/expanded/images/12eb0d556d5438c53fce9342.png",
+      "bytes": 19093,
+      "sha256": "7c380c41f4d4584b2a5ebc24e3ef037565e68a82d6a2c965687021e0d747761a"
+    },
+    {
+      "path": "data/expanded/images/133d1046d624b5849ea58307.png",
+      "bytes": 16677,
+      "sha256": "ea95c29c60ffdfb609ed77cdf9cd8567fadc0b37c439efa1016c4bfc838b57b9"
+    },
+    {
+      "path": "data/expanded/images/16e58a4ac9e93e6cec149151.png",
+      "bytes": 19246,
+      "sha256": "671a67626a30cbd97efb9115046eb530fd44aa43d148ea5bb931da09b40c75b5"
+    },
+    {
+      "path": "data/expanded/images/18b28ab6e6eda72850552f79.png",
+      "bytes": 17184,
+      "sha256": "10af022171c7e7608498bba1191287648fbc565148eaaaa0fe4df6c00705259d"
+    },
+    {
+      "path": "data/expanded/images/1c18201fcfc805c9116cdd9d.png",
+      "bytes": 20446,
+      "sha256": "39956d69bc0a469cf41a9fd5fb0e26141f879e046020bfa7c842497ea1106e86"
+    },
+    {
+      "path": "data/expanded/images/2867c304eafb27669454371b.png",
+      "bytes": 16799,
+      "sha256": "ccb7a9740b643697cbadeb361f26df098d11f4a25446372a633aaca2a0d6dc93"
+    },
+    {
+      "path": "data/expanded/images/28e602020fe7684c3bf61943.png",
+      "bytes": 19306,
+      "sha256": "aa06d691882d8d70356219e85fe31a0fe24d17cf809ad5fb2936535ff93b59d5"
+    },
+    {
+      "path": "data/expanded/images/2c8d62c31a486ecd51c5254f.png",
+      "bytes": 17189,
+      "sha256": "5a8f3e7297f41c3bb145dbed33fd87222b88a1f374ba1e04d86522811643dbe4"
+    },
+    {
+      "path": "data/expanded/images/30152d2cc7cce057765b1db0.png",
+      "bytes": 17314,
+      "sha256": "3b041ab0b2160e526701ce5d850ff9c2e5315f28167ca95a6fecff468c8d1943"
+    },
+    {
+      "path": "data/expanded/images/30684f7e2fd4ef793190311b.png",
+      "bytes": 16784,
+      "sha256": "c68f5120f98543a8f1d74aebd80435f565709b53eb90aba4f3b3fa303d1dd984"
+    },
+    {
+      "path": "data/expanded/images/3195db7bbfaff918e72689df.png",
+      "bytes": 17553,
+      "sha256": "40cf48133eb4b7c5663b7ceb42e8360b2c833b7f5df6d65822eb9be7a06ad9f4"
+    },
+    {
+      "path": "data/expanded/images/33d3d71f9657efe22584ca8d.png",
+      "bytes": 16848,
+      "sha256": "c03abc6391d7574ea180d3510258cc23d1625b149f0714a88cdc86769305eeb2"
+    },
+    {
+      "path": "data/expanded/images/343a91e8f8bc470dc2768eaf.png",
+      "bytes": 17017,
+      "sha256": "e765e05cccf1eaa5e634168cafab46c591f70e13644055c107352f69fd8434b4"
+    },
+    {
+      "path": "data/expanded/images/36e3a417eb2f842eb6eafe9d.png",
+      "bytes": 17279,
+      "sha256": "a20af1e4f17ab7363ca83d90001ca81794a6505effdd29d5ab50987bc04a038a"
+    },
+    {
+      "path": "data/expanded/images/382435080584dab96e87cf03.png",
+      "bytes": 18189,
+      "sha256": "a08cbcb9bc99c7ad92cd5c1914f7d9ab13c0dadebdec56cd6abc7a22147ec19d"
+    },
+    {
+      "path": "data/expanded/images/3fc34372252039194145074c.png",
+      "bytes": 16998,
+      "sha256": "417ceffa49a3271ddc95b96e93df9fb0dcd66a694d86ed6e0764b5ca82e52e5e"
+    },
+    {
+      "path": "data/expanded/images/43f58c4f67dc4801e47446b8.png",
+      "bytes": 18138,
+      "sha256": "2110a942c76e3074066511e3980252c038af0a0a7ac5036a838ee9a41ab97f3b"
+    },
+    {
+      "path": "data/expanded/images/4596352d3379bf8fecf74d14.png",
+      "bytes": 16952,
+      "sha256": "7bbca79633755f5f82225de18bbf4910eef09b792a8658f77ee482b20dbe120e"
+    },
+    {
+      "path": "data/expanded/images/4d436f9abe50fe998643c58e.png",
+      "bytes": 19891,
+      "sha256": "b222c45fbd2139e194866520b0926f79ecb13e394f22b8a1c91f3186aaa73456"
+    },
+    {
+      "path": "data/expanded/images/4f7386813f28652c61b5cef1.png",
+      "bytes": 19193,
+      "sha256": "32cbd6c6f50b1987fd5ec70990bed27853c90e73f13243e645014f7f745c4771"
+    },
+    {
+      "path": "data/expanded/images/52231449d62d03278545fc68.png",
+      "bytes": 16743,
+      "sha256": "276e987a9b5e15928390d626bd37815276ca9f5dc5ebbf422472b745cef890e6"
+    },
+    {
+      "path": "data/expanded/images/523af51762f3e7ab3e233869.png",
+      "bytes": 16114,
+      "sha256": "df090a804e8b9697c45b9eafd820eb3e50530262880de8d6ed04eb930cee628b"
+    },
+    {
+      "path": "data/expanded/images/541521a4948fcec8762057a9.png",
+      "bytes": 17342,
+      "sha256": "69e3eaee4f919832df8ec867aa5ba781c4d3aee53c2a92c81b8fd4dc5251f12d"
+    },
+    {
+      "path": "data/expanded/images/57d740b825b96a39fba9630b.png",
+      "bytes": 16829,
+      "sha256": "5d01dd33533802748b169ee68fbfe6735cb65499140e7eb0320121726cb969ca"
+    },
+    {
+      "path": "data/expanded/images/5a32144bc9a41a7baffec4cb.png",
+      "bytes": 17452,
+      "sha256": "9a50e7e20f1cf6bbf912f473fb3efe2350edfad0e0b84eb8e333ed7256a24b39"
+    },
+    {
+      "path": "data/expanded/images/5fe1b85bd328990eebc34f25.png",
+      "bytes": 17168,
+      "sha256": "010d3df5e2e5d802b615a2b1809b7f5ff0c393d21a789ec3167f57b81243926c"
+    },
+    {
+      "path": "data/expanded/images/685dbf2975ba7b806b9ee642.png",
+      "bytes": 16827,
+      "sha256": "fa6b0d79e31b3004d876f47e5a0d0d8f5eef7e902a590ccc0d6742df1651a8d2"
+    },
+    {
+      "path": "data/expanded/images/69615bce64567df42c03894c.png",
+      "bytes": 20388,
+      "sha256": "aaedc747d26ca5e6c45ea53cbddc5636960d580cb68c71f7d17104dc21a93bc3"
+    },
+    {
+      "path": "data/expanded/images/69c4efda96350e3818802ad3.png",
+      "bytes": 18154,
+      "sha256": "0d64b2b366bcba39b037cea1c417ee0f9d80dcbd3642baa7e1bdfa03a6bb2781"
+    },
+    {
+      "path": "data/expanded/images/6ad968d96c6c44bdc33623a8.png",
+      "bytes": 17975,
+      "sha256": "2918d346980843f1af97815f30201a498a55d9d1e44c2b9a8c767845c245699b"
+    },
+    {
+      "path": "data/expanded/images/6e4202f282a394f6b2511b74.png",
+      "bytes": 19328,
+      "sha256": "610234461cd3dbed687988864b1ae8499ea5cd4e21ef09638448a84c7a1780ef"
+    },
+    {
+      "path": "data/expanded/images/713aecd0dc417f8f25a36e90.png",
+      "bytes": 18253,
+      "sha256": "edc7ddaa35f84fada18f3a61ba40f79164c0fa087365a335ac064c53f1c2f3a8"
+    },
+    {
+      "path": "data/expanded/images/71dc8f2c6228a0cc0e7ac1f4.png",
+      "bytes": 18335,
+      "sha256": "4bd6aaf4d6cefd32bb75892ca158520a2f15893285c5201fd8a1f322444b48d0"
+    },
+    {
+      "path": "data/expanded/images/7390591a6ab039398ab7aff1.png",
+      "bytes": 20628,
+      "sha256": "747f612286f57941a6b1b2d2c3fb167807f5a69792bd31980d7b94ad6428ce95"
+    },
+    {
+      "path": "data/expanded/images/739a176871e5a526d14ac9a8.png",
+      "bytes": 19982,
+      "sha256": "db997ec1284cab14172230ec815e7d609336144ef31e78dfc0ee568c514ef433"
+    },
+    {
+      "path": "data/expanded/images/75f228a5637fc0be893bacf1.png",
+      "bytes": 19036,
+      "sha256": "b95527a7188d1fb21013e72ab4f32b41930d4c8834e592690b2766eac7d86c5f"
+    },
+    {
+      "path": "data/expanded/images/7a3fbb7027a5c90dd5d656f8.png",
+      "bytes": 19276,
+      "sha256": "4ac717cecaa7d64d62e2cd1482957c0b2a6fd91b5dd14f489d2f36cd15cf80e7"
+    },
+    {
+      "path": "data/expanded/images/7d6d9c9e69d196162777447e.png",
+      "bytes": 17034,
+      "sha256": "64e39c40cb112e7799279e3c81ead913bf1386802145a3b269b28c71db1104a9"
+    },
+    {
+      "path": "data/expanded/images/8388d23ec84398a38a3c9810.png",
+      "bytes": 17428,
+      "sha256": "b7462bae89e681ba5bfbadbfca236c3dcb2ee0d22c58e1b1682c8379a384e67b"
+    },
+    {
+      "path": "data/expanded/images/8c5752396e8b5202d4a7822a.png",
+      "bytes": 21047,
+      "sha256": "890974feaed406413301cf8942f1da0a53fe6fd021dd0e160990a0d5241b0d1a"
+    },
+    {
+      "path": "data/expanded/images/8ebda376ff38bd784d563f67.png",
+      "bytes": 19560,
+      "sha256": "d1b8754de550f3c3cca6271fe1e440c1a667a10cc7ec6b4fafd61c172fbdaac6"
+    },
+    {
+      "path": "data/expanded/images/8ecda56cb89eb920fca04e1a.png",
+      "bytes": 17077,
+      "sha256": "d11ed06d8f1e840f3633f50bd206420d62e62db9abcc344c88886c413e4d79b4"
+    },
+    {
+      "path": "data/expanded/images/91694243bdef0bd5011a022a.png",
+      "bytes": 18100,
+      "sha256": "1a50ee0de57d2628b4b7b5daab78d54cfc32c4c4ea181b50eeb365882f98a4ab"
+    },
+    {
+      "path": "data/expanded/images/947b744798c37c047653aae6.png",
+      "bytes": 17290,
+      "sha256": "e2545e7bddb78c000616700cae87ea970b4c37ca158b245e7cc98ed63071e797"
+    },
+    {
+      "path": "data/expanded/images/96ab9688d891eaddaf6c34c4.png",
+      "bytes": 19095,
+      "sha256": "5e9022265a5b606aa750fc99a33a8a8b086cb384c6cb2e986b5afcb7f22d8f6d"
+    },
+    {
+      "path": "data/expanded/images/96b3035e790686ddb5f271c6.png",
+      "bytes": 17454,
+      "sha256": "1d796cb8d23c6a9a8a1ff233394d55d4a59ed9138e4ddd9b6871d4e86b5982b0"
+    },
+    {
+      "path": "data/expanded/images/99c5afcf92d868c093512f01.png",
+      "bytes": 16626,
+      "sha256": "dc2e24a8c2ffb8754a2df2dfba706b8a2347752a73193a69a92a445d5cd99190"
+    },
+    {
+      "path": "data/expanded/images/9c7a961d3375e27418c4b94c.png",
+      "bytes": 18200,
+      "sha256": "45c518fca53065186fa538095e5e755caff3a8d53f7a7b6c20ea49ff30f4512d"
+    },
+    {
+      "path": "data/expanded/images/9cd4cd8158ecf2c476251dbc.png",
+      "bytes": 16721,
+      "sha256": "8320edd8bbced5a698bc5b9de5dea0aac1157d62bdcc6e1f4995b95dcf402340"
+    },
+    {
+      "path": "data/expanded/images/9d646925e512af9490843b64.png",
+      "bytes": 17033,
+      "sha256": "fab974a64cb976518cc39237dfce51ab96a1742723ba134ce939fc615f7b5cb5"
+    },
+    {
+      "path": "data/expanded/images/9e789b33968808a0d4ad9613.png",
+      "bytes": 16761,
+      "sha256": "17c740e1fba0b53ddb5ce51dd0a01d8ea5c32e7e9a95c2638f32378253c0a3e0"
+    },
+    {
+      "path": "data/expanded/images/a28258d633df2fc914dade5f.png",
+      "bytes": 16734,
+      "sha256": "94c7684e4c76a4ef8781e610609b4746ddef3988282fc704e6408379154169ae"
+    },
+    {
+      "path": "data/expanded/images/a5da01cf6c82f8d2590998f9.png",
+      "bytes": 19964,
+      "sha256": "9b4398f24951e668286b1a3f540d2ddda585129e1ee84fa5cd3ab873752cd408"
+    },
+    {
+      "path": "data/expanded/images/a634dc648cf1df3ab3c23fa2.png",
+      "bytes": 19048,
+      "sha256": "63b28dbfa71f20b58e45fb03f95d224d4ca13e4859072a76df9ff12bffd38b48"
+    },
+    {
+      "path": "data/expanded/images/a75cbf0f73490f1276e24e18.png",
+      "bytes": 17536,
+      "sha256": "35b0c336f787c9f0641bbeb051d08abd543126cb028da6e90fd74f18d5bf35b4"
+    },
+    {
+      "path": "data/expanded/images/ac7cfcd0d994fd0256f3eec7.png",
+      "bytes": 20885,
+      "sha256": "8157ac2f77c0904007f81d6539176a2f249fb6b5837eb8bfc971d397c2d591c5"
+    },
+    {
+      "path": "data/expanded/images/ad943a475cfaa87cf64e8ed5.png",
+      "bytes": 16718,
+      "sha256": "61210bef976073227618b6947163d2852ec4375c050d73a4f9599dacaf758f82"
+    },
+    {
+      "path": "data/expanded/images/aff01cc2557d8922251c506c.png",
+      "bytes": 17161,
+      "sha256": "ba5c284524a05f7bffdd20e5a9989d16f729b28569d0b06588801d614401f291"
+    },
+    {
+      "path": "data/expanded/images/b250ae219fa5dae5762a8810.png",
+      "bytes": 19492,
+      "sha256": "cf97513c60a7d38d3e4c2c556f6c289939c8e6e13aa9d0023c263db9a5cacb8e"
+    },
+    {
+      "path": "data/expanded/images/b498d6ad4821b9cac9d39c88.png",
+      "bytes": 16843,
+      "sha256": "d915eb3dd9888c53c3eb9066a571a332c87eadf6c9da828d937a70407a19b8d0"
+    },
+    {
+      "path": "data/expanded/images/b4c8d17f91c1568ec126b257.png",
+      "bytes": 17407,
+      "sha256": "b5d3fb3d9b72f7d18729bedab14c6491b5e7769ea9be3cc7dfddc25b69ff20ed"
+    },
+    {
+      "path": "data/expanded/images/b81f793552bd65059a2f1856.png",
+      "bytes": 18374,
+      "sha256": "ecd4c2dab2ba0a42bb9fd3c1188ec7eb364d1eb3a33be27d06e057d992bffc43"
+    },
+    {
+      "path": "data/expanded/images/b83da8c5441768904aecf2a3.png",
+      "bytes": 20159,
+      "sha256": "9c742eb1d87507ac0c15b458187fdc994f4cb029731dc71ceb1bae7840d39b29"
+    },
+    {
+      "path": "data/expanded/images/bc173605a893d4aadaa25ebb.png",
+      "bytes": 20459,
+      "sha256": "c74c0a9a47c482e98d622c466aaab76a15d776f6c1bb80544cd00448f057e2d6"
+    },
+    {
+      "path": "data/expanded/images/bc64b97f41248c87c3d7abb0.png",
+      "bytes": 17147,
+      "sha256": "2d426b3b65125159ce2e34e8693a9d3a636f0fb64902dba7e598341023df6b5f"
+    },
+    {
+      "path": "data/expanded/images/bef3793abc2c6c56bccd4803.png",
+      "bytes": 20485,
+      "sha256": "3b1629cf7f48f101c857e225e71bf066a16b9fa8a33745c3b9533c2dc88f6f96"
+    },
+    {
+      "path": "data/expanded/images/c51d1d4961c1b3b383424ad3.png",
+      "bytes": 17293,
+      "sha256": "5f5a1f7489c8d74caa5d43f8f5955adc777b365a9df6585c07ef3d679ea150cd"
+    },
+    {
+      "path": "data/expanded/images/c5cef151761cf5ae871b4086.png",
+      "bytes": 17020,
+      "sha256": "a4a6a5177e69b45f804cc935fc3615f7c018626b5532e0ad2a359137a3167822"
+    },
+    {
+      "path": "data/expanded/images/c5e485a4adf39128ff9d2dcb.png",
+      "bytes": 18293,
+      "sha256": "0fdda9496182686ebc11ebc5ffa6521b4b13b6d9db3a225870f9725731d7ae39"
+    },
+    {
+      "path": "data/expanded/images/c717d10d25ce7dfeefe0f4b4.png",
+      "bytes": 17176,
+      "sha256": "9ecfff6859984b3d44c2dd016e13a06687f55327ba6b9443abf515d5bcbaf7f2"
+    },
+    {
+      "path": "data/expanded/images/ca7a2812542c9e07feb826b5.png",
+      "bytes": 17136,
+      "sha256": "831313e7b665cbc8a9c09c6ff43323d8cf3c586ceb4f722f180e810614154be1"
+    },
+    {
+      "path": "data/expanded/images/cb29f573ffef1b535bf8863b.png",
+      "bytes": 17192,
+      "sha256": "cda549d5ab0d2d320fc3daaab05b7179b42c495e569fd298f64e12b51d1a8c41"
+    },
+    {
+      "path": "data/expanded/images/d524700b27acabd3ca5f4b0a.png",
+      "bytes": 20065,
+      "sha256": "4dfcd44406738abcf29b102edd808bdef07ad5f10d113c28c772d7f735902255"
+    },
+    {
+      "path": "data/expanded/images/d547de369447df3c32381df1.png",
+      "bytes": 16691,
+      "sha256": "24b2b57aaf8d210b840a1e03fe83b73335cd7fb3cc277b93b12663a1f438b601"
+    },
+    {
+      "path": "data/expanded/images/da571023c536148095a2bfd3.png",
+      "bytes": 20141,
+      "sha256": "2799434512b76a96489901aebebc75595bcce3aca06ddcf6f2777a8bcdb8e6f0"
+    },
+    {
+      "path": "data/expanded/images/db8f2b61f0054478e30900eb.png",
+      "bytes": 20716,
+      "sha256": "4c00300ccf6b93d0e53d038f0d3bdbd97eb6ea56450b05c8d165ebbeef365a4f"
+    },
+    {
+      "path": "data/expanded/images/dea62b2e6c1666f854728f33.png",
+      "bytes": 16886,
+      "sha256": "74d65b34b37ec6455d3f6d73b5b20c2f267c052b052afaf387d48dfb0b6f87fb"
+    },
+    {
+      "path": "data/expanded/images/dfa71d6ed6d75e51472a9444.png",
+      "bytes": 16920,
+      "sha256": "2caadb8980db389a5a97709296a0905d1a83c3c8674f90ef81f1072768961158"
+    },
+    {
+      "path": "data/expanded/images/e01b86a22b498bcad60f8e21.png",
+      "bytes": 19808,
+      "sha256": "0e3299fb87a48a4d0df688ab6453d09af48ada7e92e5965e3e6fbc9cd001af8e"
+    },
+    {
+      "path": "data/expanded/images/e3a604a2e04f9da0ee814458.png",
+      "bytes": 19693,
+      "sha256": "681ad82fb35b757faee937f31654f4f2807fbc96856e4c78cd2042a055e47765"
+    },
+    {
+      "path": "data/expanded/images/e4b56926a2ecc8f0aac4e678.png",
+      "bytes": 17183,
+      "sha256": "c7e64897fda3db7854c8c3956b9766bdd2f443ccc6838fa4f90b05d1b3e3eb7d"
+    },
+    {
+      "path": "data/expanded/images/ec1532e36cd0604ab852b755.png",
+      "bytes": 18285,
+      "sha256": "2b082d9ec81d12e22ce06e6016aef8972a57359b0bf2a1e5662b938cbd0d33db"
+    },
+    {
+      "path": "data/expanded/images/ee7c6e06309a34177f0e025b.png",
+      "bytes": 18791,
+      "sha256": "8c539f2143b1fd1b4de9b01c3b8571382d7b13fdfdab0fe8b1b9eec3f08eb51d"
+    },
+    {
+      "path": "data/expanded/images/ef66a437ecbe2d28dcb7719a.png",
+      "bytes": 17047,
+      "sha256": "9641635ea7b65f915a61f4069ae7170eb4144ebbf46e8c484286c053d077417e"
+    },
+    {
+      "path": "data/expanded/images/f04e43c7ec220abe81af7ff9.png",
+      "bytes": 16986,
+      "sha256": "2f8f20ed8ce9ec96d33c86cec271761867784d0804888720623da06b4b85fc7b"
+    },
+    {
+      "path": "data/expanded/images/fc15299e59b24589d54d00fb.png",
+      "bytes": 19829,
+      "sha256": "8211d4430aa5d89503161a89cd9a21ba1f684856f96a43cdbdf0d4c33e84d720"
+    },
+    {
+      "path": "data/expanded/images/fe1fdb3419257f211b3abe02.png",
+      "bytes": 16952,
+      "sha256": "8c0d424d7582a408972df8d97ed82eebf708683ff74e9d647aec94ad2a6f4a11"
+    },
+    {
+      "path": "data/expanded/metadata.json",
+      "bytes": 3624,
+      "sha256": "506eb1bfb5b96410c75069bb9a37fd2579d53865c2e0305d3df0aa5dc4b8bb3f"
+    },
+    {
+      "path": "data/expanded/schema.json",
+      "bytes": 977,
+      "sha256": "b87ff8682ebe88437899c5111f2ec89b7fd69fe272145ca2c436e5ce59b6fc44"
+    },
+    {
+      "path": "data/expanded/sources.json",
+      "bytes": 15275,
+      "sha256": "90b8ffd04a317d76c88673b8baec95f7c1c0a09103aaa5ff3d60c7d00fc3ce75"
+    },
+    {
+      "path": "data/expanded/splits/test.jsonl",
+      "bytes": 16798,
+      "sha256": "ac8bde6afd00f6812867254585115dffcfde9c2500af5b26fb4b4f354dc782f8"
+    },
+    {
+      "path": "data/expanded/splits/train.jsonl",
+      "bytes": 69444,
+      "sha256": "fcff60e37b73e0fc341006019408595b30e5deff2268eef29b634c531623f0dc"
+    },
+    {
+      "path": "data/expanded/splits/validation.jsonl",
+      "bytes": 26853,
+      "sha256": "c98f88e703a2dc2eeb69b8e2244407cb13d05837f6eea9acc02fb48261dfd5a2"
+    },
+    {
+      "path": "data/expanded/validation.json",
+      "bytes": 621,
+      "sha256": "01ad1f5fff8a569a08212c5a7e54cb53e090918904aa4a56c6d13b85cad3df45"
+    },
+    {
+      "path": "data/pilot/audit/command_outcomes.jsonl",
+      "bytes": 70184,
+      "sha256": "a696386559009e59fc8095372b5ab26914b37bdbf7de6c77e94dda58577a5694"
+    },
+    {
+      "path": "data/pilot/audit/negative_commands.jsonl",
+      "bytes": 6131,
+      "sha256": "599c9dfa1e2fc27bc7257455de9649aa81f0c75a01e82369a4d2b02e216db26a"
+    },
+    {
+      "path": "data/pilot/audit/quarantine.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/pilot/images/0bdfa9f2deefadb00c49561c.png",
+      "bytes": 16843,
+      "sha256": "d915eb3dd9888c53c3eb9066a571a332c87eadf6c9da828d937a70407a19b8d0"
+    },
+    {
+      "path": "data/pilot/images/0e01d6a1d00a1f9ef8980fd4.png",
+      "bytes": 18146,
+      "sha256": "dea57ac1eb881ce99dc9032b46caa8d5c5af3ff0ca4b400bd88d85ba9e384fec"
+    },
+    {
+      "path": "data/pilot/images/16e58a4ac9e93e6cec149151.png",
+      "bytes": 19246,
+      "sha256": "671a67626a30cbd97efb9115046eb530fd44aa43d148ea5bb931da09b40c75b5"
+    },
+    {
+      "path": "data/pilot/images/2867c304eafb27669454371b.png",
+      "bytes": 16799,
+      "sha256": "ccb7a9740b643697cbadeb361f26df098d11f4a25446372a633aaca2a0d6dc93"
+    },
+    {
+      "path": "data/pilot/images/30684f7e2fd4ef793190311b.png",
+      "bytes": 16784,
+      "sha256": "c68f5120f98543a8f1d74aebd80435f565709b53eb90aba4f3b3fa303d1dd984"
+    },
+    {
+      "path": "data/pilot/images/33d3d71f9657efe22584ca8d.png",
+      "bytes": 16848,
+      "sha256": "c03abc6391d7574ea180d3510258cc23d1625b149f0714a88cdc86769305eeb2"
+    },
+    {
+      "path": "data/pilot/images/343a91e8f8bc470dc2768eaf.png",
+      "bytes": 17017,
+      "sha256": "e765e05cccf1eaa5e634168cafab46c591f70e13644055c107352f69fd8434b4"
+    },
+    {
+      "path": "data/pilot/images/382435080584dab96e87cf03.png",
+      "bytes": 18189,
+      "sha256": "a08cbcb9bc99c7ad92cd5c1914f7d9ab13c0dadebdec56cd6abc7a22147ec19d"
+    },
+    {
+      "path": "data/pilot/images/43f58c4f67dc4801e47446b8.png",
+      "bytes": 18138,
+      "sha256": "2110a942c76e3074066511e3980252c038af0a0a7ac5036a838ee9a41ab97f3b"
+    },
+    {
+      "path": "data/pilot/images/4f7386813f28652c61b5cef1.png",
+      "bytes": 19193,
+      "sha256": "32cbd6c6f50b1987fd5ec70990bed27853c90e73f13243e645014f7f745c4771"
+    },
+    {
+      "path": "data/pilot/images/57d740b825b96a39fba9630b.png",
+      "bytes": 16829,
+      "sha256": "5d01dd33533802748b169ee68fbfe6735cb65499140e7eb0320121726cb969ca"
+    },
+    {
+      "path": "data/pilot/images/5fe1b85bd328990eebc34f25.png",
+      "bytes": 17168,
+      "sha256": "010d3df5e2e5d802b615a2b1809b7f5ff0c393d21a789ec3167f57b81243926c"
+    },
+    {
+      "path": "data/pilot/images/685dbf2975ba7b806b9ee642.png",
+      "bytes": 16827,
+      "sha256": "fa6b0d79e31b3004d876f47e5a0d0d8f5eef7e902a590ccc0d6742df1651a8d2"
+    },
+    {
+      "path": "data/pilot/images/69c4efda96350e3818802ad3.png",
+      "bytes": 18154,
+      "sha256": "0d64b2b366bcba39b037cea1c417ee0f9d80dcbd3642baa7e1bdfa03a6bb2781"
+    },
+    {
+      "path": "data/pilot/images/6e4202f282a394f6b2511b74.png",
+      "bytes": 19328,
+      "sha256": "610234461cd3dbed687988864b1ae8499ea5cd4e21ef09638448a84c7a1780ef"
+    },
+    {
+      "path": "data/pilot/images/713aecd0dc417f8f25a36e90.png",
+      "bytes": 18253,
+      "sha256": "edc7ddaa35f84fada18f3a61ba40f79164c0fa087365a335ac064c53f1c2f3a8"
+    },
+    {
+      "path": "data/pilot/images/75f228a5637fc0be893bacf1.png",
+      "bytes": 19036,
+      "sha256": "b95527a7188d1fb21013e72ab4f32b41930d4c8834e592690b2766eac7d86c5f"
+    },
+    {
+      "path": "data/pilot/images/7a3fbb7027a5c90dd5d656f8.png",
+      "bytes": 19276,
+      "sha256": "4ac717cecaa7d64d62e2cd1482957c0b2a6fd91b5dd14f489d2f36cd15cf80e7"
+    },
+    {
+      "path": "data/pilot/images/7d6d9c9e69d196162777447e.png",
+      "bytes": 17034,
+      "sha256": "64e39c40cb112e7799279e3c81ead913bf1386802145a3b269b28c71db1104a9"
+    },
+    {
+      "path": "data/pilot/images/91694243bdef0bd5011a022a.png",
+      "bytes": 18100,
+      "sha256": "1a50ee0de57d2628b4b7b5daab78d54cfc32c4c4ea181b50eeb365882f98a4ab"
+    },
+    {
+      "path": "data/pilot/images/947b744798c37c047653aae6.png",
+      "bytes": 17290,
+      "sha256": "e2545e7bddb78c000616700cae87ea970b4c37ca158b245e7cc98ed63071e797"
+    },
+    {
+      "path": "data/pilot/images/96ab9688d891eaddaf6c34c4.png",
+      "bytes": 19095,
+      "sha256": "5e9022265a5b606aa750fc99a33a8a8b086cb384c6cb2e986b5afcb7f22d8f6d"
+    },
+    {
+      "path": "data/pilot/images/a634dc648cf1df3ab3c23fa2.png",
+      "bytes": 19048,
+      "sha256": "63b28dbfa71f20b58e45fb03f95d224d4ca13e4859072a76df9ff12bffd38b48"
+    },
+    {
+      "path": "data/pilot/images/b498d6ad4821b9cac9d39c88.png",
+      "bytes": 16843,
+      "sha256": "d915eb3dd9888c53c3eb9066a571a332c87eadf6c9da828d937a70407a19b8d0"
+    },
+    {
+      "path": "data/pilot/images/c5cef151761cf5ae871b4086.png",
+      "bytes": 17020,
+      "sha256": "a4a6a5177e69b45f804cc935fc3615f7c018626b5532e0ad2a359137a3167822"
+    },
+    {
+      "path": "data/pilot/images/c5e485a4adf39128ff9d2dcb.png",
+      "bytes": 18293,
+      "sha256": "0fdda9496182686ebc11ebc5ffa6521b4b13b6d9db3a225870f9725731d7ae39"
+    },
+    {
+      "path": "data/pilot/images/ef66a437ecbe2d28dcb7719a.png",
+      "bytes": 17047,
+      "sha256": "9641635ea7b65f915a61f4069ae7170eb4144ebbf46e8c484286c053d077417e"
+    },
+    {
+      "path": "data/pilot/metadata.json",
+      "bytes": 1800,
+      "sha256": "331f29c45ba311319d5d421429d80048a4c7e02a1e0194ad91ca59612d2c9afe"
+    },
+    {
+      "path": "data/pilot/schema.json",
+      "bytes": 977,
+      "sha256": "b87ff8682ebe88437899c5111f2ec89b7fd69fe272145ca2c436e5ce59b6fc44"
+    },
+    {
+      "path": "data/pilot/sources.json",
+      "bytes": 3864,
+      "sha256": "1ff6d7c078fb856e8b986819cb864ff9404ecf67210e39c07fea2b6c7cd774cd"
+    },
+    {
+      "path": "data/pilot/splits/test.jsonl",
+      "bytes": 13174,
+      "sha256": "fdacd85a7b3d3e5a4e3c706dd1f19a6efa54e1ebe3bc3719f6d760b89f6f5c23"
+    },
+    {
+      "path": "data/pilot/splits/train.jsonl",
+      "bytes": 11104,
+      "sha256": "4fd8a37378aa0a8a96c22c037260184f8e0a3b5c6a77644380f20aadda897a5b"
+    },
+    {
+      "path": "data/pilot/splits/validation.jsonl",
+      "bytes": 12959,
+      "sha256": "4365f6fc157b1ebf6159569393b5157c174ee41ab7d8e3c9eb8fc80f9b5ddd40"
+    },
+    {
+      "path": "data/pilot/validation.json",
+      "bytes": 615,
+      "sha256": "c65157bdfaeda89ef26c39f1e18f24eab030594b4f67abeb3ec212c5158d9b76"
+    },
+    {
+      "path": "docs/architecture.md",
+      "bytes": 2657,
+      "sha256": "b2a097e587c9ed4dc4d5311b3a5a207acc73689ed119c369b610d4a638f19e98"
+    },
+    {
+      "path": "docs/control-integration.md",
+      "bytes": 2505,
+      "sha256": "784b1f4a85fcee87fa00fa216c5bb2409ccec93a867a6f88e33bdd9c56858936"
+    },
+    {
+      "path": "docs/data-content.md",
+      "bytes": 2019,
+      "sha256": "d85332b9cb67e11162197a013c25de3e5122f4772f21d01813acd9a32a0c7fbb"
+    },
+    {
+      "path": "docs/data-platform.md",
+      "bytes": 1809,
+      "sha256": "b31f40567a4089de70b857a8ac8f3e9ac4586a2a9b6e34e6fe9a69e1d4674b21"
+    },
+    {
+      "path": "docs/lightweight-results.md",
+      "bytes": 928,
+      "sha256": "cb916d8e3e1ed0013e74a73669537f10c6685ef4e42be5d0e4d64c6cc3b6ef83"
+    },
+    {
+      "path": "docs/literature-notes-20261207.md",
+      "bytes": 2813,
+      "sha256": "b58649f0e713249fb697a48740c901869f2d315710078710896040df89e93e3d"
+    },
+    {
+      "path": "docs/reproduction.md",
+      "bytes": 2032,
+      "sha256": "ced177afcc0a2a5723fec70fc9262702d1736c7e28b24343afa34c163417fa70"
+    },
+    {
+      "path": "docs/research-methods.md",
+      "bytes": 3792,
+      "sha256": "c8d504d17289225854255325f5091cb07fb87cc123d0352cceba003d6f1adbe9"
+    },
+    {
+      "path": "evidence/control_comparison.json",
+      "bytes": 3994,
+      "sha256": "539785c7b94662bdc2da401c41a860cb1e2d0c06043a8db3336865c2141b84a4"
+    },
+    {
+      "path": "evidence/expanded_data.json",
+      "bytes": 29522,
+      "sha256": "444f640d8cb933373bbe404dfb4a39f08130b7d7f28a86ff61f4306c93273259"
+    },
+    {
+      "path": "evidence/identification_checks.json",
+      "bytes": 3135,
+      "sha256": "76ab5f0f8c60f5a7829cc0f1f711a9dcd00b1ce3e99953b4d98e5a35c8fc5f39"
+    },
+    {
+      "path": "evidence/identification_report.json",
+      "bytes": 36998,
+      "sha256": "c134fe1e877d816d646ac378fcada47a662ef7bf0fe2ce8cd27f9f4212e47f47"
+    },
+    {
+      "path": "evidence/identified_model.json",
+      "bytes": 61897,
+      "sha256": "b946e9843fad527135a12032043046963feec1c9237029dfa006ba36c9d1761e"
+    },
+    {
+      "path": "evidence/lightweight_summary.json",
+      "bytes": 2288,
+      "sha256": "4ff453c3cb52529181789489fa60ba0f004803f41980bad435e4f22abff115d6"
+    },
+    {
+      "path": "evidence/literature_sources_20261207.json",
+      "bytes": 2700,
+      "sha256": "7a955e2a0c0db4e12abd7158d95c9f3c21cfc245202362f5185826566339d433"
+    },
+    {
+      "path": "evidence/pilot_data.json",
+      "bytes": 2820,
+      "sha256": "95e7daaaa230fc2083c0035f3bf075c55b09be6e8d04e8b82044c94a50b9ddde"
+    },
+    {
+      "path": "evidence/source_versions.json",
+      "bytes": 2324,
+      "sha256": "6fa7b3b5397c2affb063b7a071633cf8b0598771f81a80143e08686a14e71ef1"
+    },
+    {
+      "path": "evidence/three_stage_control.json",
+      "bytes": 13969,
+      "sha256": "f07ef9c67ab5804b072042e7ba7efbd0f5b6d041fcc38335b11cb979cb10ea5f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1931,
+      "sha256": "f63c9552ac03170584afaadb5aaaf3cc85dc219f770ad3e85db7dbe0b25e9957"
+    },
+    {
+      "path": "simulation/tools/gpu_idle_guard.py",
+      "bytes": 11119,
+      "sha256": "d7851fd7bbf8c91e2a33d8b8491dd4c3b0ec57ab2ac08ed3cc8280ae062bb008"
+    },
+    {
+      "path": "simulation/viola_gpu/build_scene.py",
+      "bytes": 7159,
+      "sha256": "888766c0ed2dd7480b063fe2fdda9f7c25c72845ce34512718d206daaccc3252"
+    },
+    {
+      "path": "simulation/viola_gpu/check_gpu_corrections.py",
+      "bytes": 2455,
+      "sha256": "d5122a0969cfffb11dcf0b3919dfc5936737313dde54506794ca3c305226b4e9"
+    },
+    {
+      "path": "simulation/viola_gpu/check_gpu_runtime.py",
+      "bytes": 1384,
+      "sha256": "7750a7b5f91e8e3f4ef14700e996e67ba524d4ffe69a35347b72788ea18a2fe9"
+    },
+    {
+      "path": "simulation/viola_gpu/check_grasp_gpu.py",
+      "bytes": 3780,
+      "sha256": "caf3f47d9480cd572673eac649c1d8b941ab9059f965b75acc5825d4da324de2"
+    },
+    {
+      "path": "simulation/viola_gpu/classical_control/check_controllers.py",
+      "bytes": 5171,
+      "sha256": "278a893c047807ee57561f79e1c122395fa027ee3ec487f99cae8526e777f904"
+    },
+    {
+      "path": "simulation/viola_gpu/classical_control/controllers.py",
+      "bytes": 7766,
+      "sha256": "20724c013a52c3aa4d5d7e053a7f0a77905074ee7da742738c9ecba263cd963d"
+    },
+    {
+      "path": "simulation/viola_gpu/classical_control/evaluate.py",
+      "bytes": 9994,
+      "sha256": "d4028c13a2d029e1479fecf1e269818d51698f955522c538ab1e990d3ea5a1f4"
+    },
+    {
+      "path": "simulation/viola_gpu/classical_control/identify.py",
+      "bytes": 6581,
+      "sha256": "4564c2277a0645f5d81362ed950039060f75878e1e9b4f33d1e2008272079db1"
+    },
+    {
+      "path": "simulation/viola_gpu/classical_control/README.md",
+      "bytes": 640,
+      "sha256": "8bc1026b59b99e1c28ec2afcffaa66babb2864a103f75f7fade18f85b7282105"
+    },
+    {
+      "path": "simulation/viola_gpu/classical_control/seed-model-registry.snapshot.json",
+      "bytes": 34179,
+      "sha256": "1fe7f75c27f6c534205b77ffeb73ef3b8141118ba6abfa4afe475d5d342cf1a4"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/backend.py",
+      "bytes": 7630,
+      "sha256": "37f7124252d399ba57ea61af704d9f939bb17f6c4093395d702b4bbbedb0d642"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/batch.py",
+      "bytes": 3328,
+      "sha256": "01e2ab31b4d7b48eb74d1c33dc8f21b785b0688562386c9d314fc69e633a4893"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/check_backend.py",
+      "bytes": 1573,
+      "sha256": "36f98fd168fcf3462a3c0c64bf713992fe1b254905645cba421cca87a87ee09b"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/check_contract.py",
+      "bytes": 3451,
+      "sha256": "b0d2c2d9aa3b6828a8526712d10f9c446414771046d598edb8ed397a0a910841"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/collect.py",
+      "bytes": 10032,
+      "sha256": "35c15bbb9ab5c349c3ac3ac3473f5ebf9e938a35f00b26fa9b9f8f7d43418ea0"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/contract.py",
+      "bytes": 6203,
+      "sha256": "75dd5d85e02ded0410e69da5f473b586caeadc9ec521743077e6f84d43da72c9"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/dataset.py",
+      "bytes": 2338,
+      "sha256": "643b9839124bef0d0cfce41dd62c751dd39300990d361a2842fc3924722c1567"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/export.py",
+      "bytes": 13367,
+      "sha256": "d6e1c5546cd84c2196843156e697b8abe9e4376a76cdd9777fe41c21c1e074ec"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/finalize.py",
+      "bytes": 7139,
+      "sha256": "4dfcc83d15d908ef07cc4b626e980339c3684cc67f4345f8786415cb0789d1d1"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/prepare.py",
+      "bytes": 1631,
+      "sha256": "6c5aafd9837958929135eeb8cc79a88a2a0af6523096530caeb19a476261906e"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/preregistration.json",
+      "bytes": 2116,
+      "sha256": "95c7354251e708ccd59940cb972f595b9610d359563f312ff5541a1ba8b9d0d9"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/README.md",
+      "bytes": 962,
+      "sha256": "37aaa501e6d717523e6192fa1944798b53efad11327ef9642d039d7096bb64e1"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/register_local.py",
+      "bytes": 3297,
+      "sha256": "aff9ffbd11b28fbc070eb5d4f6957104882b32ef0c2719f68b42f23d1d02f73d"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/seed-model-registry.snapshot.json",
+      "bytes": 246851,
+      "sha256": "d7271c1c97998090f71a863f24e5b44a88e80c5465b93e750d6f074734142ad3"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/validate.py",
+      "bytes": 7223,
+      "sha256": "4aa6ac31f722b3830e18c2df717c5e440e281caff4dadf7689d10b6e9957fefa"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset/verify_platform.py",
+      "bytes": 2941,
+      "sha256": "01e8a99961bb7de1cc651ba9283f821b457806a61f885cdacad9c2a14d0b5da9"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/check_variants.py",
+      "bytes": 2044,
+      "sha256": "0db14b976b629124855d357c8f990308dda540d8a732f19078757bf5592ce9aa"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/collect.py",
+      "bytes": 10988,
+      "sha256": "ce455cec06446fa4008c1ddb4454532b2a1a2f9115b0a9d981a54f0f0d2d0780"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/combine.py",
+      "bytes": 1902,
+      "sha256": "a7ba0fc42b0c6db2f0e34cffb5dab70356c4d1b0997610877c5f837a6affd08c"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/combined_preregistration.json",
+      "bytes": 7261,
+      "sha256": "41785473e8e9bbf8e19df4f4dbff81a0f21742aedee69b7c11aff5ba5ea3adff"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/export_dataset.py",
+      "bytes": 6564,
+      "sha256": "3d503a26c90127dcad65f98b020af16d5043876d537998d778d70dbdb3a73dd2"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/finalize.py",
+      "bytes": 8925,
+      "sha256": "46aa934492d020997ae95aa89cdda8d8037149adc3e05e7a6699cf799917bbb9"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/finish_data.py",
+      "bytes": 2308,
+      "sha256": "a0f55a572d9de5b1bbab1904cefeea50da3dfbbd57ec68db2e1bf5eac15fe903"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/make_plan.py",
+      "bytes": 2746,
+      "sha256": "a4254fb2b5d6fb4b555df83fbbd60b0e95cacc52d4c2295b0826b611b715912b"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/prepare.py",
+      "bytes": 1932,
+      "sha256": "f8f853e920da6b77c7470cbc2165aef71d1c1d9058df7e1bcbd80a8085a75bab"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/preregistration.json",
+      "bytes": 5897,
+      "sha256": "d7315ec88073fc752e806dd81421db691e823825b974cd1df7b682a28f61f285"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/README.md",
+      "bytes": 955,
+      "sha256": "e83bc55e653cb79bb1e327f99e665e369098358c87cd88949546d77a58715e40"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/schedule.py",
+      "bytes": 6241,
+      "sha256": "3387c41d23cca80db4ab120b68dac5540093b70ca9942cb95374af4063596c01"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/seed-model-registry.snapshot.json",
+      "bytes": 390488,
+      "sha256": "bc53ec26c9ad7abad9610d6cfe2204ebfc6089ea77aa25de3d6d5c8ccc25ed70"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/supplement_plan.json",
+      "bytes": 2190,
+      "sha256": "0d8f68f45ebc6d4ab5fcef7cdc2bb4cfca01678efcdd0e882df2f63cd5536139"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/variants.py",
+      "bytes": 2857,
+      "sha256": "8c44549fd3a1ef42ae580b9db875b727f93024cc56d7c8327f0ff7f7042bc0cf"
+    },
+    {
+      "path": "simulation/viola_gpu/control_dataset_expansion/verify.py",
+      "bytes": 6213,
+      "sha256": "416f5d12f1eca464a63f9da4adda2b43c5a767c44dd38bb449e7ee4feff76740"
+    },
+    {
+      "path": "simulation/viola_gpu/control_integrated/controller.py",
+      "bytes": 12971,
+      "sha256": "cfb95d91bb8697ae9e4a1aa8cdfeb8455125dd53fa1029ec865caa452e2aa4b0"
+    },
+    {
+      "path": "simulation/viola_gpu/control_integrated/current_controller.json",
+      "bytes": 459,
+      "sha256": "c18e07f4838f55860e5d51047d02dbeb4dde4ef52c1dd4351b71a392824ecb82"
+    },
+    {
+      "path": "simulation/viola_gpu/control_integrated/executor.py",
+      "bytes": 6377,
+      "sha256": "918d5e68d3beb84ea950d5ce78ec80a519dd3a331654ec49ae6f5fba1436a28e"
+    },
+    {
+      "path": "simulation/viola_gpu/control_integrated/finalize.py",
+      "bytes": 8668,
+      "sha256": "6f5f9c580891985d8e568f7835c047671d76c3dd774fe118c377a92c9b900e93"
+    },
+    {
+      "path": "simulation/viola_gpu/control_integrated/README.md",
+      "bytes": 795,
+      "sha256": "a8291719ad113994d758c74d4d15b56c0fb30d0ed34caae7c32b217721f8590d"
+    },
+    {
+      "path": "simulation/viola_gpu/control_integrated/register_local.py",
+      "bytes": 3260,
+      "sha256": "8e27c4642f365b5ca2a1a716a155a322c056c6604e4f7ba9555d9f1aba72e180"
+    },
+    {
+      "path": "simulation/viola_gpu/control_integrated/rollout.py",
+      "bytes": 3445,
+      "sha256": "26413bb9d73e1532555e085f986ebfc2a3acff71209deeb813f938eab550f622"
+    },
+    {
+      "path": "simulation/viola_gpu/control_integrated/run.py",
+      "bytes": 17436,
+      "sha256": "f549880852ea6021125443f23747745dcc726ec8792848f3abcee34a68f3dcf1"
+    },
+    {
+      "path": "simulation/viola_gpu/control_integrated/seed-model-registry.snapshot.json",
+      "bytes": 135288,
+      "sha256": "8868c6c58f680d266b99bbc03120fbc1cd7cba7a2a5a6fffb39f6a809ba0e53e"
+    },
+    {
+      "path": "simulation/viola_gpu/control_integrated/selection.json",
+      "bytes": 6669,
+      "sha256": "383729703c55edd4d7cbd92c98f4fb6350a82945efa7264a088f065b6415b1c0"
+    },
+    {
+      "path": "simulation/viola_gpu/control_integrated/verify.py",
+      "bytes": 4349,
+      "sha256": "d00423447b999858ec39ca28a2e4ba2c3b006246650364d91a59c7ac23f795ab"
+    },
+    {
+      "path": "simulation/viola_gpu/gpu_sim.py",
+      "bytes": 9994,
+      "sha256": "c32f4583f46a6b610d2d99337e2703d5e01a6c45b3da9420514b6bca1e2d7194"
+    },
+    {
+      "path": "simulation/viola_gpu/identification_full/chain_sim.py",
+      "bytes": 8139,
+      "sha256": "be207473dddb33abe6c0be97d6fe5b0a02511d6a10796b291cb8b8676ddc3a11"
+    },
+    {
+      "path": "simulation/viola_gpu/identification_full/collect.py",
+      "bytes": 15682,
+      "sha256": "edd8af2433b85f380c264775ef58342f70c649e61839456e2c71ba825b84e926"
+    },
+    {
+      "path": "simulation/viola_gpu/identification_full/current_model.json",
+      "bytes": 1611,
+      "sha256": "427d05dde0f55cbedc55c661ac9c6fbbbff8daf0efc02d44f4f9f700609211ec"
+    },
+    {
+      "path": "simulation/viola_gpu/identification_full/fit_validate.py",
+      "bytes": 15880,
+      "sha256": "d6b5a3324907d1cd0d4259fcde0362c93fae7f6b539cf37f5e998762df687084"
+    },
+    {
+      "path": "simulation/viola_gpu/identification_full/README.md",
+      "bytes": 989,
+      "sha256": "13b617228f5324e16b24880da8ec24cc428103003c341c5d66ebb6d41f34d62b"
+    },
+    {
+      "path": "simulation/viola_gpu/identification_full/verify_model.py",
+      "bytes": 5665,
+      "sha256": "6c9a6710d1dcfb9eea7fca03dded3f68590a14d53b442e65f8b18b912af37b6b"
+    },
+    {
+      "path": "simulation/viola_gpu/measured_scene/build.py",
+      "bytes": 10044,
+      "sha256": "da85b8d4b89f9532d51b3bd84e2e11b98c3dfe40b545c038ede8428c66b67368"
+    },
+    {
+      "path": "simulation/viola_gpu/measured_scene/evaluate.py",
+      "bytes": 9704,
+      "sha256": "14ca71a54a03db2beab9f0ecb4ba9ee6bab2d37acc0a1470f3a1f345e30a62b6"
+    },
+    {
+      "path": "simulation/viola_gpu/measured_scene/measurements.json",
+      "bytes": 877,
+      "sha256": "afd54babfa4cff53ddcba9f216eed15886596cffd602a5b7eb5ef90264783ac6"
+    },
+    {
+      "path": "simulation/viola_gpu/measured_scene/README.md",
+      "bytes": 579,
+      "sha256": "6c5ced746cab7abbc7aeb6b9922f08483b319de3a4e5f7fa0ee9926f05e97570"
+    },
+    {
+      "path": "simulation/viola_gpu/measured_scene/seed-model-registry.snapshot.json",
+      "bytes": 49200,
+      "sha256": "7f8337239a48ef8a801be3537f3de34270996873a604a67fe43c911358b1c66c"
+    },
+    {
+      "path": "simulation/viola_gpu/measured_scene/validate.py",
+      "bytes": 3945,
+      "sha256": "88fbca387ad4e2f5a47169168f880c252bd9218f64333f282f5d67f6b66abc04"
+    },
+    {
+      "path": "simulation/viola_gpu/README.md",
+      "bytes": 739,
+      "sha256": "7121df200d86cfe11049ef6ceb424ad1b7aff94bcedf5fb89e3506a594635b8b"
+    },
+    {
+      "path": "simulation/viola_gpu/render_saved_states.py",
+      "bytes": 7957,
+      "sha256": "a187dbd7d967e56d4e7edff48c808d8c82f8f6b5132101f4834f0ab02e7d1338"
+    },
+    {
+      "path": "simulation/viola_gpu/replay_training_demo.py",
+      "bytes": 2803,
+      "sha256": "d7590a160372aa61d4fe574a8722436674a9aa8ed38a34d8a71bc70e3d136861"
+    },
+    {
+      "path": "simulation/viola_gpu/run_size_diagnostic.py",
+      "bytes": 10407,
+      "sha256": "b3482502f5cfede0e20665c226c6da12540d5d500d16270b95285a0c3755ed33"
+    },
+    {
+      "path": "simulation/viola_gpu/smooth_control/diagnose.py",
+      "bytes": 5901,
+      "sha256": "e6552ca7d118e5d833523d053f62ce601b2a41d599837b5505b1dbde490d8c96"
+    },
+    {
+      "path": "simulation/viola_gpu/smooth_control/evaluate.py",
+      "bytes": 12699,
+      "sha256": "1052ce2ca12db7c62570fb8fbfc4e5b07cd26b849b42bcd2401c39f4d7093adf"
+    },
+    {
+      "path": "simulation/viola_gpu/smooth_control/execution.py",
+      "bytes": 6406,
+      "sha256": "47fcba064ccb54f74d4156289f75655123b3b21f1e084c5e861066cd53fdf9d6"
+    },
+    {
+      "path": "simulation/viola_gpu/smooth_control/README.md",
+      "bytes": 821,
+      "sha256": "e3b28f95448551b4418f3e615fcfc861271f503871c1a38d19003db322ea01cc"
+    },
+    {
+      "path": "simulation/viola_gpu/smooth_control/seed-model-registry.snapshot.json",
+      "bytes": 41311,
+      "sha256": "353e575027523fe435ef982bca5bff97626291d1017c8314c0b8eed5b8f9afad"
+    },
+    {
+      "path": "simulation/viola_gpu/smooth_control/summarize.py",
+      "bytes": 5438,
+      "sha256": "1d115944329a89bd1cea84ba457a9c258bb45010d4031ce46a1cb26c4b23e1b3"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/cartesian.py",
+      "bytes": 3559,
+      "sha256": "3ce6f60a534959c81c93fd8ff2bc9ea0dd5490bc9d6b1e25868302b3faf73c84"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/check_delivery.py",
+      "bytes": 3518,
+      "sha256": "dd374db9fcd4f02329ab06b4ebb9a6bbf888ac39861dc3e895b474d1915e67a9"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/check_release_reordering.py",
+      "bytes": 2937,
+      "sha256": "f55660f99201dd7414e6d9aa97016330625157a18f1f1431c77eee47e594f9cb"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/check_trajectory.py",
+      "bytes": 2906,
+      "sha256": "3c4d23fa3697559ca55b5f3950eae06e75b8703a0fe21e76cd571a729aad0a1d"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/current_controller.json",
+      "bytes": 2209,
+      "sha256": "076a42273dc8163c4530899cd21f1e7577d533144f50f31f767c6eda851fff63"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/executor.py",
+      "bytes": 4332,
+      "sha256": "56a1b1763ae5b5a043f9bd28fe1fc26ccec5988d858594718db9049314afa175"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/final_validation_preregistration.json",
+      "bytes": 266,
+      "sha256": "b38cf9b41c1ff519ac5743e983a436a094d64433504370ad2605b0cc0ba2ce74"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/online_plan.py",
+      "bytes": 7226,
+      "sha256": "1933812f4963deb052e54e0b6d963be00903026145c74f5b46183bec4df88ab0"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/parameters.json",
+      "bytes": 3435,
+      "sha256": "7e9c81ed793430131774d3d01d429e4b6014449233248ef72640576b7676c8cb"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/physics.py",
+      "bytes": 13962,
+      "sha256": "a91ec602dd558eb5c208b5b4b35658df4f70b887c81e1a1d620a6b19fc2a114f"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/planner.py",
+      "bytes": 11338,
+      "sha256": "d4a45aa5e3b22ecdf2abf9afc33ece1a2d5eeed5669625e29edd20949abe5267"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/preflight.py",
+      "bytes": 3597,
+      "sha256": "6eafa6005193f3b93471cca00737bf50af2ddf43ce4ddb667315b5dbee715d69"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/README.md",
+      "bytes": 784,
+      "sha256": "7880dd505db5c6003164a1311d553fca477f0293fafff75efc48f4e3bbfe4d27"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/register_local.py",
+      "bytes": 4361,
+      "sha256": "1a7ea307f35bc0bcaf6dd6f6839e964d2f2dd408f0c2627ab031d0a595d92f3f"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/render.py",
+      "bytes": 4244,
+      "sha256": "50280f2135eb85bf8ef9091d67abad865899e977cfd304f80a6bb09035a0bf81"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/rollout.py",
+      "bytes": 2156,
+      "sha256": "ed83ac3d7f7e438fb07a4c6c9417f5cd29c6deb3e779f718aa565264b4cdeecb"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/routes.py",
+      "bytes": 4110,
+      "sha256": "fc71a9dfcbf6f28ceede85f1c23d11d411a8d111c7d2304e1c6547f02692c85e"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/run.py",
+      "bytes": 19230,
+      "sha256": "a872ee44a5baa0623cfeb87387677a9aa48f109d1ff617ad2fa192d53da8aa24"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/seed-model-registry.snapshot.json",
+      "bytes": 234861,
+      "sha256": "031a60a4e44ce8fe1446822765074502daf91514986af63b965c25bbb7874f51"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/summarize.py",
+      "bytes": 8368,
+      "sha256": "2a9a9e157065665c5afd476936a4a531daddfed4024e4c381e077e29a67fbbda"
+    },
+    {
+      "path": "simulation/viola_gpu/staged_control/validate_batch.py",
+      "bytes": 5601,
+      "sha256": "ca00e9438a1bded852ea77884e6d1d4d135c207fb701028168f76076b20ee32c"
+    },
+    {
+      "path": "simulation/viola_gpu/validate_scene.py",
+      "bytes": 4156,
+      "sha256": "876a475d3a2438fcc168059c84488ad5d14f8ee11c1f44b2ae5a9c0d4e90b25c"
+    },
+    {
+      "path": "simulation/viola_sim/calibration.official_nominal.json",
+      "bytes": 2556,
+      "sha256": "ae43d3bfed1cc9a33fae79f2e448228848bdf2e6b6c87335f7790b91998a7d8c"
+    },
+    {
+      "path": "simulation/viola_sim/calibration.template.json",
+      "bytes": 1484,
+      "sha256": "b19faf5678e31160ed699b67ba267ff0a9de559be7b7560b76eb5387023c44f4"
+    },
+    {
+      "path": "simulation/viola_sim/exp1_policy.py",
+      "bytes": 6065,
+      "sha256": "469813e8273415e11157bc491e5d0ddadd8259308496059d2569e94b5f512076"
+    },
+    {
+      "path": "simulation/viola_sim/generate_scene.py",
+      "bytes": 12431,
+      "sha256": "2e3de5738991368f0ecbe2034f8825b4222aad5889618e590c971a35e00e5ab6"
+    },
+    {
+      "path": "simulation/viola_sim/kinematics.py",
+      "bytes": 2849,
+      "sha256": "e36dc44549d1ce39633d254a8ba0cc7db4ee41dee22a29f275cdc5f8b69c79ae"
+    },
+    {
+      "path": "simulation/viola_sim/task.json",
+      "bytes": 3311,
+      "sha256": "4a3195a14afce0a16e5382cca9cd0792b701313923d721f3f822d02deeb5fd6d"
+    },
+    {
+      "path": "simulation/viola_sim/task_metrics.py",
+      "bytes": 1107,
+      "sha256": "9867a041929725ba23baf8b29e3ba1dcca4ff879a6c604d2ea2c4ea0d728a83c"
+    },
+    {
+      "path": "simulation/viola_sim/tray_geometry.py",
+      "bytes": 1527,
+      "sha256": "785c2bb8502bfafe67da71aa01820ed76425ba80ecee113ae2b1b9f0b04d7393"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 1192,
+      "sha256": "4d7bfb1360fdc5839c70507c8edd132a3df3dae9097e3b4fa086b680af0798e3"
+    }
+  ],
+  "copied_source_provenance": [
+    {
+      "source": "remote/viola_gpu/build_scene.py",
+      "published": "simulation/viola_gpu/build_scene.py",
+      "source_sha256": "888766c0ed2dd7480b063fe2fdda9f7c25c72845ce34512718d206daaccc3252",
+      "published_sha256": "888766c0ed2dd7480b063fe2fdda9f7c25c72845ce34512718d206daaccc3252",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/check_gpu_corrections.py",
+      "published": "simulation/viola_gpu/check_gpu_corrections.py",
+      "source_sha256": "d5122a0969cfffb11dcf0b3919dfc5936737313dde54506794ca3c305226b4e9",
+      "published_sha256": "d5122a0969cfffb11dcf0b3919dfc5936737313dde54506794ca3c305226b4e9",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/check_gpu_runtime.py",
+      "published": "simulation/viola_gpu/check_gpu_runtime.py",
+      "source_sha256": "7750a7b5f91e8e3f4ef14700e996e67ba524d4ffe69a35347b72788ea18a2fe9",
+      "published_sha256": "7750a7b5f91e8e3f4ef14700e996e67ba524d4ffe69a35347b72788ea18a2fe9",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/check_grasp_gpu.py",
+      "published": "simulation/viola_gpu/check_grasp_gpu.py",
+      "source_sha256": "caf3f47d9480cd572673eac649c1d8b941ab9059f965b75acc5825d4da324de2",
+      "published_sha256": "caf3f47d9480cd572673eac649c1d8b941ab9059f965b75acc5825d4da324de2",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/gpu_sim.py",
+      "published": "simulation/viola_gpu/gpu_sim.py",
+      "source_sha256": "324d4b7894277152f13eb2d3e634d1e2c3eb777a5dbb3429b38e1cf13e556e64",
+      "published_sha256": "c32f4583f46a6b610d2d99337e2703d5e01a6c45b3da9420514b6bca1e2d7194",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/render_saved_states.py",
+      "published": "simulation/viola_gpu/render_saved_states.py",
+      "source_sha256": "a187dbd7d967e56d4e7edff48c808d8c82f8f6b5132101f4834f0ab02e7d1338",
+      "published_sha256": "a187dbd7d967e56d4e7edff48c808d8c82f8f6b5132101f4834f0ab02e7d1338",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/replay_training_demo.py",
+      "published": "simulation/viola_gpu/replay_training_demo.py",
+      "source_sha256": "d7590a160372aa61d4fe574a8722436674a9aa8ed38a34d8a71bc70e3d136861",
+      "published_sha256": "d7590a160372aa61d4fe574a8722436674a9aa8ed38a34d8a71bc70e3d136861",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/run_size_diagnostic.py",
+      "published": "simulation/viola_gpu/run_size_diagnostic.py",
+      "source_sha256": "b3482502f5cfede0e20665c226c6da12540d5d500d16270b95285a0c3755ed33",
+      "published_sha256": "b3482502f5cfede0e20665c226c6da12540d5d500d16270b95285a0c3755ed33",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/validate_scene.py",
+      "published": "simulation/viola_gpu/validate_scene.py",
+      "source_sha256": "876a475d3a2438fcc168059c84488ad5d14f8ee11c1f44b2ae5a9c0d4e90b25c",
+      "published_sha256": "876a475d3a2438fcc168059c84488ad5d14f8ee11c1f44b2ae5a9c0d4e90b25c",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/classical_control/check_controllers.py",
+      "published": "simulation/viola_gpu/classical_control/check_controllers.py",
+      "source_sha256": "278a893c047807ee57561f79e1c122395fa027ee3ec487f99cae8526e777f904",
+      "published_sha256": "278a893c047807ee57561f79e1c122395fa027ee3ec487f99cae8526e777f904",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/classical_control/controllers.py",
+      "published": "simulation/viola_gpu/classical_control/controllers.py",
+      "source_sha256": "20724c013a52c3aa4d5d7e053a7f0a77905074ee7da742738c9ecba263cd963d",
+      "published_sha256": "20724c013a52c3aa4d5d7e053a7f0a77905074ee7da742738c9ecba263cd963d",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/classical_control/evaluate.py",
+      "published": "simulation/viola_gpu/classical_control/evaluate.py",
+      "source_sha256": "d4028c13a2d029e1479fecf1e269818d51698f955522c538ab1e990d3ea5a1f4",
+      "published_sha256": "d4028c13a2d029e1479fecf1e269818d51698f955522c538ab1e990d3ea5a1f4",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/classical_control/identify.py",
+      "published": "simulation/viola_gpu/classical_control/identify.py",
+      "source_sha256": "4564c2277a0645f5d81362ed950039060f75878e1e9b4f33d1e2008272079db1",
+      "published_sha256": "4564c2277a0645f5d81362ed950039060f75878e1e9b4f33d1e2008272079db1",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/classical_control/README.md",
+      "published": "simulation/viola_gpu/classical_control/README.md",
+      "source_sha256": "efaecd5a5bb9a21193efbd1aa74ed459d5d55764c0e00867a8bb50fcfca5a640",
+      "published_sha256": "8bc1026b59b99e1c28ec2afcffaa66babb2864a103f75f7fade18f85b7282105",
+      "text_adjusted_for_public_snapshot": true,
+      "editorial_rewrite": true
+    },
+    {
+      "source": "remote/viola_gpu/smooth_control/diagnose.py",
+      "published": "simulation/viola_gpu/smooth_control/diagnose.py",
+      "source_sha256": "e6552ca7d118e5d833523d053f62ce601b2a41d599837b5505b1dbde490d8c96",
+      "published_sha256": "e6552ca7d118e5d833523d053f62ce601b2a41d599837b5505b1dbde490d8c96",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/smooth_control/evaluate.py",
+      "published": "simulation/viola_gpu/smooth_control/evaluate.py",
+      "source_sha256": "1052ce2ca12db7c62570fb8fbfc4e5b07cd26b849b42bcd2401c39f4d7093adf",
+      "published_sha256": "1052ce2ca12db7c62570fb8fbfc4e5b07cd26b849b42bcd2401c39f4d7093adf",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/smooth_control/execution.py",
+      "published": "simulation/viola_gpu/smooth_control/execution.py",
+      "source_sha256": "47fcba064ccb54f74d4156289f75655123b3b21f1e084c5e861066cd53fdf9d6",
+      "published_sha256": "47fcba064ccb54f74d4156289f75655123b3b21f1e084c5e861066cd53fdf9d6",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/smooth_control/summarize.py",
+      "published": "simulation/viola_gpu/smooth_control/summarize.py",
+      "source_sha256": "1d115944329a89bd1cea84ba457a9c258bb45010d4031ce46a1cb26c4b23e1b3",
+      "published_sha256": "1d115944329a89bd1cea84ba457a9c258bb45010d4031ce46a1cb26c4b23e1b3",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/smooth_control/README.md",
+      "published": "simulation/viola_gpu/smooth_control/README.md",
+      "source_sha256": "40b2f5968d2f62ba7b3212ef05464c8a72d6cc7f5750b234a242d0c2cf3f6796",
+      "published_sha256": "e3b28f95448551b4418f3e615fcfc861271f503871c1a38d19003db322ea01cc",
+      "text_adjusted_for_public_snapshot": true,
+      "editorial_rewrite": true
+    },
+    {
+      "source": "remote/viola_gpu/measured_scene/build.py",
+      "published": "simulation/viola_gpu/measured_scene/build.py",
+      "source_sha256": "da85b8d4b89f9532d51b3bd84e2e11b98c3dfe40b545c038ede8428c66b67368",
+      "published_sha256": "da85b8d4b89f9532d51b3bd84e2e11b98c3dfe40b545c038ede8428c66b67368",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/measured_scene/evaluate.py",
+      "published": "simulation/viola_gpu/measured_scene/evaluate.py",
+      "source_sha256": "14ca71a54a03db2beab9f0ecb4ba9ee6bab2d37acc0a1470f3a1f345e30a62b6",
+      "published_sha256": "14ca71a54a03db2beab9f0ecb4ba9ee6bab2d37acc0a1470f3a1f345e30a62b6",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/measured_scene/validate.py",
+      "published": "simulation/viola_gpu/measured_scene/validate.py",
+      "source_sha256": "88fbca387ad4e2f5a47169168f880c252bd9218f64333f282f5d67f6b66abc04",
+      "published_sha256": "88fbca387ad4e2f5a47169168f880c252bd9218f64333f282f5d67f6b66abc04",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/measured_scene/README.md",
+      "published": "simulation/viola_gpu/measured_scene/README.md",
+      "source_sha256": "d2f919a0bc9c8bad69e9a245f70a554d50a527b1e45cc307bdfc29b410ddb1e5",
+      "published_sha256": "6c5ced746cab7abbc7aeb6b9922f08483b319de3a4e5f7fa0ee9926f05e97570",
+      "text_adjusted_for_public_snapshot": true,
+      "editorial_rewrite": true
+    },
+    {
+      "source": "remote/viola_gpu/identification_full/chain_sim.py",
+      "published": "simulation/viola_gpu/identification_full/chain_sim.py",
+      "source_sha256": "be207473dddb33abe6c0be97d6fe5b0a02511d6a10796b291cb8b8676ddc3a11",
+      "published_sha256": "be207473dddb33abe6c0be97d6fe5b0a02511d6a10796b291cb8b8676ddc3a11",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/identification_full/collect.py",
+      "published": "simulation/viola_gpu/identification_full/collect.py",
+      "source_sha256": "edd8af2433b85f380c264775ef58342f70c649e61839456e2c71ba825b84e926",
+      "published_sha256": "edd8af2433b85f380c264775ef58342f70c649e61839456e2c71ba825b84e926",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/identification_full/fit_validate.py",
+      "published": "simulation/viola_gpu/identification_full/fit_validate.py",
+      "source_sha256": "d6b5a3324907d1cd0d4259fcde0362c93fae7f6b539cf37f5e998762df687084",
+      "published_sha256": "d6b5a3324907d1cd0d4259fcde0362c93fae7f6b539cf37f5e998762df687084",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/identification_full/verify_model.py",
+      "published": "simulation/viola_gpu/identification_full/verify_model.py",
+      "source_sha256": "6c9a6710d1dcfb9eea7fca03dded3f68590a14d53b442e65f8b18b912af37b6b",
+      "published_sha256": "6c9a6710d1dcfb9eea7fca03dded3f68590a14d53b442e65f8b18b912af37b6b",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/identification_full/README.md",
+      "published": "simulation/viola_gpu/identification_full/README.md",
+      "source_sha256": "c692f36d182f7a6976b9a712e6f5525e9d16dd4443f916a0d2cc49799100fda6",
+      "published_sha256": "13b617228f5324e16b24880da8ec24cc428103003c341c5d66ebb6d41f34d62b",
+      "text_adjusted_for_public_snapshot": true,
+      "editorial_rewrite": true
+    },
+    {
+      "source": "remote/viola_gpu/control_integrated/controller.py",
+      "published": "simulation/viola_gpu/control_integrated/controller.py",
+      "source_sha256": "cfb95d91bb8697ae9e4a1aa8cdfeb8455125dd53fa1029ec865caa452e2aa4b0",
+      "published_sha256": "cfb95d91bb8697ae9e4a1aa8cdfeb8455125dd53fa1029ec865caa452e2aa4b0",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_integrated/executor.py",
+      "published": "simulation/viola_gpu/control_integrated/executor.py",
+      "source_sha256": "918d5e68d3beb84ea950d5ce78ec80a519dd3a331654ec49ae6f5fba1436a28e",
+      "published_sha256": "918d5e68d3beb84ea950d5ce78ec80a519dd3a331654ec49ae6f5fba1436a28e",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_integrated/finalize.py",
+      "published": "simulation/viola_gpu/control_integrated/finalize.py",
+      "source_sha256": "6f5f9c580891985d8e568f7835c047671d76c3dd774fe118c377a92c9b900e93",
+      "published_sha256": "6f5f9c580891985d8e568f7835c047671d76c3dd774fe118c377a92c9b900e93",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_integrated/register_local.py",
+      "published": "simulation/viola_gpu/control_integrated/register_local.py",
+      "source_sha256": "eebab5a212e66c00c0c078a1bd4538703f967ee8a00469859e1fcfd724ce3312",
+      "published_sha256": "8e27c4642f365b5ca2a1a716a155a322c056c6604e4f7ba9555d9f1aba72e180",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/control_integrated/rollout.py",
+      "published": "simulation/viola_gpu/control_integrated/rollout.py",
+      "source_sha256": "26413bb9d73e1532555e085f986ebfc2a3acff71209deeb813f938eab550f622",
+      "published_sha256": "26413bb9d73e1532555e085f986ebfc2a3acff71209deeb813f938eab550f622",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_integrated/run.py",
+      "published": "simulation/viola_gpu/control_integrated/run.py",
+      "source_sha256": "f549880852ea6021125443f23747745dcc726ec8792848f3abcee34a68f3dcf1",
+      "published_sha256": "f549880852ea6021125443f23747745dcc726ec8792848f3abcee34a68f3dcf1",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_integrated/verify.py",
+      "published": "simulation/viola_gpu/control_integrated/verify.py",
+      "source_sha256": "d00423447b999858ec39ca28a2e4ba2c3b006246650364d91a59c7ac23f795ab",
+      "published_sha256": "d00423447b999858ec39ca28a2e4ba2c3b006246650364d91a59c7ac23f795ab",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/cartesian.py",
+      "published": "simulation/viola_gpu/staged_control/cartesian.py",
+      "source_sha256": "3ce6f60a534959c81c93fd8ff2bc9ea0dd5490bc9d6b1e25868302b3faf73c84",
+      "published_sha256": "3ce6f60a534959c81c93fd8ff2bc9ea0dd5490bc9d6b1e25868302b3faf73c84",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/check_delivery.py",
+      "published": "simulation/viola_gpu/staged_control/check_delivery.py",
+      "source_sha256": "dd374db9fcd4f02329ab06b4ebb9a6bbf888ac39861dc3e895b474d1915e67a9",
+      "published_sha256": "dd374db9fcd4f02329ab06b4ebb9a6bbf888ac39861dc3e895b474d1915e67a9",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/check_release_reordering.py",
+      "published": "simulation/viola_gpu/staged_control/check_release_reordering.py",
+      "source_sha256": "f55660f99201dd7414e6d9aa97016330625157a18f1f1431c77eee47e594f9cb",
+      "published_sha256": "f55660f99201dd7414e6d9aa97016330625157a18f1f1431c77eee47e594f9cb",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/check_trajectory.py",
+      "published": "simulation/viola_gpu/staged_control/check_trajectory.py",
+      "source_sha256": "a3d26e8795d35e37d92a5cb4bba48526e790d042c6d66ede203ff771c79ad9e8",
+      "published_sha256": "3c4d23fa3697559ca55b5f3950eae06e75b8703a0fe21e76cd571a729aad0a1d",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/executor.py",
+      "published": "simulation/viola_gpu/staged_control/executor.py",
+      "source_sha256": "56a1b1763ae5b5a043f9bd28fe1fc26ccec5988d858594718db9049314afa175",
+      "published_sha256": "56a1b1763ae5b5a043f9bd28fe1fc26ccec5988d858594718db9049314afa175",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/online_plan.py",
+      "published": "simulation/viola_gpu/staged_control/online_plan.py",
+      "source_sha256": "1933812f4963deb052e54e0b6d963be00903026145c74f5b46183bec4df88ab0",
+      "published_sha256": "1933812f4963deb052e54e0b6d963be00903026145c74f5b46183bec4df88ab0",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/physics.py",
+      "published": "simulation/viola_gpu/staged_control/physics.py",
+      "source_sha256": "a91ec602dd558eb5c208b5b4b35658df4f70b887c81e1a1d620a6b19fc2a114f",
+      "published_sha256": "a91ec602dd558eb5c208b5b4b35658df4f70b887c81e1a1d620a6b19fc2a114f",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/planner.py",
+      "published": "simulation/viola_gpu/staged_control/planner.py",
+      "source_sha256": "b4718486465eda3a73d6f0630a87310e7f2a7da1cdb7823e4c3d48df83975295",
+      "published_sha256": "d4a45aa5e3b22ecdf2abf9afc33ece1a2d5eeed5669625e29edd20949abe5267",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/preflight.py",
+      "published": "simulation/viola_gpu/staged_control/preflight.py",
+      "source_sha256": "6eafa6005193f3b93471cca00737bf50af2ddf43ce4ddb667315b5dbee715d69",
+      "published_sha256": "6eafa6005193f3b93471cca00737bf50af2ddf43ce4ddb667315b5dbee715d69",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/register_local.py",
+      "published": "simulation/viola_gpu/staged_control/register_local.py",
+      "source_sha256": "d322c9d102b3186adba63320fec6be1236cb46e53a0231b433b51468bf2de94b",
+      "published_sha256": "1a7ea307f35bc0bcaf6dd6f6839e964d2f2dd408f0c2627ab031d0a595d92f3f",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/render.py",
+      "published": "simulation/viola_gpu/staged_control/render.py",
+      "source_sha256": "50280f2135eb85bf8ef9091d67abad865899e977cfd304f80a6bb09035a0bf81",
+      "published_sha256": "50280f2135eb85bf8ef9091d67abad865899e977cfd304f80a6bb09035a0bf81",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/rollout.py",
+      "published": "simulation/viola_gpu/staged_control/rollout.py",
+      "source_sha256": "ed83ac3d7f7e438fb07a4c6c9417f5cd29c6deb3e779f718aa565264b4cdeecb",
+      "published_sha256": "ed83ac3d7f7e438fb07a4c6c9417f5cd29c6deb3e779f718aa565264b4cdeecb",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/routes.py",
+      "published": "simulation/viola_gpu/staged_control/routes.py",
+      "source_sha256": "fc71a9dfcbf6f28ceede85f1c23d11d411a8d111c7d2304e1c6547f02692c85e",
+      "published_sha256": "fc71a9dfcbf6f28ceede85f1c23d11d411a8d111c7d2304e1c6547f02692c85e",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/run.py",
+      "published": "simulation/viola_gpu/staged_control/run.py",
+      "source_sha256": "a872ee44a5baa0623cfeb87387677a9aa48f109d1ff617ad2fa192d53da8aa24",
+      "published_sha256": "a872ee44a5baa0623cfeb87387677a9aa48f109d1ff617ad2fa192d53da8aa24",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/summarize.py",
+      "published": "simulation/viola_gpu/staged_control/summarize.py",
+      "source_sha256": "16439e8112ed87f37cf9aa2df75294d3bf68d15e2d3665c612258e1179551c91",
+      "published_sha256": "2a9a9e157065665c5afd476936a4a531daddfed4024e4c381e077e29a67fbbda",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/validate_batch.py",
+      "published": "simulation/viola_gpu/staged_control/validate_batch.py",
+      "source_sha256": "ca00e9438a1bded852ea77884e6d1d4d135c207fb701028168f76076b20ee32c",
+      "published_sha256": "ca00e9438a1bded852ea77884e6d1d4d135c207fb701028168f76076b20ee32c",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/backend.py",
+      "published": "simulation/viola_gpu/control_dataset/backend.py",
+      "source_sha256": "37f7124252d399ba57ea61af704d9f939bb17f6c4093395d702b4bbbedb0d642",
+      "published_sha256": "37f7124252d399ba57ea61af704d9f939bb17f6c4093395d702b4bbbedb0d642",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/batch.py",
+      "published": "simulation/viola_gpu/control_dataset/batch.py",
+      "source_sha256": "01e2ab31b4d7b48eb74d1c33dc8f21b785b0688562386c9d314fc69e633a4893",
+      "published_sha256": "01e2ab31b4d7b48eb74d1c33dc8f21b785b0688562386c9d314fc69e633a4893",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/check_backend.py",
+      "published": "simulation/viola_gpu/control_dataset/check_backend.py",
+      "source_sha256": "36f98fd168fcf3462a3c0c64bf713992fe1b254905645cba421cca87a87ee09b",
+      "published_sha256": "36f98fd168fcf3462a3c0c64bf713992fe1b254905645cba421cca87a87ee09b",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/check_contract.py",
+      "published": "simulation/viola_gpu/control_dataset/check_contract.py",
+      "source_sha256": "b0d2c2d9aa3b6828a8526712d10f9c446414771046d598edb8ed397a0a910841",
+      "published_sha256": "b0d2c2d9aa3b6828a8526712d10f9c446414771046d598edb8ed397a0a910841",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/collect.py",
+      "published": "simulation/viola_gpu/control_dataset/collect.py",
+      "source_sha256": "35c15bbb9ab5c349c3ac3ac3473f5ebf9e938a35f00b26fa9b9f8f7d43418ea0",
+      "published_sha256": "35c15bbb9ab5c349c3ac3ac3473f5ebf9e938a35f00b26fa9b9f8f7d43418ea0",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/contract.py",
+      "published": "simulation/viola_gpu/control_dataset/contract.py",
+      "source_sha256": "75dd5d85e02ded0410e69da5f473b586caeadc9ec521743077e6f84d43da72c9",
+      "published_sha256": "75dd5d85e02ded0410e69da5f473b586caeadc9ec521743077e6f84d43da72c9",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/dataset.py",
+      "published": "simulation/viola_gpu/control_dataset/dataset.py",
+      "source_sha256": "643b9839124bef0d0cfce41dd62c751dd39300990d361a2842fc3924722c1567",
+      "published_sha256": "643b9839124bef0d0cfce41dd62c751dd39300990d361a2842fc3924722c1567",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/export.py",
+      "published": "simulation/viola_gpu/control_dataset/export.py",
+      "source_sha256": "d6e1c5546cd84c2196843156e697b8abe9e4376a76cdd9777fe41c21c1e074ec",
+      "published_sha256": "d6e1c5546cd84c2196843156e697b8abe9e4376a76cdd9777fe41c21c1e074ec",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/finalize.py",
+      "published": "simulation/viola_gpu/control_dataset/finalize.py",
+      "source_sha256": "d887450bcfeba4a14d597c625aa61d0eebf3293e9467f2d6f9e0792012d84bdf",
+      "published_sha256": "4dfcc83d15d908ef07cc4b626e980339c3684cc67f4345f8786415cb0789d1d1",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/prepare.py",
+      "published": "simulation/viola_gpu/control_dataset/prepare.py",
+      "source_sha256": "6c5aafd9837958929135eeb8cc79a88a2a0af6523096530caeb19a476261906e",
+      "published_sha256": "6c5aafd9837958929135eeb8cc79a88a2a0af6523096530caeb19a476261906e",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/register_local.py",
+      "published": "simulation/viola_gpu/control_dataset/register_local.py",
+      "source_sha256": "3d8c43a8afa9feffd4823b7d1941ed83f5c5b6f6db4c47cac7726766c3d0033d",
+      "published_sha256": "aff9ffbd11b28fbc070eb5d4f6957104882b32ef0c2719f68b42f23d1d02f73d",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/validate.py",
+      "published": "simulation/viola_gpu/control_dataset/validate.py",
+      "source_sha256": "0e282b0101e91024447c060392ba380ba94de1c5ffeb8f750b397f6ecd35802a",
+      "published_sha256": "4aa6ac31f722b3830e18c2df717c5e440e281caff4dadf7689d10b6e9957fefa",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/verify_platform.py",
+      "published": "simulation/viola_gpu/control_dataset/verify_platform.py",
+      "source_sha256": "01e8a99961bb7de1cc651ba9283f821b457806a61f885cdacad9c2a14d0b5da9",
+      "published_sha256": "01e8a99961bb7de1cc651ba9283f821b457806a61f885cdacad9c2a14d0b5da9",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/README.md",
+      "published": "simulation/viola_gpu/control_dataset/README.md",
+      "source_sha256": "9a9f856c6418dc94845f99567f45f2d7368bac8e4e2897db60fb5382926b1966",
+      "published_sha256": "37aaa501e6d717523e6192fa1944798b53efad11327ef9642d039d7096bb64e1",
+      "text_adjusted_for_public_snapshot": true,
+      "editorial_rewrite": true
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/check_variants.py",
+      "published": "simulation/viola_gpu/control_dataset_expansion/check_variants.py",
+      "source_sha256": "0db14b976b629124855d357c8f990308dda540d8a732f19078757bf5592ce9aa",
+      "published_sha256": "0db14b976b629124855d357c8f990308dda540d8a732f19078757bf5592ce9aa",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/collect.py",
+      "published": "simulation/viola_gpu/control_dataset_expansion/collect.py",
+      "source_sha256": "ce455cec06446fa4008c1ddb4454532b2a1a2f9115b0a9d981a54f0f0d2d0780",
+      "published_sha256": "ce455cec06446fa4008c1ddb4454532b2a1a2f9115b0a9d981a54f0f0d2d0780",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/combine.py",
+      "published": "simulation/viola_gpu/control_dataset_expansion/combine.py",
+      "source_sha256": "a7ba0fc42b0c6db2f0e34cffb5dab70356c4d1b0997610877c5f837a6affd08c",
+      "published_sha256": "a7ba0fc42b0c6db2f0e34cffb5dab70356c4d1b0997610877c5f837a6affd08c",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/export_dataset.py",
+      "published": "simulation/viola_gpu/control_dataset_expansion/export_dataset.py",
+      "source_sha256": "3d503a26c90127dcad65f98b020af16d5043876d537998d778d70dbdb3a73dd2",
+      "published_sha256": "3d503a26c90127dcad65f98b020af16d5043876d537998d778d70dbdb3a73dd2",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/finalize.py",
+      "published": "simulation/viola_gpu/control_dataset_expansion/finalize.py",
+      "source_sha256": "ff22866063ff1c15b9feb11bf6951dd594d5fe049cc894d1503096ea67709ed6",
+      "published_sha256": "46aa934492d020997ae95aa89cdda8d8037149adc3e05e7a6699cf799917bbb9",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/finish_data.py",
+      "published": "simulation/viola_gpu/control_dataset_expansion/finish_data.py",
+      "source_sha256": "a0f55a572d9de5b1bbab1904cefeea50da3dfbbd57ec68db2e1bf5eac15fe903",
+      "published_sha256": "a0f55a572d9de5b1bbab1904cefeea50da3dfbbd57ec68db2e1bf5eac15fe903",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/make_plan.py",
+      "published": "simulation/viola_gpu/control_dataset_expansion/make_plan.py",
+      "source_sha256": "a4254fb2b5d6fb4b555df83fbbd60b0e95cacc52d4c2295b0826b611b715912b",
+      "published_sha256": "a4254fb2b5d6fb4b555df83fbbd60b0e95cacc52d4c2295b0826b611b715912b",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/prepare.py",
+      "published": "simulation/viola_gpu/control_dataset_expansion/prepare.py",
+      "source_sha256": "f8f853e920da6b77c7470cbc2165aef71d1c1d9058df7e1bcbd80a8085a75bab",
+      "published_sha256": "f8f853e920da6b77c7470cbc2165aef71d1c1d9058df7e1bcbd80a8085a75bab",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/schedule.py",
+      "published": "simulation/viola_gpu/control_dataset_expansion/schedule.py",
+      "source_sha256": "3387c41d23cca80db4ab120b68dac5540093b70ca9942cb95374af4063596c01",
+      "published_sha256": "3387c41d23cca80db4ab120b68dac5540093b70ca9942cb95374af4063596c01",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/variants.py",
+      "published": "simulation/viola_gpu/control_dataset_expansion/variants.py",
+      "source_sha256": "8c44549fd3a1ef42ae580b9db875b727f93024cc56d7c8327f0ff7f7042bc0cf",
+      "published_sha256": "8c44549fd3a1ef42ae580b9db875b727f93024cc56d7c8327f0ff7f7042bc0cf",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/verify.py",
+      "published": "simulation/viola_gpu/control_dataset_expansion/verify.py",
+      "source_sha256": "416f5d12f1eca464a63f9da4adda2b43c5a767c44dd38bb449e7ee4feff76740",
+      "published_sha256": "416f5d12f1eca464a63f9da4adda2b43c5a767c44dd38bb449e7ee4feff76740",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/README.md",
+      "published": "simulation/viola_gpu/control_dataset_expansion/README.md",
+      "source_sha256": "bfc56afdfc756a73639460ae9a82f454307918bc3cd2050fcdf3ba86c8ba3870",
+      "published_sha256": "e83bc55e653cb79bb1e327f99e665e369098358c87cd88949546d77a58715e40",
+      "text_adjusted_for_public_snapshot": true,
+      "editorial_rewrite": true
+    },
+    {
+      "source": "remote/viola_gpu/measured_scene/measurements.json",
+      "published": "simulation/viola_gpu/measured_scene/measurements.json",
+      "source_sha256": "afd54babfa4cff53ddcba9f216eed15886596cffd602a5b7eb5ef90264783ac6",
+      "published_sha256": "afd54babfa4cff53ddcba9f216eed15886596cffd602a5b7eb5ef90264783ac6",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/identification_full/current_model.json",
+      "published": "simulation/viola_gpu/identification_full/current_model.json",
+      "source_sha256": "5cc5bc733280f2c0608114e9384ca67e9614c09557ee9bc25ef232baa78d771a",
+      "published_sha256": "427d05dde0f55cbedc55c661ac9c6fbbbff8daf0efc02d44f4f9f700609211ec",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/control_integrated/current_controller.json",
+      "published": "simulation/viola_gpu/control_integrated/current_controller.json",
+      "source_sha256": "c18e07f4838f55860e5d51047d02dbeb4dde4ef52c1dd4351b71a392824ecb82",
+      "published_sha256": "c18e07f4838f55860e5d51047d02dbeb4dde4ef52c1dd4351b71a392824ecb82",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_integrated/selection.json",
+      "published": "simulation/viola_gpu/control_integrated/selection.json",
+      "source_sha256": "b37846158e93cb9c82fddfa0f4407c797e0ec35da1fdbb0da4a1587cac15c11a",
+      "published_sha256": "383729703c55edd4d7cbd92c98f4fb6350a82945efa7264a088f065b6415b1c0",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/current_controller.json",
+      "published": "simulation/viola_gpu/staged_control/current_controller.json",
+      "source_sha256": "076a42273dc8163c4530899cd21f1e7577d533144f50f31f767c6eda851fff63",
+      "published_sha256": "076a42273dc8163c4530899cd21f1e7577d533144f50f31f767c6eda851fff63",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/parameters.json",
+      "published": "simulation/viola_gpu/staged_control/parameters.json",
+      "source_sha256": "7e9c81ed793430131774d3d01d429e4b6014449233248ef72640576b7676c8cb",
+      "published_sha256": "7e9c81ed793430131774d3d01d429e4b6014449233248ef72640576b7676c8cb",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/final_validation_preregistration.json",
+      "published": "simulation/viola_gpu/staged_control/final_validation_preregistration.json",
+      "source_sha256": "b38cf9b41c1ff519ac5743e983a436a094d64433504370ad2605b0cc0ba2ce74",
+      "published_sha256": "b38cf9b41c1ff519ac5743e983a436a094d64433504370ad2605b0cc0ba2ce74",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/preregistration.json",
+      "published": "simulation/viola_gpu/control_dataset/preregistration.json",
+      "source_sha256": "95c7354251e708ccd59940cb972f595b9610d359563f312ff5541a1ba8b9d0d9",
+      "published_sha256": "95c7354251e708ccd59940cb972f595b9610d359563f312ff5541a1ba8b9d0d9",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/preregistration.json",
+      "published": "simulation/viola_gpu/control_dataset_expansion/preregistration.json",
+      "source_sha256": "d7315ec88073fc752e806dd81421db691e823825b974cd1df7b682a28f61f285",
+      "published_sha256": "d7315ec88073fc752e806dd81421db691e823825b974cd1df7b682a28f61f285",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/supplement_plan.json",
+      "published": "simulation/viola_gpu/control_dataset_expansion/supplement_plan.json",
+      "source_sha256": "0d8f68f45ebc6d4ab5fcef7cdc2bb4cfca01678efcdd0e882df2f63cd5536139",
+      "published_sha256": "0d8f68f45ebc6d4ab5fcef7cdc2bb4cfca01678efcdd0e882df2f63cd5536139",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/combined_preregistration.json",
+      "published": "simulation/viola_gpu/control_dataset_expansion/combined_preregistration.json",
+      "source_sha256": "41785473e8e9bbf8e19df4f4dbff81a0f21742aedee69b7c11aff5ba5ea3adff",
+      "published_sha256": "41785473e8e9bbf8e19df4f4dbff81a0f21742aedee69b7c11aff5ba5ea3adff",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_sim/exp1_policy.py",
+      "published": "simulation/viola_sim/exp1_policy.py",
+      "source_sha256": "469813e8273415e11157bc491e5d0ddadd8259308496059d2569e94b5f512076",
+      "published_sha256": "469813e8273415e11157bc491e5d0ddadd8259308496059d2569e94b5f512076",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_sim/kinematics.py",
+      "published": "simulation/viola_sim/kinematics.py",
+      "source_sha256": "e36dc44549d1ce39633d254a8ba0cc7db4ee41dee22a29f275cdc5f8b69c79ae",
+      "published_sha256": "e36dc44549d1ce39633d254a8ba0cc7db4ee41dee22a29f275cdc5f8b69c79ae",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_sim/task_metrics.py",
+      "published": "simulation/viola_sim/task_metrics.py",
+      "source_sha256": "9867a041929725ba23baf8b29e3ba1dcca4ff879a6c604d2ea2c4ea0d728a83c",
+      "published_sha256": "9867a041929725ba23baf8b29e3ba1dcca4ff879a6c604d2ea2c4ea0d728a83c",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_sim/tray_geometry.py",
+      "published": "simulation/viola_sim/tray_geometry.py",
+      "source_sha256": "785c2bb8502bfafe67da71aa01820ed76425ba80ecee113ae2b1b9f0b04d7393",
+      "published_sha256": "785c2bb8502bfafe67da71aa01820ed76425ba80ecee113ae2b1b9f0b04d7393",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_sim/generate_scene.py",
+      "published": "simulation/viola_sim/generate_scene.py",
+      "source_sha256": "2e3de5738991368f0ecbe2034f8825b4222aad5889618e590c971a35e00e5ab6",
+      "published_sha256": "2e3de5738991368f0ecbe2034f8825b4222aad5889618e590c971a35e00e5ab6",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_sim/task.json",
+      "published": "simulation/viola_sim/task.json",
+      "source_sha256": "4a3195a14afce0a16e5382cca9cd0792b701313923d721f3f822d02deeb5fd6d",
+      "published_sha256": "4a3195a14afce0a16e5382cca9cd0792b701313923d721f3f822d02deeb5fd6d",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_sim/calibration.official_nominal.json",
+      "published": "simulation/viola_sim/calibration.official_nominal.json",
+      "source_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+      "published_sha256": "ae43d3bfed1cc9a33fae79f2e448228848bdf2e6b6c87335f7790b91998a7d8c",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_sim/calibration.template.json",
+      "published": "simulation/viola_sim/calibration.template.json",
+      "source_sha256": "b19faf5678e31160ed699b67ba267ff0a9de559be7b7560b76eb5387023c44f4",
+      "published_sha256": "b19faf5678e31160ed699b67ba267ff0a9de559be7b7560b76eb5387023c44f4",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/gpu_idle_guard.py",
+      "published": "simulation/tools/gpu_idle_guard.py",
+      "source_sha256": "4c5f853e674efcdb825cef7a8bc6e0b823f4e34c0881fcd4197550cd79f5d54c",
+      "published_sha256": "d7851fd7bbf8c91e2a33d8b8491dd4c3b0ec57ab2ac08ed3cc8280ae062bb008",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/audit/command_outcomes.jsonl",
+      "published": "data/pilot/audit/command_outcomes.jsonl",
+      "source_sha256": "a696386559009e59fc8095372b5ab26914b37bdbf7de6c77e94dda58577a5694",
+      "published_sha256": "a696386559009e59fc8095372b5ab26914b37bdbf7de6c77e94dda58577a5694",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/audit/negative_commands.jsonl",
+      "published": "data/pilot/audit/negative_commands.jsonl",
+      "source_sha256": "599c9dfa1e2fc27bc7257455de9649aa81f0c75a01e82369a4d2b02e216db26a",
+      "published_sha256": "599c9dfa1e2fc27bc7257455de9649aa81f0c75a01e82369a4d2b02e216db26a",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/audit/quarantine.jsonl",
+      "published": "data/pilot/audit/quarantine.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/0bdfa9f2deefadb00c49561c.png",
+      "published": "data/pilot/images/0bdfa9f2deefadb00c49561c.png",
+      "source_sha256": "d915eb3dd9888c53c3eb9066a571a332c87eadf6c9da828d937a70407a19b8d0",
+      "published_sha256": "d915eb3dd9888c53c3eb9066a571a332c87eadf6c9da828d937a70407a19b8d0",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/0e01d6a1d00a1f9ef8980fd4.png",
+      "published": "data/pilot/images/0e01d6a1d00a1f9ef8980fd4.png",
+      "source_sha256": "dea57ac1eb881ce99dc9032b46caa8d5c5af3ff0ca4b400bd88d85ba9e384fec",
+      "published_sha256": "dea57ac1eb881ce99dc9032b46caa8d5c5af3ff0ca4b400bd88d85ba9e384fec",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/16e58a4ac9e93e6cec149151.png",
+      "published": "data/pilot/images/16e58a4ac9e93e6cec149151.png",
+      "source_sha256": "671a67626a30cbd97efb9115046eb530fd44aa43d148ea5bb931da09b40c75b5",
+      "published_sha256": "671a67626a30cbd97efb9115046eb530fd44aa43d148ea5bb931da09b40c75b5",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/2867c304eafb27669454371b.png",
+      "published": "data/pilot/images/2867c304eafb27669454371b.png",
+      "source_sha256": "ccb7a9740b643697cbadeb361f26df098d11f4a25446372a633aaca2a0d6dc93",
+      "published_sha256": "ccb7a9740b643697cbadeb361f26df098d11f4a25446372a633aaca2a0d6dc93",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/30684f7e2fd4ef793190311b.png",
+      "published": "data/pilot/images/30684f7e2fd4ef793190311b.png",
+      "source_sha256": "c68f5120f98543a8f1d74aebd80435f565709b53eb90aba4f3b3fa303d1dd984",
+      "published_sha256": "c68f5120f98543a8f1d74aebd80435f565709b53eb90aba4f3b3fa303d1dd984",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/33d3d71f9657efe22584ca8d.png",
+      "published": "data/pilot/images/33d3d71f9657efe22584ca8d.png",
+      "source_sha256": "c03abc6391d7574ea180d3510258cc23d1625b149f0714a88cdc86769305eeb2",
+      "published_sha256": "c03abc6391d7574ea180d3510258cc23d1625b149f0714a88cdc86769305eeb2",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/343a91e8f8bc470dc2768eaf.png",
+      "published": "data/pilot/images/343a91e8f8bc470dc2768eaf.png",
+      "source_sha256": "e765e05cccf1eaa5e634168cafab46c591f70e13644055c107352f69fd8434b4",
+      "published_sha256": "e765e05cccf1eaa5e634168cafab46c591f70e13644055c107352f69fd8434b4",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/382435080584dab96e87cf03.png",
+      "published": "data/pilot/images/382435080584dab96e87cf03.png",
+      "source_sha256": "a08cbcb9bc99c7ad92cd5c1914f7d9ab13c0dadebdec56cd6abc7a22147ec19d",
+      "published_sha256": "a08cbcb9bc99c7ad92cd5c1914f7d9ab13c0dadebdec56cd6abc7a22147ec19d",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/43f58c4f67dc4801e47446b8.png",
+      "published": "data/pilot/images/43f58c4f67dc4801e47446b8.png",
+      "source_sha256": "2110a942c76e3074066511e3980252c038af0a0a7ac5036a838ee9a41ab97f3b",
+      "published_sha256": "2110a942c76e3074066511e3980252c038af0a0a7ac5036a838ee9a41ab97f3b",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/4f7386813f28652c61b5cef1.png",
+      "published": "data/pilot/images/4f7386813f28652c61b5cef1.png",
+      "source_sha256": "32cbd6c6f50b1987fd5ec70990bed27853c90e73f13243e645014f7f745c4771",
+      "published_sha256": "32cbd6c6f50b1987fd5ec70990bed27853c90e73f13243e645014f7f745c4771",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/57d740b825b96a39fba9630b.png",
+      "published": "data/pilot/images/57d740b825b96a39fba9630b.png",
+      "source_sha256": "5d01dd33533802748b169ee68fbfe6735cb65499140e7eb0320121726cb969ca",
+      "published_sha256": "5d01dd33533802748b169ee68fbfe6735cb65499140e7eb0320121726cb969ca",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/5fe1b85bd328990eebc34f25.png",
+      "published": "data/pilot/images/5fe1b85bd328990eebc34f25.png",
+      "source_sha256": "010d3df5e2e5d802b615a2b1809b7f5ff0c393d21a789ec3167f57b81243926c",
+      "published_sha256": "010d3df5e2e5d802b615a2b1809b7f5ff0c393d21a789ec3167f57b81243926c",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/685dbf2975ba7b806b9ee642.png",
+      "published": "data/pilot/images/685dbf2975ba7b806b9ee642.png",
+      "source_sha256": "fa6b0d79e31b3004d876f47e5a0d0d8f5eef7e902a590ccc0d6742df1651a8d2",
+      "published_sha256": "fa6b0d79e31b3004d876f47e5a0d0d8f5eef7e902a590ccc0d6742df1651a8d2",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/69c4efda96350e3818802ad3.png",
+      "published": "data/pilot/images/69c4efda96350e3818802ad3.png",
+      "source_sha256": "0d64b2b366bcba39b037cea1c417ee0f9d80dcbd3642baa7e1bdfa03a6bb2781",
+      "published_sha256": "0d64b2b366bcba39b037cea1c417ee0f9d80dcbd3642baa7e1bdfa03a6bb2781",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/6e4202f282a394f6b2511b74.png",
+      "published": "data/pilot/images/6e4202f282a394f6b2511b74.png",
+      "source_sha256": "610234461cd3dbed687988864b1ae8499ea5cd4e21ef09638448a84c7a1780ef",
+      "published_sha256": "610234461cd3dbed687988864b1ae8499ea5cd4e21ef09638448a84c7a1780ef",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/713aecd0dc417f8f25a36e90.png",
+      "published": "data/pilot/images/713aecd0dc417f8f25a36e90.png",
+      "source_sha256": "edc7ddaa35f84fada18f3a61ba40f79164c0fa087365a335ac064c53f1c2f3a8",
+      "published_sha256": "edc7ddaa35f84fada18f3a61ba40f79164c0fa087365a335ac064c53f1c2f3a8",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/75f228a5637fc0be893bacf1.png",
+      "published": "data/pilot/images/75f228a5637fc0be893bacf1.png",
+      "source_sha256": "b95527a7188d1fb21013e72ab4f32b41930d4c8834e592690b2766eac7d86c5f",
+      "published_sha256": "b95527a7188d1fb21013e72ab4f32b41930d4c8834e592690b2766eac7d86c5f",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/7a3fbb7027a5c90dd5d656f8.png",
+      "published": "data/pilot/images/7a3fbb7027a5c90dd5d656f8.png",
+      "source_sha256": "4ac717cecaa7d64d62e2cd1482957c0b2a6fd91b5dd14f489d2f36cd15cf80e7",
+      "published_sha256": "4ac717cecaa7d64d62e2cd1482957c0b2a6fd91b5dd14f489d2f36cd15cf80e7",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/7d6d9c9e69d196162777447e.png",
+      "published": "data/pilot/images/7d6d9c9e69d196162777447e.png",
+      "source_sha256": "64e39c40cb112e7799279e3c81ead913bf1386802145a3b269b28c71db1104a9",
+      "published_sha256": "64e39c40cb112e7799279e3c81ead913bf1386802145a3b269b28c71db1104a9",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/91694243bdef0bd5011a022a.png",
+      "published": "data/pilot/images/91694243bdef0bd5011a022a.png",
+      "source_sha256": "1a50ee0de57d2628b4b7b5daab78d54cfc32c4c4ea181b50eeb365882f98a4ab",
+      "published_sha256": "1a50ee0de57d2628b4b7b5daab78d54cfc32c4c4ea181b50eeb365882f98a4ab",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/947b744798c37c047653aae6.png",
+      "published": "data/pilot/images/947b744798c37c047653aae6.png",
+      "source_sha256": "e2545e7bddb78c000616700cae87ea970b4c37ca158b245e7cc98ed63071e797",
+      "published_sha256": "e2545e7bddb78c000616700cae87ea970b4c37ca158b245e7cc98ed63071e797",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/96ab9688d891eaddaf6c34c4.png",
+      "published": "data/pilot/images/96ab9688d891eaddaf6c34c4.png",
+      "source_sha256": "5e9022265a5b606aa750fc99a33a8a8b086cb384c6cb2e986b5afcb7f22d8f6d",
+      "published_sha256": "5e9022265a5b606aa750fc99a33a8a8b086cb384c6cb2e986b5afcb7f22d8f6d",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/a634dc648cf1df3ab3c23fa2.png",
+      "published": "data/pilot/images/a634dc648cf1df3ab3c23fa2.png",
+      "source_sha256": "63b28dbfa71f20b58e45fb03f95d224d4ca13e4859072a76df9ff12bffd38b48",
+      "published_sha256": "63b28dbfa71f20b58e45fb03f95d224d4ca13e4859072a76df9ff12bffd38b48",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/b498d6ad4821b9cac9d39c88.png",
+      "published": "data/pilot/images/b498d6ad4821b9cac9d39c88.png",
+      "source_sha256": "d915eb3dd9888c53c3eb9066a571a332c87eadf6c9da828d937a70407a19b8d0",
+      "published_sha256": "d915eb3dd9888c53c3eb9066a571a332c87eadf6c9da828d937a70407a19b8d0",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/c5cef151761cf5ae871b4086.png",
+      "published": "data/pilot/images/c5cef151761cf5ae871b4086.png",
+      "source_sha256": "a4a6a5177e69b45f804cc935fc3615f7c018626b5532e0ad2a359137a3167822",
+      "published_sha256": "a4a6a5177e69b45f804cc935fc3615f7c018626b5532e0ad2a359137a3167822",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/c5e485a4adf39128ff9d2dcb.png",
+      "published": "data/pilot/images/c5e485a4adf39128ff9d2dcb.png",
+      "source_sha256": "0fdda9496182686ebc11ebc5ffa6521b4b13b6d9db3a225870f9725731d7ae39",
+      "published_sha256": "0fdda9496182686ebc11ebc5ffa6521b4b13b6d9db3a225870f9725731d7ae39",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/images/ef66a437ecbe2d28dcb7719a.png",
+      "published": "data/pilot/images/ef66a437ecbe2d28dcb7719a.png",
+      "source_sha256": "9641635ea7b65f915a61f4069ae7170eb4144ebbf46e8c484286c053d077417e",
+      "published_sha256": "9641635ea7b65f915a61f4069ae7170eb4144ebbf46e8c484286c053d077417e",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/metadata.json",
+      "published": "data/pilot/metadata.json",
+      "source_sha256": "331f29c45ba311319d5d421429d80048a4c7e02a1e0194ad91ca59612d2c9afe",
+      "published_sha256": "331f29c45ba311319d5d421429d80048a4c7e02a1e0194ad91ca59612d2c9afe",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/schema.json",
+      "published": "data/pilot/schema.json",
+      "source_sha256": "b87ff8682ebe88437899c5111f2ec89b7fd69fe272145ca2c436e5ce59b6fc44",
+      "published_sha256": "b87ff8682ebe88437899c5111f2ec89b7fd69fe272145ca2c436e5ce59b6fc44",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/sources.json",
+      "published": "data/pilot/sources.json",
+      "source_sha256": "1ff6d7c078fb856e8b986819cb864ff9404ecf67210e39c07fea2b6c7cd774cd",
+      "published_sha256": "1ff6d7c078fb856e8b986819cb864ff9404ecf67210e39c07fea2b6c7cd774cd",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/splits/test.jsonl",
+      "published": "data/pilot/splits/test.jsonl",
+      "source_sha256": "fdacd85a7b3d3e5a4e3c706dd1f19a6efa54e1ebe3bc3719f6d760b89f6f5c23",
+      "published_sha256": "fdacd85a7b3d3e5a4e3c706dd1f19a6efa54e1ebe3bc3719f6d760b89f6f5c23",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/splits/train.jsonl",
+      "published": "data/pilot/splits/train.jsonl",
+      "source_sha256": "4fd8a37378aa0a8a96c22c037260184f8e0a3b5c6a77644380f20aadda897a5b",
+      "published_sha256": "4fd8a37378aa0a8a96c22c037260184f8e0a3b5c6a77644380f20aadda897a5b",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/splits/validation.jsonl",
+      "published": "data/pilot/splits/validation.jsonl",
+      "source_sha256": "4365f6fc157b1ebf6159569393b5157c174ee41ab7d8e3c9eb8fc80f9b5ddd40",
+      "published_sha256": "4365f6fc157b1ebf6159569393b5157c174ee41ab7d8e3c9eb8fc80f9b5ddd40",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_20261207_pilot_v1/validation.json",
+      "published": "data/pilot/validation.json",
+      "source_sha256": "c65157bdfaeda89ef26c39f1e18f24eab030594b4f67abeb3ec212c5158d9b76",
+      "published_sha256": "c65157bdfaeda89ef26c39f1e18f24eab030594b4f67abeb3ec212c5158d9b76",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/audit/command_outcomes.jsonl",
+      "published": "data/expanded/audit/command_outcomes.jsonl",
+      "source_sha256": "b7645369751f26a931705f001d38caea054f9d797771082fc23b3a27b46fa647",
+      "published_sha256": "b7645369751f26a931705f001d38caea054f9d797771082fc23b3a27b46fa647",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/audit/negative_commands.jsonl",
+      "published": "data/expanded/audit/negative_commands.jsonl",
+      "source_sha256": "a38d501da63e5e759ded1f87a9ec7b63676e7bd0f697dedc31741b66b6581439",
+      "published_sha256": "a38d501da63e5e759ded1f87a9ec7b63676e7bd0f697dedc31741b66b6581439",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/audit/planning_failures.jsonl",
+      "published": "data/expanded/audit/planning_failures.jsonl",
+      "source_sha256": "1f8eba91d9b50436303ccc2dcf0172f8981ce447bcebb93b65a3cf6a9cfde502",
+      "published_sha256": "1f8eba91d9b50436303ccc2dcf0172f8981ce447bcebb93b65a3cf6a9cfde502",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/audit/quarantine.jsonl",
+      "published": "data/expanded/audit/quarantine.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/005879f8a011ceb720bac39b.png",
+      "published": "data/expanded/images/005879f8a011ceb720bac39b.png",
+      "source_sha256": "f954f8fa006c9f727a7ba6b8d8292bba1023d69f75f9f10349f5eee5bfdfbc13",
+      "published_sha256": "f954f8fa006c9f727a7ba6b8d8292bba1023d69f75f9f10349f5eee5bfdfbc13",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/01b255cc59fb57ae098a828b.png",
+      "published": "data/expanded/images/01b255cc59fb57ae098a828b.png",
+      "source_sha256": "8089d889892e2373a430fa70e212e7213d7c3ca6ba36f95da6f0208c0d041752",
+      "published_sha256": "8089d889892e2373a430fa70e212e7213d7c3ca6ba36f95da6f0208c0d041752",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/01f452208c27966d3d244c28.png",
+      "published": "data/expanded/images/01f452208c27966d3d244c28.png",
+      "source_sha256": "d2f4c5e07db5d3ebc73a15a104fe26a36e6ff8b2e66a1bbfe268d91a19b587d0",
+      "published_sha256": "d2f4c5e07db5d3ebc73a15a104fe26a36e6ff8b2e66a1bbfe268d91a19b587d0",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/04c15b72f01e32d2f4e5efb1.png",
+      "published": "data/expanded/images/04c15b72f01e32d2f4e5efb1.png",
+      "source_sha256": "bbe561b9f9cc4dfeafce8b1286e38515ef453674d14371eaa5b3125504df2590",
+      "published_sha256": "bbe561b9f9cc4dfeafce8b1286e38515ef453674d14371eaa5b3125504df2590",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/0b218e4df4a812884257e3dd.png",
+      "published": "data/expanded/images/0b218e4df4a812884257e3dd.png",
+      "source_sha256": "903876a949e27189f432b2470f5fafaacb0811d2587ec0e31ac72af873ea44d7",
+      "published_sha256": "903876a949e27189f432b2470f5fafaacb0811d2587ec0e31ac72af873ea44d7",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/0bdfa9f2deefadb00c49561c.png",
+      "published": "data/expanded/images/0bdfa9f2deefadb00c49561c.png",
+      "source_sha256": "d915eb3dd9888c53c3eb9066a571a332c87eadf6c9da828d937a70407a19b8d0",
+      "published_sha256": "d915eb3dd9888c53c3eb9066a571a332c87eadf6c9da828d937a70407a19b8d0",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/0e01d6a1d00a1f9ef8980fd4.png",
+      "published": "data/expanded/images/0e01d6a1d00a1f9ef8980fd4.png",
+      "source_sha256": "dea57ac1eb881ce99dc9032b46caa8d5c5af3ff0ca4b400bd88d85ba9e384fec",
+      "published_sha256": "dea57ac1eb881ce99dc9032b46caa8d5c5af3ff0ca4b400bd88d85ba9e384fec",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/12eb0d556d5438c53fce9342.png",
+      "published": "data/expanded/images/12eb0d556d5438c53fce9342.png",
+      "source_sha256": "7c380c41f4d4584b2a5ebc24e3ef037565e68a82d6a2c965687021e0d747761a",
+      "published_sha256": "7c380c41f4d4584b2a5ebc24e3ef037565e68a82d6a2c965687021e0d747761a",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/133d1046d624b5849ea58307.png",
+      "published": "data/expanded/images/133d1046d624b5849ea58307.png",
+      "source_sha256": "ea95c29c60ffdfb609ed77cdf9cd8567fadc0b37c439efa1016c4bfc838b57b9",
+      "published_sha256": "ea95c29c60ffdfb609ed77cdf9cd8567fadc0b37c439efa1016c4bfc838b57b9",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/16e58a4ac9e93e6cec149151.png",
+      "published": "data/expanded/images/16e58a4ac9e93e6cec149151.png",
+      "source_sha256": "671a67626a30cbd97efb9115046eb530fd44aa43d148ea5bb931da09b40c75b5",
+      "published_sha256": "671a67626a30cbd97efb9115046eb530fd44aa43d148ea5bb931da09b40c75b5",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/18b28ab6e6eda72850552f79.png",
+      "published": "data/expanded/images/18b28ab6e6eda72850552f79.png",
+      "source_sha256": "10af022171c7e7608498bba1191287648fbc565148eaaaa0fe4df6c00705259d",
+      "published_sha256": "10af022171c7e7608498bba1191287648fbc565148eaaaa0fe4df6c00705259d",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/1c18201fcfc805c9116cdd9d.png",
+      "published": "data/expanded/images/1c18201fcfc805c9116cdd9d.png",
+      "source_sha256": "39956d69bc0a469cf41a9fd5fb0e26141f879e046020bfa7c842497ea1106e86",
+      "published_sha256": "39956d69bc0a469cf41a9fd5fb0e26141f879e046020bfa7c842497ea1106e86",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/2867c304eafb27669454371b.png",
+      "published": "data/expanded/images/2867c304eafb27669454371b.png",
+      "source_sha256": "ccb7a9740b643697cbadeb361f26df098d11f4a25446372a633aaca2a0d6dc93",
+      "published_sha256": "ccb7a9740b643697cbadeb361f26df098d11f4a25446372a633aaca2a0d6dc93",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/28e602020fe7684c3bf61943.png",
+      "published": "data/expanded/images/28e602020fe7684c3bf61943.png",
+      "source_sha256": "aa06d691882d8d70356219e85fe31a0fe24d17cf809ad5fb2936535ff93b59d5",
+      "published_sha256": "aa06d691882d8d70356219e85fe31a0fe24d17cf809ad5fb2936535ff93b59d5",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/2c8d62c31a486ecd51c5254f.png",
+      "published": "data/expanded/images/2c8d62c31a486ecd51c5254f.png",
+      "source_sha256": "5a8f3e7297f41c3bb145dbed33fd87222b88a1f374ba1e04d86522811643dbe4",
+      "published_sha256": "5a8f3e7297f41c3bb145dbed33fd87222b88a1f374ba1e04d86522811643dbe4",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/30152d2cc7cce057765b1db0.png",
+      "published": "data/expanded/images/30152d2cc7cce057765b1db0.png",
+      "source_sha256": "3b041ab0b2160e526701ce5d850ff9c2e5315f28167ca95a6fecff468c8d1943",
+      "published_sha256": "3b041ab0b2160e526701ce5d850ff9c2e5315f28167ca95a6fecff468c8d1943",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/30684f7e2fd4ef793190311b.png",
+      "published": "data/expanded/images/30684f7e2fd4ef793190311b.png",
+      "source_sha256": "c68f5120f98543a8f1d74aebd80435f565709b53eb90aba4f3b3fa303d1dd984",
+      "published_sha256": "c68f5120f98543a8f1d74aebd80435f565709b53eb90aba4f3b3fa303d1dd984",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/3195db7bbfaff918e72689df.png",
+      "published": "data/expanded/images/3195db7bbfaff918e72689df.png",
+      "source_sha256": "40cf48133eb4b7c5663b7ceb42e8360b2c833b7f5df6d65822eb9be7a06ad9f4",
+      "published_sha256": "40cf48133eb4b7c5663b7ceb42e8360b2c833b7f5df6d65822eb9be7a06ad9f4",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/33d3d71f9657efe22584ca8d.png",
+      "published": "data/expanded/images/33d3d71f9657efe22584ca8d.png",
+      "source_sha256": "c03abc6391d7574ea180d3510258cc23d1625b149f0714a88cdc86769305eeb2",
+      "published_sha256": "c03abc6391d7574ea180d3510258cc23d1625b149f0714a88cdc86769305eeb2",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/343a91e8f8bc470dc2768eaf.png",
+      "published": "data/expanded/images/343a91e8f8bc470dc2768eaf.png",
+      "source_sha256": "e765e05cccf1eaa5e634168cafab46c591f70e13644055c107352f69fd8434b4",
+      "published_sha256": "e765e05cccf1eaa5e634168cafab46c591f70e13644055c107352f69fd8434b4",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/36e3a417eb2f842eb6eafe9d.png",
+      "published": "data/expanded/images/36e3a417eb2f842eb6eafe9d.png",
+      "source_sha256": "a20af1e4f17ab7363ca83d90001ca81794a6505effdd29d5ab50987bc04a038a",
+      "published_sha256": "a20af1e4f17ab7363ca83d90001ca81794a6505effdd29d5ab50987bc04a038a",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/382435080584dab96e87cf03.png",
+      "published": "data/expanded/images/382435080584dab96e87cf03.png",
+      "source_sha256": "a08cbcb9bc99c7ad92cd5c1914f7d9ab13c0dadebdec56cd6abc7a22147ec19d",
+      "published_sha256": "a08cbcb9bc99c7ad92cd5c1914f7d9ab13c0dadebdec56cd6abc7a22147ec19d",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/3fc34372252039194145074c.png",
+      "published": "data/expanded/images/3fc34372252039194145074c.png",
+      "source_sha256": "417ceffa49a3271ddc95b96e93df9fb0dcd66a694d86ed6e0764b5ca82e52e5e",
+      "published_sha256": "417ceffa49a3271ddc95b96e93df9fb0dcd66a694d86ed6e0764b5ca82e52e5e",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/43f58c4f67dc4801e47446b8.png",
+      "published": "data/expanded/images/43f58c4f67dc4801e47446b8.png",
+      "source_sha256": "2110a942c76e3074066511e3980252c038af0a0a7ac5036a838ee9a41ab97f3b",
+      "published_sha256": "2110a942c76e3074066511e3980252c038af0a0a7ac5036a838ee9a41ab97f3b",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/4596352d3379bf8fecf74d14.png",
+      "published": "data/expanded/images/4596352d3379bf8fecf74d14.png",
+      "source_sha256": "7bbca79633755f5f82225de18bbf4910eef09b792a8658f77ee482b20dbe120e",
+      "published_sha256": "7bbca79633755f5f82225de18bbf4910eef09b792a8658f77ee482b20dbe120e",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/4d436f9abe50fe998643c58e.png",
+      "published": "data/expanded/images/4d436f9abe50fe998643c58e.png",
+      "source_sha256": "b222c45fbd2139e194866520b0926f79ecb13e394f22b8a1c91f3186aaa73456",
+      "published_sha256": "b222c45fbd2139e194866520b0926f79ecb13e394f22b8a1c91f3186aaa73456",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/4f7386813f28652c61b5cef1.png",
+      "published": "data/expanded/images/4f7386813f28652c61b5cef1.png",
+      "source_sha256": "32cbd6c6f50b1987fd5ec70990bed27853c90e73f13243e645014f7f745c4771",
+      "published_sha256": "32cbd6c6f50b1987fd5ec70990bed27853c90e73f13243e645014f7f745c4771",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/52231449d62d03278545fc68.png",
+      "published": "data/expanded/images/52231449d62d03278545fc68.png",
+      "source_sha256": "276e987a9b5e15928390d626bd37815276ca9f5dc5ebbf422472b745cef890e6",
+      "published_sha256": "276e987a9b5e15928390d626bd37815276ca9f5dc5ebbf422472b745cef890e6",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/523af51762f3e7ab3e233869.png",
+      "published": "data/expanded/images/523af51762f3e7ab3e233869.png",
+      "source_sha256": "df090a804e8b9697c45b9eafd820eb3e50530262880de8d6ed04eb930cee628b",
+      "published_sha256": "df090a804e8b9697c45b9eafd820eb3e50530262880de8d6ed04eb930cee628b",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/541521a4948fcec8762057a9.png",
+      "published": "data/expanded/images/541521a4948fcec8762057a9.png",
+      "source_sha256": "69e3eaee4f919832df8ec867aa5ba781c4d3aee53c2a92c81b8fd4dc5251f12d",
+      "published_sha256": "69e3eaee4f919832df8ec867aa5ba781c4d3aee53c2a92c81b8fd4dc5251f12d",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/57d740b825b96a39fba9630b.png",
+      "published": "data/expanded/images/57d740b825b96a39fba9630b.png",
+      "source_sha256": "5d01dd33533802748b169ee68fbfe6735cb65499140e7eb0320121726cb969ca",
+      "published_sha256": "5d01dd33533802748b169ee68fbfe6735cb65499140e7eb0320121726cb969ca",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/5a32144bc9a41a7baffec4cb.png",
+      "published": "data/expanded/images/5a32144bc9a41a7baffec4cb.png",
+      "source_sha256": "9a50e7e20f1cf6bbf912f473fb3efe2350edfad0e0b84eb8e333ed7256a24b39",
+      "published_sha256": "9a50e7e20f1cf6bbf912f473fb3efe2350edfad0e0b84eb8e333ed7256a24b39",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/5fe1b85bd328990eebc34f25.png",
+      "published": "data/expanded/images/5fe1b85bd328990eebc34f25.png",
+      "source_sha256": "010d3df5e2e5d802b615a2b1809b7f5ff0c393d21a789ec3167f57b81243926c",
+      "published_sha256": "010d3df5e2e5d802b615a2b1809b7f5ff0c393d21a789ec3167f57b81243926c",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/685dbf2975ba7b806b9ee642.png",
+      "published": "data/expanded/images/685dbf2975ba7b806b9ee642.png",
+      "source_sha256": "fa6b0d79e31b3004d876f47e5a0d0d8f5eef7e902a590ccc0d6742df1651a8d2",
+      "published_sha256": "fa6b0d79e31b3004d876f47e5a0d0d8f5eef7e902a590ccc0d6742df1651a8d2",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/69615bce64567df42c03894c.png",
+      "published": "data/expanded/images/69615bce64567df42c03894c.png",
+      "source_sha256": "aaedc747d26ca5e6c45ea53cbddc5636960d580cb68c71f7d17104dc21a93bc3",
+      "published_sha256": "aaedc747d26ca5e6c45ea53cbddc5636960d580cb68c71f7d17104dc21a93bc3",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/69c4efda96350e3818802ad3.png",
+      "published": "data/expanded/images/69c4efda96350e3818802ad3.png",
+      "source_sha256": "0d64b2b366bcba39b037cea1c417ee0f9d80dcbd3642baa7e1bdfa03a6bb2781",
+      "published_sha256": "0d64b2b366bcba39b037cea1c417ee0f9d80dcbd3642baa7e1bdfa03a6bb2781",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/6ad968d96c6c44bdc33623a8.png",
+      "published": "data/expanded/images/6ad968d96c6c44bdc33623a8.png",
+      "source_sha256": "2918d346980843f1af97815f30201a498a55d9d1e44c2b9a8c767845c245699b",
+      "published_sha256": "2918d346980843f1af97815f30201a498a55d9d1e44c2b9a8c767845c245699b",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/6e4202f282a394f6b2511b74.png",
+      "published": "data/expanded/images/6e4202f282a394f6b2511b74.png",
+      "source_sha256": "610234461cd3dbed687988864b1ae8499ea5cd4e21ef09638448a84c7a1780ef",
+      "published_sha256": "610234461cd3dbed687988864b1ae8499ea5cd4e21ef09638448a84c7a1780ef",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/713aecd0dc417f8f25a36e90.png",
+      "published": "data/expanded/images/713aecd0dc417f8f25a36e90.png",
+      "source_sha256": "edc7ddaa35f84fada18f3a61ba40f79164c0fa087365a335ac064c53f1c2f3a8",
+      "published_sha256": "edc7ddaa35f84fada18f3a61ba40f79164c0fa087365a335ac064c53f1c2f3a8",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/71dc8f2c6228a0cc0e7ac1f4.png",
+      "published": "data/expanded/images/71dc8f2c6228a0cc0e7ac1f4.png",
+      "source_sha256": "4bd6aaf4d6cefd32bb75892ca158520a2f15893285c5201fd8a1f322444b48d0",
+      "published_sha256": "4bd6aaf4d6cefd32bb75892ca158520a2f15893285c5201fd8a1f322444b48d0",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/7390591a6ab039398ab7aff1.png",
+      "published": "data/expanded/images/7390591a6ab039398ab7aff1.png",
+      "source_sha256": "747f612286f57941a6b1b2d2c3fb167807f5a69792bd31980d7b94ad6428ce95",
+      "published_sha256": "747f612286f57941a6b1b2d2c3fb167807f5a69792bd31980d7b94ad6428ce95",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/739a176871e5a526d14ac9a8.png",
+      "published": "data/expanded/images/739a176871e5a526d14ac9a8.png",
+      "source_sha256": "db997ec1284cab14172230ec815e7d609336144ef31e78dfc0ee568c514ef433",
+      "published_sha256": "db997ec1284cab14172230ec815e7d609336144ef31e78dfc0ee568c514ef433",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/75f228a5637fc0be893bacf1.png",
+      "published": "data/expanded/images/75f228a5637fc0be893bacf1.png",
+      "source_sha256": "b95527a7188d1fb21013e72ab4f32b41930d4c8834e592690b2766eac7d86c5f",
+      "published_sha256": "b95527a7188d1fb21013e72ab4f32b41930d4c8834e592690b2766eac7d86c5f",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/7a3fbb7027a5c90dd5d656f8.png",
+      "published": "data/expanded/images/7a3fbb7027a5c90dd5d656f8.png",
+      "source_sha256": "4ac717cecaa7d64d62e2cd1482957c0b2a6fd91b5dd14f489d2f36cd15cf80e7",
+      "published_sha256": "4ac717cecaa7d64d62e2cd1482957c0b2a6fd91b5dd14f489d2f36cd15cf80e7",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/7d6d9c9e69d196162777447e.png",
+      "published": "data/expanded/images/7d6d9c9e69d196162777447e.png",
+      "source_sha256": "64e39c40cb112e7799279e3c81ead913bf1386802145a3b269b28c71db1104a9",
+      "published_sha256": "64e39c40cb112e7799279e3c81ead913bf1386802145a3b269b28c71db1104a9",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/8388d23ec84398a38a3c9810.png",
+      "published": "data/expanded/images/8388d23ec84398a38a3c9810.png",
+      "source_sha256": "b7462bae89e681ba5bfbadbfca236c3dcb2ee0d22c58e1b1682c8379a384e67b",
+      "published_sha256": "b7462bae89e681ba5bfbadbfca236c3dcb2ee0d22c58e1b1682c8379a384e67b",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/8c5752396e8b5202d4a7822a.png",
+      "published": "data/expanded/images/8c5752396e8b5202d4a7822a.png",
+      "source_sha256": "890974feaed406413301cf8942f1da0a53fe6fd021dd0e160990a0d5241b0d1a",
+      "published_sha256": "890974feaed406413301cf8942f1da0a53fe6fd021dd0e160990a0d5241b0d1a",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/8ebda376ff38bd784d563f67.png",
+      "published": "data/expanded/images/8ebda376ff38bd784d563f67.png",
+      "source_sha256": "d1b8754de550f3c3cca6271fe1e440c1a667a10cc7ec6b4fafd61c172fbdaac6",
+      "published_sha256": "d1b8754de550f3c3cca6271fe1e440c1a667a10cc7ec6b4fafd61c172fbdaac6",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/8ecda56cb89eb920fca04e1a.png",
+      "published": "data/expanded/images/8ecda56cb89eb920fca04e1a.png",
+      "source_sha256": "d11ed06d8f1e840f3633f50bd206420d62e62db9abcc344c88886c413e4d79b4",
+      "published_sha256": "d11ed06d8f1e840f3633f50bd206420d62e62db9abcc344c88886c413e4d79b4",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/91694243bdef0bd5011a022a.png",
+      "published": "data/expanded/images/91694243bdef0bd5011a022a.png",
+      "source_sha256": "1a50ee0de57d2628b4b7b5daab78d54cfc32c4c4ea181b50eeb365882f98a4ab",
+      "published_sha256": "1a50ee0de57d2628b4b7b5daab78d54cfc32c4c4ea181b50eeb365882f98a4ab",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/947b744798c37c047653aae6.png",
+      "published": "data/expanded/images/947b744798c37c047653aae6.png",
+      "source_sha256": "e2545e7bddb78c000616700cae87ea970b4c37ca158b245e7cc98ed63071e797",
+      "published_sha256": "e2545e7bddb78c000616700cae87ea970b4c37ca158b245e7cc98ed63071e797",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/96ab9688d891eaddaf6c34c4.png",
+      "published": "data/expanded/images/96ab9688d891eaddaf6c34c4.png",
+      "source_sha256": "5e9022265a5b606aa750fc99a33a8a8b086cb384c6cb2e986b5afcb7f22d8f6d",
+      "published_sha256": "5e9022265a5b606aa750fc99a33a8a8b086cb384c6cb2e986b5afcb7f22d8f6d",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/96b3035e790686ddb5f271c6.png",
+      "published": "data/expanded/images/96b3035e790686ddb5f271c6.png",
+      "source_sha256": "1d796cb8d23c6a9a8a1ff233394d55d4a59ed9138e4ddd9b6871d4e86b5982b0",
+      "published_sha256": "1d796cb8d23c6a9a8a1ff233394d55d4a59ed9138e4ddd9b6871d4e86b5982b0",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/99c5afcf92d868c093512f01.png",
+      "published": "data/expanded/images/99c5afcf92d868c093512f01.png",
+      "source_sha256": "dc2e24a8c2ffb8754a2df2dfba706b8a2347752a73193a69a92a445d5cd99190",
+      "published_sha256": "dc2e24a8c2ffb8754a2df2dfba706b8a2347752a73193a69a92a445d5cd99190",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/9c7a961d3375e27418c4b94c.png",
+      "published": "data/expanded/images/9c7a961d3375e27418c4b94c.png",
+      "source_sha256": "45c518fca53065186fa538095e5e755caff3a8d53f7a7b6c20ea49ff30f4512d",
+      "published_sha256": "45c518fca53065186fa538095e5e755caff3a8d53f7a7b6c20ea49ff30f4512d",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/9cd4cd8158ecf2c476251dbc.png",
+      "published": "data/expanded/images/9cd4cd8158ecf2c476251dbc.png",
+      "source_sha256": "8320edd8bbced5a698bc5b9de5dea0aac1157d62bdcc6e1f4995b95dcf402340",
+      "published_sha256": "8320edd8bbced5a698bc5b9de5dea0aac1157d62bdcc6e1f4995b95dcf402340",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/9d646925e512af9490843b64.png",
+      "published": "data/expanded/images/9d646925e512af9490843b64.png",
+      "source_sha256": "fab974a64cb976518cc39237dfce51ab96a1742723ba134ce939fc615f7b5cb5",
+      "published_sha256": "fab974a64cb976518cc39237dfce51ab96a1742723ba134ce939fc615f7b5cb5",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/9e789b33968808a0d4ad9613.png",
+      "published": "data/expanded/images/9e789b33968808a0d4ad9613.png",
+      "source_sha256": "17c740e1fba0b53ddb5ce51dd0a01d8ea5c32e7e9a95c2638f32378253c0a3e0",
+      "published_sha256": "17c740e1fba0b53ddb5ce51dd0a01d8ea5c32e7e9a95c2638f32378253c0a3e0",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/a28258d633df2fc914dade5f.png",
+      "published": "data/expanded/images/a28258d633df2fc914dade5f.png",
+      "source_sha256": "94c7684e4c76a4ef8781e610609b4746ddef3988282fc704e6408379154169ae",
+      "published_sha256": "94c7684e4c76a4ef8781e610609b4746ddef3988282fc704e6408379154169ae",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/a5da01cf6c82f8d2590998f9.png",
+      "published": "data/expanded/images/a5da01cf6c82f8d2590998f9.png",
+      "source_sha256": "9b4398f24951e668286b1a3f540d2ddda585129e1ee84fa5cd3ab873752cd408",
+      "published_sha256": "9b4398f24951e668286b1a3f540d2ddda585129e1ee84fa5cd3ab873752cd408",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/a634dc648cf1df3ab3c23fa2.png",
+      "published": "data/expanded/images/a634dc648cf1df3ab3c23fa2.png",
+      "source_sha256": "63b28dbfa71f20b58e45fb03f95d224d4ca13e4859072a76df9ff12bffd38b48",
+      "published_sha256": "63b28dbfa71f20b58e45fb03f95d224d4ca13e4859072a76df9ff12bffd38b48",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/a75cbf0f73490f1276e24e18.png",
+      "published": "data/expanded/images/a75cbf0f73490f1276e24e18.png",
+      "source_sha256": "35b0c336f787c9f0641bbeb051d08abd543126cb028da6e90fd74f18d5bf35b4",
+      "published_sha256": "35b0c336f787c9f0641bbeb051d08abd543126cb028da6e90fd74f18d5bf35b4",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/ac7cfcd0d994fd0256f3eec7.png",
+      "published": "data/expanded/images/ac7cfcd0d994fd0256f3eec7.png",
+      "source_sha256": "8157ac2f77c0904007f81d6539176a2f249fb6b5837eb8bfc971d397c2d591c5",
+      "published_sha256": "8157ac2f77c0904007f81d6539176a2f249fb6b5837eb8bfc971d397c2d591c5",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/ad943a475cfaa87cf64e8ed5.png",
+      "published": "data/expanded/images/ad943a475cfaa87cf64e8ed5.png",
+      "source_sha256": "61210bef976073227618b6947163d2852ec4375c050d73a4f9599dacaf758f82",
+      "published_sha256": "61210bef976073227618b6947163d2852ec4375c050d73a4f9599dacaf758f82",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/aff01cc2557d8922251c506c.png",
+      "published": "data/expanded/images/aff01cc2557d8922251c506c.png",
+      "source_sha256": "ba5c284524a05f7bffdd20e5a9989d16f729b28569d0b06588801d614401f291",
+      "published_sha256": "ba5c284524a05f7bffdd20e5a9989d16f729b28569d0b06588801d614401f291",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/b250ae219fa5dae5762a8810.png",
+      "published": "data/expanded/images/b250ae219fa5dae5762a8810.png",
+      "source_sha256": "cf97513c60a7d38d3e4c2c556f6c289939c8e6e13aa9d0023c263db9a5cacb8e",
+      "published_sha256": "cf97513c60a7d38d3e4c2c556f6c289939c8e6e13aa9d0023c263db9a5cacb8e",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/b498d6ad4821b9cac9d39c88.png",
+      "published": "data/expanded/images/b498d6ad4821b9cac9d39c88.png",
+      "source_sha256": "d915eb3dd9888c53c3eb9066a571a332c87eadf6c9da828d937a70407a19b8d0",
+      "published_sha256": "d915eb3dd9888c53c3eb9066a571a332c87eadf6c9da828d937a70407a19b8d0",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/b4c8d17f91c1568ec126b257.png",
+      "published": "data/expanded/images/b4c8d17f91c1568ec126b257.png",
+      "source_sha256": "b5d3fb3d9b72f7d18729bedab14c6491b5e7769ea9be3cc7dfddc25b69ff20ed",
+      "published_sha256": "b5d3fb3d9b72f7d18729bedab14c6491b5e7769ea9be3cc7dfddc25b69ff20ed",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/b81f793552bd65059a2f1856.png",
+      "published": "data/expanded/images/b81f793552bd65059a2f1856.png",
+      "source_sha256": "ecd4c2dab2ba0a42bb9fd3c1188ec7eb364d1eb3a33be27d06e057d992bffc43",
+      "published_sha256": "ecd4c2dab2ba0a42bb9fd3c1188ec7eb364d1eb3a33be27d06e057d992bffc43",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/b83da8c5441768904aecf2a3.png",
+      "published": "data/expanded/images/b83da8c5441768904aecf2a3.png",
+      "source_sha256": "9c742eb1d87507ac0c15b458187fdc994f4cb029731dc71ceb1bae7840d39b29",
+      "published_sha256": "9c742eb1d87507ac0c15b458187fdc994f4cb029731dc71ceb1bae7840d39b29",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/bc173605a893d4aadaa25ebb.png",
+      "published": "data/expanded/images/bc173605a893d4aadaa25ebb.png",
+      "source_sha256": "c74c0a9a47c482e98d622c466aaab76a15d776f6c1bb80544cd00448f057e2d6",
+      "published_sha256": "c74c0a9a47c482e98d622c466aaab76a15d776f6c1bb80544cd00448f057e2d6",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/bc64b97f41248c87c3d7abb0.png",
+      "published": "data/expanded/images/bc64b97f41248c87c3d7abb0.png",
+      "source_sha256": "2d426b3b65125159ce2e34e8693a9d3a636f0fb64902dba7e598341023df6b5f",
+      "published_sha256": "2d426b3b65125159ce2e34e8693a9d3a636f0fb64902dba7e598341023df6b5f",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/bef3793abc2c6c56bccd4803.png",
+      "published": "data/expanded/images/bef3793abc2c6c56bccd4803.png",
+      "source_sha256": "3b1629cf7f48f101c857e225e71bf066a16b9fa8a33745c3b9533c2dc88f6f96",
+      "published_sha256": "3b1629cf7f48f101c857e225e71bf066a16b9fa8a33745c3b9533c2dc88f6f96",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/c51d1d4961c1b3b383424ad3.png",
+      "published": "data/expanded/images/c51d1d4961c1b3b383424ad3.png",
+      "source_sha256": "5f5a1f7489c8d74caa5d43f8f5955adc777b365a9df6585c07ef3d679ea150cd",
+      "published_sha256": "5f5a1f7489c8d74caa5d43f8f5955adc777b365a9df6585c07ef3d679ea150cd",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/c5cef151761cf5ae871b4086.png",
+      "published": "data/expanded/images/c5cef151761cf5ae871b4086.png",
+      "source_sha256": "a4a6a5177e69b45f804cc935fc3615f7c018626b5532e0ad2a359137a3167822",
+      "published_sha256": "a4a6a5177e69b45f804cc935fc3615f7c018626b5532e0ad2a359137a3167822",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/c5e485a4adf39128ff9d2dcb.png",
+      "published": "data/expanded/images/c5e485a4adf39128ff9d2dcb.png",
+      "source_sha256": "0fdda9496182686ebc11ebc5ffa6521b4b13b6d9db3a225870f9725731d7ae39",
+      "published_sha256": "0fdda9496182686ebc11ebc5ffa6521b4b13b6d9db3a225870f9725731d7ae39",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/c717d10d25ce7dfeefe0f4b4.png",
+      "published": "data/expanded/images/c717d10d25ce7dfeefe0f4b4.png",
+      "source_sha256": "9ecfff6859984b3d44c2dd016e13a06687f55327ba6b9443abf515d5bcbaf7f2",
+      "published_sha256": "9ecfff6859984b3d44c2dd016e13a06687f55327ba6b9443abf515d5bcbaf7f2",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/ca7a2812542c9e07feb826b5.png",
+      "published": "data/expanded/images/ca7a2812542c9e07feb826b5.png",
+      "source_sha256": "831313e7b665cbc8a9c09c6ff43323d8cf3c586ceb4f722f180e810614154be1",
+      "published_sha256": "831313e7b665cbc8a9c09c6ff43323d8cf3c586ceb4f722f180e810614154be1",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/cb29f573ffef1b535bf8863b.png",
+      "published": "data/expanded/images/cb29f573ffef1b535bf8863b.png",
+      "source_sha256": "cda549d5ab0d2d320fc3daaab05b7179b42c495e569fd298f64e12b51d1a8c41",
+      "published_sha256": "cda549d5ab0d2d320fc3daaab05b7179b42c495e569fd298f64e12b51d1a8c41",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/d524700b27acabd3ca5f4b0a.png",
+      "published": "data/expanded/images/d524700b27acabd3ca5f4b0a.png",
+      "source_sha256": "4dfcd44406738abcf29b102edd808bdef07ad5f10d113c28c772d7f735902255",
+      "published_sha256": "4dfcd44406738abcf29b102edd808bdef07ad5f10d113c28c772d7f735902255",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/d547de369447df3c32381df1.png",
+      "published": "data/expanded/images/d547de369447df3c32381df1.png",
+      "source_sha256": "24b2b57aaf8d210b840a1e03fe83b73335cd7fb3cc277b93b12663a1f438b601",
+      "published_sha256": "24b2b57aaf8d210b840a1e03fe83b73335cd7fb3cc277b93b12663a1f438b601",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/da571023c536148095a2bfd3.png",
+      "published": "data/expanded/images/da571023c536148095a2bfd3.png",
+      "source_sha256": "2799434512b76a96489901aebebc75595bcce3aca06ddcf6f2777a8bcdb8e6f0",
+      "published_sha256": "2799434512b76a96489901aebebc75595bcce3aca06ddcf6f2777a8bcdb8e6f0",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/db8f2b61f0054478e30900eb.png",
+      "published": "data/expanded/images/db8f2b61f0054478e30900eb.png",
+      "source_sha256": "4c00300ccf6b93d0e53d038f0d3bdbd97eb6ea56450b05c8d165ebbeef365a4f",
+      "published_sha256": "4c00300ccf6b93d0e53d038f0d3bdbd97eb6ea56450b05c8d165ebbeef365a4f",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/dea62b2e6c1666f854728f33.png",
+      "published": "data/expanded/images/dea62b2e6c1666f854728f33.png",
+      "source_sha256": "74d65b34b37ec6455d3f6d73b5b20c2f267c052b052afaf387d48dfb0b6f87fb",
+      "published_sha256": "74d65b34b37ec6455d3f6d73b5b20c2f267c052b052afaf387d48dfb0b6f87fb",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/dfa71d6ed6d75e51472a9444.png",
+      "published": "data/expanded/images/dfa71d6ed6d75e51472a9444.png",
+      "source_sha256": "2caadb8980db389a5a97709296a0905d1a83c3c8674f90ef81f1072768961158",
+      "published_sha256": "2caadb8980db389a5a97709296a0905d1a83c3c8674f90ef81f1072768961158",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/e01b86a22b498bcad60f8e21.png",
+      "published": "data/expanded/images/e01b86a22b498bcad60f8e21.png",
+      "source_sha256": "0e3299fb87a48a4d0df688ab6453d09af48ada7e92e5965e3e6fbc9cd001af8e",
+      "published_sha256": "0e3299fb87a48a4d0df688ab6453d09af48ada7e92e5965e3e6fbc9cd001af8e",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/e3a604a2e04f9da0ee814458.png",
+      "published": "data/expanded/images/e3a604a2e04f9da0ee814458.png",
+      "source_sha256": "681ad82fb35b757faee937f31654f4f2807fbc96856e4c78cd2042a055e47765",
+      "published_sha256": "681ad82fb35b757faee937f31654f4f2807fbc96856e4c78cd2042a055e47765",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/e4b56926a2ecc8f0aac4e678.png",
+      "published": "data/expanded/images/e4b56926a2ecc8f0aac4e678.png",
+      "source_sha256": "c7e64897fda3db7854c8c3956b9766bdd2f443ccc6838fa4f90b05d1b3e3eb7d",
+      "published_sha256": "c7e64897fda3db7854c8c3956b9766bdd2f443ccc6838fa4f90b05d1b3e3eb7d",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/ec1532e36cd0604ab852b755.png",
+      "published": "data/expanded/images/ec1532e36cd0604ab852b755.png",
+      "source_sha256": "2b082d9ec81d12e22ce06e6016aef8972a57359b0bf2a1e5662b938cbd0d33db",
+      "published_sha256": "2b082d9ec81d12e22ce06e6016aef8972a57359b0bf2a1e5662b938cbd0d33db",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/ee7c6e06309a34177f0e025b.png",
+      "published": "data/expanded/images/ee7c6e06309a34177f0e025b.png",
+      "source_sha256": "8c539f2143b1fd1b4de9b01c3b8571382d7b13fdfdab0fe8b1b9eec3f08eb51d",
+      "published_sha256": "8c539f2143b1fd1b4de9b01c3b8571382d7b13fdfdab0fe8b1b9eec3f08eb51d",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/ef66a437ecbe2d28dcb7719a.png",
+      "published": "data/expanded/images/ef66a437ecbe2d28dcb7719a.png",
+      "source_sha256": "9641635ea7b65f915a61f4069ae7170eb4144ebbf46e8c484286c053d077417e",
+      "published_sha256": "9641635ea7b65f915a61f4069ae7170eb4144ebbf46e8c484286c053d077417e",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/f04e43c7ec220abe81af7ff9.png",
+      "published": "data/expanded/images/f04e43c7ec220abe81af7ff9.png",
+      "source_sha256": "2f8f20ed8ce9ec96d33c86cec271761867784d0804888720623da06b4b85fc7b",
+      "published_sha256": "2f8f20ed8ce9ec96d33c86cec271761867784d0804888720623da06b4b85fc7b",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/fc15299e59b24589d54d00fb.png",
+      "published": "data/expanded/images/fc15299e59b24589d54d00fb.png",
+      "source_sha256": "8211d4430aa5d89503161a89cd9a21ba1f684856f96a43cdbdf0d4c33e84d720",
+      "published_sha256": "8211d4430aa5d89503161a89cd9a21ba1f684856f96a43cdbdf0d4c33e84d720",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/images/fe1fdb3419257f211b3abe02.png",
+      "published": "data/expanded/images/fe1fdb3419257f211b3abe02.png",
+      "source_sha256": "8c0d424d7582a408972df8d97ed82eebf708683ff74e9d647aec94ad2a6f4a11",
+      "published_sha256": "8c0d424d7582a408972df8d97ed82eebf708683ff74e9d647aec94ad2a6f4a11",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/metadata.json",
+      "published": "data/expanded/metadata.json",
+      "source_sha256": "506eb1bfb5b96410c75069bb9a37fd2579d53865c2e0305d3df0aa5dc4b8bb3f",
+      "published_sha256": "506eb1bfb5b96410c75069bb9a37fd2579d53865c2e0305d3df0aa5dc4b8bb3f",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/schema.json",
+      "published": "data/expanded/schema.json",
+      "source_sha256": "b87ff8682ebe88437899c5111f2ec89b7fd69fe272145ca2c436e5ce59b6fc44",
+      "published_sha256": "b87ff8682ebe88437899c5111f2ec89b7fd69fe272145ca2c436e5ce59b6fc44",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/sources.json",
+      "published": "data/expanded/sources.json",
+      "source_sha256": "90b8ffd04a317d76c88673b8baec95f7c1c0a09103aaa5ff3d60c7d00fc3ce75",
+      "published_sha256": "90b8ffd04a317d76c88673b8baec95f7c1c0a09103aaa5ff3d60c7d00fc3ce75",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/splits/test.jsonl",
+      "published": "data/expanded/splits/test.jsonl",
+      "source_sha256": "ac8bde6afd00f6812867254585115dffcfde9c2500af5b26fb4b4f354dc782f8",
+      "published_sha256": "ac8bde6afd00f6812867254585115dffcfde9c2500af5b26fb4b4f354dc782f8",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/splits/train.jsonl",
+      "published": "data/expanded/splits/train.jsonl",
+      "source_sha256": "fcff60e37b73e0fc341006019408595b30e5deff2268eef29b634c531623f0dc",
+      "published_sha256": "fcff60e37b73e0fc341006019408595b30e5deff2268eef29b634c531623f0dc",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/splits/validation.jsonl",
+      "published": "data/expanded/splits/validation.jsonl",
+      "source_sha256": "c98f88e703a2dc2eeb69b8e2244407cb13d05837f6eea9acc02fb48261dfd5a2",
+      "published_sha256": "c98f88e703a2dc2eeb69b8e2244407cb13d05837f6eea9acc02fb48261dfd5a2",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/control_dataset_expanded_20261207_v2/validation.json",
+      "published": "data/expanded/validation.json",
+      "source_sha256": "01ad1f5fff8a569a08212c5a7e54cb53e090918904aa4a56c6d13b85cad3df45",
+      "published_sha256": "01ad1f5fff8a569a08212c5a7e54cb53e090918904aa4a56c6d13b85cad3df45",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/staged_control/structured_results.json",
+      "published": "evidence/three_stage_control.json",
+      "source_sha256": "1b1221b1084d932a2e98094aa63a4722a325c47ecca1f6286668d200f91fd4e2",
+      "published_sha256": "f07ef9c67ab5804b072042e7ba7efbd0f5b6d041fcc38335b11cb979cb10ea5f",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/control_integrated/structured_results.json",
+      "published": "evidence/control_comparison.json",
+      "source_sha256": "384f4d6d7946c50cb1d9f38901cea4f476fe75c9159975cb7662592d0c9ba5ef",
+      "published_sha256": "539785c7b94662bdc2da401c41a860cb1e2d0c06043a8db3336865c2141b84a4",
+      "text_adjusted_for_public_snapshot": true
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset/structured_results.json",
+      "published": "evidence/pilot_data.json",
+      "source_sha256": "95e7daaaa230fc2083c0035f3bf075c55b09be6e8d04e8b82044c94a50b9ddde",
+      "published_sha256": "95e7daaaa230fc2083c0035f3bf075c55b09be6e8d04e8b82044c94a50b9ddde",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/control_dataset_expansion/structured_results.json",
+      "published": "evidence/expanded_data.json",
+      "source_sha256": "444f640d8cb933373bbe404dfb4a39f08130b7d7f28a86ff61f4306c93273259",
+      "published_sha256": "444f640d8cb933373bbe404dfb4a39f08130b7d7f28a86ff61f4306c93273259",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/full_chain_identification_20261207_fit_v2/model.json",
+      "published": "evidence/identified_model.json",
+      "source_sha256": "b946e9843fad527135a12032043046963feec1c9237029dfa006ba36c9d1761e",
+      "published_sha256": "b946e9843fad527135a12032043046963feec1c9237029dfa006ba36c9d1761e",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/full_chain_identification_20261207_fit_v2/report.json",
+      "published": "evidence/identification_report.json",
+      "source_sha256": "c134fe1e877d816d646ac378fcada47a662ef7bf0fe2ce8cd27f9f4212e47f47",
+      "published_sha256": "c134fe1e877d816d646ac378fcada47a662ef7bf0fe2ce8cd27f9f4212e47f47",
+      "text_adjusted_for_public_snapshot": false
+    },
+    {
+      "source": "remote/viola_gpu/results/full_chain_identification_20261207_fit_v2/verification.json",
+      "published": "evidence/identification_checks.json",
+      "source_sha256": "76ab5f0f8c60f5a7829cc0f1f711a9dcd00b1ce3e99953b4d98e5a35c8fc5f39",
+      "published_sha256": "76ab5f0f8c60f5a7829cc0f1f711a9dcd00b1ce3e99953b4d98e5a35c8fc5f39",
+      "text_adjusted_for_public_snapshot": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "verified": false,
+  "source": "TODO: real Viola driver normalization/calibration and URDF reference pose correspondence",
+  "mapping": "q_rad = scale_rad_per_unit * motor_normalized_position + offset_rad",
+  "channels": [
+    {"name": "Motor_0.pos", "sim_joint": "joint1", "scale_rad_per_unit": null, "offset_rad": null},
+    {"name": "Motor_1.pos", "sim_joint": "joint2", "scale_rad_per_unit": null, "offset_rad": null},
+    {"name": "Motor_2.pos", "sim_joint": "joint3", "scale_rad_per_unit": null, "offset_rad": null},
+    {"name": "Motor_3.pos", "sim_joint": "joint4", "scale_rad_per_unit": null, "offset_rad": null},
+    {"name": "Motor_4.pos", "sim_joint": "joint5", "scale_rad_per_unit": null, "offset_rad": null},
+    {"name": "Motor_5.pos", "sim_joint": "joint6", "scale_rad_per_unit": null, "offset_rad": null}
+  ],
+  "gripper_normalized_closed": null,
+  "gripper_normalized_open": null,
+  "notes": [
+    "Joint ordering is a candidate correspondence; confirm against the real robot driver.",
+    "Dataset channels are normalized motor positions, not degrees or radians.",
+    "Do not infer normalization from the min/max of demonstration trajectories.",
+    "Original processors and full checkpoint were verified on CPU with seven state channels; no channel is dropped despite nominal config shape 6.",
+    "This unfilled template is for future measured calibration. The user-selected official nominal mode uses calibration.official_nominal.json independently."
+  ]
+}

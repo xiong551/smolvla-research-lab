@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "counts": {
+    "train": 7,
+    "validation": 8,
+    "test": 8
+  },
+  "complete_source_episodes": 7,
+  "unique_layouts": 6,
+  "distinct_positive_episodes": 6,
+  "original_source_hashes_unchanged": true,
+  "causal_observation_matches": true,
+  "exact_model_input_split_isolation": true,
+  "failed_commands_excluded": true,
+  "model_inputs_allowlist_checked": true,
+  "pytorch_batch_loads": true,
+  "independent_CPU_FK_position_error_m": 1.6653345369377348e-16,
+  "independent_CPU_FK_rotation_matrix_error": 7.771561172376096e-16,
+  "no_physics_rerun": true,
+  "model_training_started": false
+}

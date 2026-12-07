@@ -1,0 +1,343 @@
+{
+  "status": "complete",
+  "user_date_timezone": "2026-12-07 America/Phoenix",
+  "source_version": "viola-three-stage-d25ba97980b3",
+  "request": "完成软件自动轨迹规划的抓取、搬运/调姿、放下三阶段LQR控制与仿真测试",
+  "implemented": {
+    "automatic_grasp_and_target_search": true,
+    "full_three_phase_control": true,
+    "actual_feedback_transitions": true,
+    "physical_proof_lift": true,
+    "loaded_path_replanning": true,
+    "continuous_intermediate_points": true,
+    "full_opening_volume_check": true,
+    "constraint_governor": true,
+    "all_stage_feedback": true,
+    "real_robot": false,
+    "uses_VLA": false,
+    "object_attachment": false
+  },
+  "final_fixed_validation": {
+    "successes": 3,
+    "cases": 3,
+    "jitter_xy_half_range_m": 0.003,
+    "results": [
+      {
+        "seed": 2026120731,
+        "combination_key": "VIOLA-AUTO3-LQR-b51100d99cf2|2026120731",
+        "success": true,
+        "initial_cube_xyz": [
+          0.23954838514328003,
+          0.04568789526820183,
+          0.7399311065673828
+        ],
+        "final_cube_xyz": [
+          0.3846260905265808,
+          0.007500437553972006,
+          0.7424946427345276
+        ],
+        "control_steps": 367,
+        "simulated_seconds": 24.589000000000002,
+        "task_wall_seconds": 126.6074802307412,
+        "initial_planning_wall_seconds": 26.145876777824014,
+        "pipeline_wall_seconds": 169.37363313464448,
+        "phase_steps": {
+          "grasp": 143,
+          "transfer": 55,
+          "place": 169
+        },
+        "LQR_active_fraction": 1.0,
+        "infeasible_correction_blocks": 0,
+        "command_peaks": {
+          "velocity_rad_s": 0.5206058640220167,
+          "acceleration_rad_s2": 3.86887376566838,
+          "jerk_rad_s3": 78.3067095395058
+        },
+        "source": "results/staged_control_20261207_frozen_validation_v2/lqr_position_2026120731"
+      },
+      {
+        "seed": 2026120732,
+        "combination_key": "VIOLA-AUTO3-LQR-b51100d99cf2|2026120732",
+        "success": true,
+        "initial_cube_xyz": [
+          0.23793402314186096,
+          0.04253006353974342,
+          0.7399722933769226
+        ],
+        "final_cube_xyz": [
+          0.38404592871665955,
+          0.007166085299104452,
+          0.7424877882003784
+        ],
+        "control_steps": 367,
+        "simulated_seconds": 24.589000000000002,
+        "task_wall_seconds": 126.80601191008464,
+        "initial_planning_wall_seconds": 17.777724517975003,
+        "pipeline_wall_seconds": 161.3039680197835,
+        "phase_steps": {
+          "grasp": 142,
+          "transfer": 55,
+          "place": 170
+        },
+        "LQR_active_fraction": 1.0,
+        "infeasible_correction_blocks": 0,
+        "command_peaks": {
+          "velocity_rad_s": 0.5257757353018646,
+          "acceleration_rad_s2": 3.865261559353856,
+          "jerk_rad_s3": 76.8857415802986
+        },
+        "source": "results/staged_control_20261207_frozen_validation_v2/lqr_position_2026120732"
+      },
+      {
+        "seed": 2026120733,
+        "combination_key": "VIOLA-AUTO3-LQR-b51100d99cf2|2026120733",
+        "success": true,
+        "initial_cube_xyz": [
+          0.23771345615386963,
+          0.04671556502580643,
+          0.7399722933769226
+        ],
+        "final_cube_xyz": [
+          0.3816252052783966,
+          0.008498930372297764,
+          0.7424776554107666
+        ],
+        "control_steps": 368,
+        "simulated_seconds": 24.656000000000002,
+        "task_wall_seconds": 157.13041437370703,
+        "initial_planning_wall_seconds": 30.73972374200821,
+        "pipeline_wall_seconds": 204.45653509581462,
+        "phase_steps": {
+          "grasp": 142,
+          "transfer": 55,
+          "place": 171
+        },
+        "LQR_active_fraction": 1.0,
+        "infeasible_correction_blocks": 0,
+        "command_peaks": {
+          "velocity_rad_s": 0.5293686107739572,
+          "acceleration_rad_s2": 3.869196223740091,
+          "jerk_rad_s3": 65.00000000001526
+        },
+        "source": "results/staged_control_20261207_frozen_validation_v2/lqr_position_2026120733"
+      }
+    ],
+    "mean_simulated_seconds": 24.611333333333334,
+    "mean_task_wall_seconds": 136.84796883817762,
+    "interpretation": "three small unseen XY changes after freezing; not a general success-rate estimate or real-arm result"
+  },
+  "nominal_ablation": {
+    "case": {
+      "label": "nominal_ablation",
+      "method": "nominal",
+      "seed": 2026120718,
+      "jitter": 0.0
+    },
+    "returncode": 0,
+    "pipeline_wall_seconds": 99.81387075502425,
+    "source": "viola_gpu_20261205/results/staged_control_20261207_frozen_validation_v2/nominal_ablation",
+    "pid": 3893386,
+    "model_id": "VIOLA-AUTO3-NOMINAL-3c80716da069",
+    "combination_key": "VIOLA-AUTO3-NOMINAL-3c80716da069|2026120718",
+    "completed": true,
+    "success": false,
+    "termination": "feedback did not settle at transfer_to_cell poserr0.0056 speed0.004",
+    "control_steps": 226,
+    "episode_wall_seconds": 50.45126952091232,
+    "simulated_episode_seconds": 15.142000000000001,
+    "phase_steps": {
+      "grasp": 143,
+      "transfer": 83
+    },
+    "actual_15hz_motion": {
+      "joint_velocity_rms_rad_s": 0.1603947957291537,
+      "joint_acceleration_rms_rad_s2": 0.3365224496565149,
+      "joint_jerk_rms_rad_s3": 4.473525280781906,
+      "peak_joint_velocity_rad_s": 0.5124709499416066,
+      "peak_joint_acceleration_rad_s2": 2.9242524699183288,
+      "total_joint_travel_rad": 8.67647215013858,
+      "reversals_over_2mrad_per_joint": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "sample_dt_seconds": 0.067,
+      "note": "Finite differences at stated rate; not an actuator vibration spectrum"
+    },
+    "constraint_infeasible_blocks": 0,
+    "identified_feedback_blocks": 0,
+    "feedback_blocks_total": 1582,
+    "planning_and_route_check_wall_seconds": 33.02303723525256
+  },
+  "development_history": [
+    {
+      "directory": "results/staged_control_20261207_development_v1",
+      "model_id": "VIOLA-AUTO3-LQR-7d12f4ffde7e",
+      "combination_key": "VIOLA-AUTO3-LQR-7d12f4ffde7e|2026120718",
+      "completed": true,
+      "success": false,
+      "termination": "feedback did not settle at descend poserr0.0175 speed0.103",
+      "control_steps": 100,
+      "sim_seconds": 6.7,
+      "task_wall_seconds": 11.036374900955707,
+      "completion_assessed": false
+    },
+    {
+      "directory": "results/staged_control_20261207_development_v2",
+      "model_id": "VIOLA-AUTO3-LQR-6db0776722a1",
+      "combination_key": "VIOLA-AUTO3-LQR-6db0776722a1|2026120718",
+      "completed": true,
+      "success": false,
+      "termination": "automatic segment rejected for collision: proof_lift [{\"sample_index\": 539, \"depth_m\": 0.005670227576047182, \"geoms\": [\"blue_block_block\", \"body:link7_left\"]}, {\"sample_index\": 129, \"depth_m\": 0.003990709315985441, \"geoms\": [\"blue_block_block\", \"body:link7_left\"]}]",
+      "control_steps": 86,
+      "sim_seconds": 5.7620000000000005,
+      "task_wall_seconds": 40.69087223615497,
+      "completion_assessed": false
+    },
+    {
+      "directory": "results/staged_control_20261207_development_v3",
+      "model_id": "VIOLA-AUTO3-LQR-0927ab92e2aa",
+      "combination_key": "VIOLA-AUTO3-LQR-0927ab92e2aa|2026120718",
+      "completed": true,
+      "success": false,
+      "termination": "automatic segment rejected for collision: transfer_to_cell [{\"sample_index\": 629, \"depth_m\": 0.002915499499067664, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_0_-1\"]}, {\"sample_index\": 619, \"depth_m\": 0.0025444806087762117, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_0_-1\"]}]",
+      "control_steps": 113,
+      "sim_seconds": 7.571000000000001,
+      "task_wall_seconds": 29.204747376032174,
+      "completion_assessed": false
+    },
+    {
+      "directory": "results/staged_control_20261207_development_v4",
+      "model_id": "VIOLA-AUTO3-LQR-8c8ff45efc02",
+      "combination_key": "VIOLA-AUTO3-LQR-8c8ff45efc02|2026120718",
+      "completed": true,
+      "success": false,
+      "termination": "feedback did not settle at transfer_to_cell poserr0.0049 speed0.003",
+      "control_steps": 160,
+      "sim_seconds": 10.72,
+      "task_wall_seconds": 37.30747413402423,
+      "completion_assessed": false
+    },
+    {
+      "directory": "results/staged_control_20261207_development_v5",
+      "model_id": "VIOLA-AUTO3-LQR-5bed3e514c42",
+      "combination_key": "VIOLA-AUTO3-LQR-5bed3e514c42|2026120718",
+      "completed": true,
+      "success": false,
+      "termination": "controller numerical failure after recorded correction saturation",
+      "control_steps": 121,
+      "sim_seconds": 8.107000000000001,
+      "task_wall_seconds": 42.61306299874559,
+      "completion_assessed": true
+    },
+    {
+      "directory": "results/staged_control_20261207_development_v6",
+      "model_id": "VIOLA-AUTO3-LQR-48f95a84fbf9",
+      "combination_key": "VIOLA-AUTO3-LQR-48f95a84fbf9|2026120718",
+      "completed": true,
+      "success": false,
+      "termination": "feedback did not settle at lift_clearance poserr0.0045 speed0.032",
+      "control_steps": 143,
+      "sim_seconds": 9.581000000000001,
+      "task_wall_seconds": 34.43127751816064,
+      "completion_assessed": false
+    },
+    {
+      "directory": "results/staged_control_20261207_development_v7",
+      "model_id": "VIOLA-AUTO3-LQR-ead5fb61ebaf",
+      "combination_key": "VIOLA-AUTO3-LQR-ead5fb61ebaf|2026120718",
+      "completed": true,
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 268,
+      "sim_seconds": 17.956,
+      "task_wall_seconds": 55.916278692893684,
+      "completion_assessed": false
+    },
+    {
+      "directory": "results/staged_control_20261207_development_v8",
+      "model_id": "VIOLA-AUTO3-LQR-96e489391d43",
+      "combination_key": "VIOLA-AUTO3-LQR-96e489391d43|2026120718",
+      "completed": true,
+      "success": false,
+      "termination": "physical grasp verification failed",
+      "control_steps": 107,
+      "sim_seconds": 7.1690000000000005,
+      "task_wall_seconds": 21.459158280864358,
+      "completion_assessed": false
+    },
+    {
+      "directory": "results/staged_control_20261207_development_v9",
+      "model_id": "VIOLA-AUTO3-LQR-5887bbe7d0ad",
+      "combination_key": "VIOLA-AUTO3-LQR-5887bbe7d0ad|2026120718",
+      "completed": true,
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 368,
+      "sim_seconds": 24.656000000000002,
+      "task_wall_seconds": 268.51315817888826,
+      "completion_assessed": false
+    }
+  ],
+  "previous_validation": "results/staged_control_20261207_frozen_validation_v1/summary.json",
+  "previous_validation_interpretation": "three initial planning failures retained; used for staging repair, not pooled as final independent successes",
+  "model_source": "local 1ms finite differences of current simulator posture/contact state; old fixed four-mode fitted model retained separately",
+  "planning_order_optimization": "same saved-state release endpoint exactly reproduced after moving mandatory cheap checks before full trajectory generation",
+  "evidence": {
+    "parameters": "staged_control/parameters.json",
+    "usage": "staged_control/usage.json",
+    "current_selection": "staged_control/current_controller.json",
+    "source_version": "staged_control/source_version.json",
+    "final_validation": "results/staged_control_20261207_frozen_validation_v2/summary.json",
+    "independent_LQR_math": "results/staged_control_20261207_governed_math_check.json",
+    "correction_stress": "results/staged_control_20261207_governor_stress.json",
+    "planning_reorder_equivalence": "results/staged_control_20261207_release_reordering_check.json",
+    "development_trace_checks": "results/staged_control_20261207_development_delivery_checks.json",
+    "final_raw_trace_checks": "results/staged_control_20261207_final_delivery_checks.json",
+    "trajectory_math": "results/staged_control_20261207_trajectory_math_checks.json",
+    "entry_checks": "results/staged_control_20261207_entry_checks.json",
+    "runtime_after": "results/staged_control_20261207_runtime_after.json"
+  },
+  "formats": [
+    "JSON",
+    "JSONL",
+    "NPZ",
+    "MP4"
+  ],
+  "no_charts_generated": true,
+  "scope_boundaries": [
+    "known-state classical controller; not a VLA improvement experiment",
+    "local simulation models and original nominal calibration; no real-arm identification or motion",
+    "sampled mesh collision validation, existing self-collision settings; no global or real-world safety guarantee",
+    "bounded commands do not guarantee bounded actual contact acceleration",
+    "LQR plus trajectory governor does not imply a globally optimal constrained full-task solution",
+    "wall times include planning/model probes and shared-host variation; no speedup claim against old VLA episodes"
+  ],
+  "local_root": "simulation/viola_gpu",
+  "remote_root": "simulation/viola_gpu",
+  "all_required_checks_passed": true,
+  "checks": {
+    "final_raw_traces": true,
+    "trajectory_math": true,
+    "LQR_reference": true,
+    "correction_stress": true,
+    "entry_reuses_completed": true,
+    "planning_reorder_equal": true
+  },
+  "registry_unique_complete_keys": 137,
+  "registry_historical_observations": 151,
+  "new_completed_pipeline_combinations": 17,
+  "new_control_executions": 14,
+  "new_precontrol_planning_failures": 3,
+  "video": {
+    "file": "results/staged_control_20261207_video_v2/automatic_three_stage.mp4",
+    "report": "results/staged_control_20261207_video_v2/report.json",
+    "scope": "first preregistered successful validation position, original 1ms saved states at30fps, no interpolation"
+  },
+  "own_gpu_processes_after": [],
+  "all_gpu_jobs_closed": true,
+  "automatic_idle_guard_active": true
+}

@@ -1,0 +1,37 @@
+{
+  "date_user_timezone": "2026-12-07 America/Phoenix",
+  "model_id": "VIOLA-FULL-CHAIN-1f27c71f788f",
+  "remote_model": "simulation/viola_gpu/results/full_chain_identification_20261207_fit_v2/model.json",
+  "local_model": "simulation/viola_gpu/results/full_chain_identification_20261207_fit_v2/model.json",
+  "model_report_subdir": "results/full_chain_identification_20261207_fit_v2",
+  "data_subdir": "results/full_chain_identification_20261207_v4",
+  "valid_modes": [
+    "empty_home",
+    "empty_lift",
+    "empty_tray",
+    "held25_lift"
+  ],
+  "validation_streams": 12,
+  "nominal_payload_grams_assumed": 25,
+  "simulated_transport_delay_ms": [
+    0,
+    20,
+    67
+  ],
+  "smoother_included": "known Ruckig state, not an unknown black-box fit",
+  "hardware_uart_latency_measured": false,
+  "production_controller_replaced": false,
+  "control_integration_status": "LQR and constrained MPC integrated and tuned in GPU simulation; legacy default retained after 3 paired seeds due higher candidate computer wall time",
+  "excluded_conditions": [
+    "50g slipped",
+    "second held posture unreliable or too close to static support"
+  ],
+  "complete_VLA_combinations_rerun": false,
+  "simulation_feedback_integration_completed": true,
+  "real_hardware_controller_changed": false,
+  "controller_entry": "control_integrated/rollout.py",
+  "controller_selection": "control_integrated/current_controller.json",
+  "control_comparison": "results/integrated_control_20261207_comparison.json",
+  "task_validation_held_mode_activated": false,
+  "task_validation_mean_active_feedback_fraction": 0.03702762792945077
+}

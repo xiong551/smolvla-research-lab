@@ -1,0 +1,799 @@
+{
+  "status": "complete",
+  "source_version": "viola-demo-expansion-30cdcfa4f941",
+  "user_date_timezone": "2026-12-07 America/Phoenix",
+  "task": "expand pre-training demonstrations with object XY/yaw and initial arm-posture variation",
+  "complete_new_scenarios": 22,
+  "successes": 11,
+  "failures": 11,
+  "successful_tasks_by_split": {
+    "train": 9,
+    "validation": 2
+  },
+  "new_test_teacher_task_successes": 0,
+  "new_test_scenarios": 3,
+  "successful_training_counterbalance_conditions": [
+    {
+      "cube_xyz": [
+        0.24,
+        0.03,
+        0.76
+      ],
+      "home_q_rad": [
+        0.04,
+        -0.475,
+        0.585,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "successful_yaws_deg": [
+        -15.0,
+        15.0
+      ]
+    },
+    {
+      "cube_xyz": [
+        0.24,
+        0.03,
+        0.76
+      ],
+      "home_q_rad": [
+        0.0,
+        -0.5,
+        0.6,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "successful_yaws_deg": [
+        -15.0,
+        15.0
+      ]
+    }
+  ],
+  "new_cases_by_split": {
+    "train": 16,
+    "validation": 3,
+    "test": 3
+  },
+  "new_cases_by_physical_gpu": {
+    "0": 10,
+    "1": 12
+  },
+  "physical_two_gpu_use_verified": true,
+  "dataset": {
+    "root": "results/control_dataset_expanded_20261207_v2",
+    "positive_samples": 73,
+    "negative_or_audit_samples": 21,
+    "samples_by_split": {
+      "train": 45,
+      "validation": 17,
+      "test": 11
+    },
+    "labels_by_token": {
+      "<GRASP>": 16,
+      "<TRANSFER>": 16,
+      "<PLACE>": 16,
+      "<STOP>": 25
+    },
+    "new_scenario_samples": 52,
+    "new_scenario_samples_by_split": {
+      "train": 40,
+      "validation": 9,
+      "test": 3
+    },
+    "whole_task_failed_action_samples_demoted": 10
+  },
+  "successful_new_scenario_coverage": {
+    "train": {
+      "successful_tasks": 9,
+      "xy_range_m": [
+        [
+          0.225,
+          0.24
+        ],
+        [
+          0.03,
+          0.06
+        ]
+      ],
+      "cube_yaw_range_deg": [
+        -15.0,
+        15.0
+      ]
+    },
+    "validation": {
+      "successful_tasks": 2,
+      "xy_range_m": [
+        [
+          0.24,
+          0.2475
+        ],
+        [
+          0.0425,
+          0.0525
+        ]
+      ],
+      "cube_yaw_range_deg": [
+        0.0,
+        8.0
+      ]
+    },
+    "test": {
+      "successful_tasks": 0,
+      "xy_range_m": null,
+      "cube_yaw_range_deg": null
+    }
+  },
+  "positive_actions_only_from_full_task_successes": true,
+  "new_physics_for_export_or_checks": 0,
+  "previous_pilot_unchanged": true,
+  "model_training_started": false,
+  "VLA_used_in_collection": false,
+  "real_robot_connected": false,
+  "LQR_parameters_unchanged": true,
+  "no_recovery_expert": true,
+  "all_required_checks_passed": true,
+  "no_charts": true,
+  "registry_unique_keys": 161,
+  "registry_historical_observations": 175,
+  "own_gpu_compute_processes_after": [],
+  "automatic_idle_guard_active": true,
+  "entry": "control_dataset_expansion/prepare.py",
+  "usage": "control_dataset_expansion/usage.json",
+  "evidence": {
+    "checks": "results/control_dataset_expansion_20261207_combined_checks.json",
+    "data_validation": "results/control_dataset_expanded_20261207_v2/validation.json",
+    "runtime_after": "results/control_dataset_expansion_20261207_runtime_after.json"
+  },
+  "cases": [
+    {
+      "seed": 2026120751,
+      "split": "train",
+      "case": {
+        "seed": 2026120751,
+        "split": "train",
+        "cube_xyz": [
+          0.225,
+          0.03,
+          0.76
+        ],
+        "cube_yaw_deg": -15.0,
+        "home_q_rad": [
+          -0.04,
+          -0.525,
+          0.615,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-dcfe76983456|2026120751",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120751",
+      "success": false,
+      "termination": "payload slip during transfer: 0.0752m",
+      "control_steps": 193,
+      "pipeline_wall_seconds": 116.79937150189653,
+      "physical_gpu": 0
+    },
+    {
+      "seed": 2026120752,
+      "split": "train",
+      "case": {
+        "seed": 2026120752,
+        "split": "train",
+        "cube_xyz": [
+          0.225,
+          0.03,
+          0.76
+        ],
+        "cube_yaw_deg": 15.0,
+        "home_q_rad": [
+          0.04,
+          -0.475,
+          0.585,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-f5c2b9dd4ffc|2026120752",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120752",
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 418,
+      "pipeline_wall_seconds": 209.2442997917533,
+      "physical_gpu": 1
+    },
+    {
+      "seed": 2026120753,
+      "split": "train",
+      "case": {
+        "seed": 2026120753,
+        "split": "train",
+        "cube_xyz": [
+          0.24,
+          0.03,
+          0.76
+        ],
+        "cube_yaw_deg": -15.0,
+        "home_q_rad": [
+          -0.04,
+          -0.525,
+          0.615,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-31a63d0690cd|2026120753",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120753",
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 349,
+      "pipeline_wall_seconds": 183.5160472104326,
+      "physical_gpu": 0
+    },
+    {
+      "seed": 2026120754,
+      "split": "train",
+      "case": {
+        "seed": 2026120754,
+        "split": "train",
+        "cube_xyz": [
+          0.24,
+          0.03,
+          0.76
+        ],
+        "cube_yaw_deg": 15.0,
+        "home_q_rad": [
+          0.04,
+          -0.475,
+          0.585,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-fd824c89cf31|2026120754",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120754",
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 470,
+      "pipeline_wall_seconds": 166.2286467589438,
+      "physical_gpu": 1
+    },
+    {
+      "seed": 2026120755,
+      "split": "train",
+      "case": {
+        "seed": 2026120755,
+        "split": "train",
+        "cube_xyz": [
+          0.255,
+          0.03,
+          0.76
+        ],
+        "cube_yaw_deg": -15.0,
+        "home_q_rad": [
+          -0.04,
+          -0.525,
+          0.615,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-251be76b1f42|2026120755",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120755",
+      "success": false,
+      "termination": "No collision-free automatic route: [{'candidate_index': 1, 'checks': [{'segment': 'approach', 'trajectory': {'duration_seconds': 2.399, 'ruckig_minimum_duration_seconds': 2.3985314421642694, 'limits': {'velocity': 0.45, 'acceleration': 3.0, 'jerk': 45.0}, 'initial_q': [-0.04000003635883331, -0.5223289728164673, 0.6204292178153992, 5.0547018872748595e-06, 0.5066995024681091, 2.3327368126047077e-07], 'initial_v': [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)], 'initial_a': [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)], 'goal_q': [np.float64(-0.32084266083472895), np.float64(0.13972289497007487), np.float64(-0.31145834716629256), np.float64(0.2540660591674827), np.float64(1.3785857338465581), np.float64(0.9818393822476021)], 'goal_v': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'goal_a': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}, 'passed': True, 'sampling_seconds': 0.01, 'tested_samples': 241, 'minimum_reported_distance_m': None, 'penetrations': [], 'penetration_count': 0, 'wall_seconds': 0.006283428054302931, 'scope': 'sampled full-mesh collision check; not a continuous-time guarantee'}, {'segment': 'descend', 'trajectory': {'generator': 'CUDA Cartesian line IK + C2 quintic joint spline + minimum-jerk progress with automatic time scaling', 'duration_seconds': 2.219, 'limits': {'velocity': 0.45, 'acceleration': 3.0, 'jerk': 45.0}, 'initial_q': [-0.32084266083472895, 0.13972289497007487, -0.31145834716629256, 0.2540660591674827, 1.3785857338465581, 0.9818393822476021], 'goal_q': [-0.3299811259168556, 0.18546888661917452, 0.18793581126037717, 0.345365496278607, 0.8530666592688352, 0.7921689965092487], 'goal_v': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'goal_a': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'pose_nodes': 17, 'position_node_error_max_m': 1.5171506270318564e-05, 'orientation_node_error_max_rad': 0.006542957214163633, 'analytic_peak_velocity_rad_s': 0.4450603671887241, 'analytic_peak_acceleration_rad_s2': 0.9641508862852359, 'analytic_peak_jerk_rad_s3': 19.540311777449023, 'ordinary_node_velocity': 'continuous, not forced to zero', 'start_tcp_xyz': [0.25501263294636495, 0.029997583292238676, 0.8200109952395556], 'goal_tcp_xyz': [0.2549308573045657, 0.03001761317218038, 0.7449187146638871]}, 'passed': False, 'sampling_seconds': 0.01, 'tested_samples': 223, 'minimum_reported_distance_m': -0.006350904703140259, 'penetrations': [{'sample_index': 1109, 'depth_m': 0.003576755290850997, 'geoms': ['transparent_box_wall_0_-1",
+      "control_steps": 0,
+      "pipeline_wall_seconds": 196.3528701402247,
+      "physical_gpu": 0
+    },
+    {
+      "seed": 2026120756,
+      "split": "train",
+      "case": {
+        "seed": 2026120756,
+        "split": "train",
+        "cube_xyz": [
+          0.255,
+          0.03,
+          0.76
+        ],
+        "cube_yaw_deg": 15.0,
+        "home_q_rad": [
+          0.04,
+          -0.475,
+          0.585,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-e3758daef38a|2026120756",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120756",
+      "success": false,
+      "termination": "No collision-free automatic route: [{'candidate_index': 0, 'checks': [{'segment': 'approach', 'trajectory': {'duration_seconds': 3.7, 'ruckig_minimum_duration_seconds': 3.699163357806188, 'limits': {'velocity': 0.45, 'acceleration': 3.0, 'jerk': 45.0}, 'initial_q': [0.04000001400709152, -0.47196751832962036, 0.5903903841972351, 5.063450771558564e-06, 0.506583571434021, 2.3894659761936055e-07], 'initial_v': [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)], 'initial_a': [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)], 'goal_q': [np.float64(-0.2307554618335379), np.float64(0.09998182659057275), np.float64(-0.2693617645878025), np.float64(0.11076305107664071), np.float64(1.3542745297719163), np.float64(1.5671237499593818)], 'goal_v': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'goal_a': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}, 'passed': True, 'sampling_seconds': 0.01, 'tested_samples': 371, 'minimum_reported_distance_m': None, 'penetrations': [], 'penetration_count': 0, 'wall_seconds': 0.011088550090789795, 'scope': 'sampled full-mesh collision check; not a continuous-time guarantee'}, {'segment': 'descend', 'trajectory': {'generator': 'CUDA Cartesian line IK + C2 quintic joint spline + minimum-jerk progress with automatic time scaling', 'duration_seconds': 5.336, 'limits': {'velocity': 0.45, 'acceleration': 3.0, 'jerk': 45.0}, 'initial_q': [-0.2307554618335379, 0.09998182659057275, -0.2693617645878025, 0.11076305107664071, 1.3542745297719163, 1.5671237499593818], 'goal_q': [-0.22713877366958804, 0.15441984094626346, 0.20808632869435267, 0.1359594760452045, 0.8307797504227353, 1.5020962508453022], 'goal_v': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'goal_a': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'pose_nodes': 17, 'position_node_error_max_m': 1.60207813701341e-05, 'orientation_node_error_max_rad': 0.007075634367349005, 'analytic_peak_velocity_rad_s': 0.1987170243693364, 'analytic_peak_acceleration_rad_s2': 1.147567853638218, 'analytic_peak_jerk_rad_s3': 43.32252265144115, 'ordinary_node_velocity': 'continuous, not forced to zero', 'start_tcp_xyz': [0.25499110376603634, 0.030009986269854298, 0.8199912960773185], 'goal_tcp_xyz': [0.25502416367042563, 0.030144333641852643, 0.7449578036942185]}, 'passed': False, 'sampling_seconds': 0.01, 'tested_samples': 535, 'minimum_reported_distance_m': -0.006819665431976318, 'penetrations': [{'sample_index': 2499, 'depth_m': 0.0007269166526384652, 'geoms': ['transparent_box_wall_0_-1', 'bo",
+      "control_steps": 0,
+      "pipeline_wall_seconds": 165.60152111621574,
+      "physical_gpu": 1
+    },
+    {
+      "seed": 2026120757,
+      "split": "train",
+      "case": {
+        "seed": 2026120757,
+        "split": "train",
+        "cube_xyz": [
+          0.225,
+          0.06,
+          0.76
+        ],
+        "cube_yaw_deg": -15.0,
+        "home_q_rad": [
+          -0.04,
+          -0.525,
+          0.615,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-d8a2d3c6636e|2026120757",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120757",
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 341,
+      "pipeline_wall_seconds": 194.39919626899064,
+      "physical_gpu": 0
+    },
+    {
+      "seed": 2026120758,
+      "split": "train",
+      "case": {
+        "seed": 2026120758,
+        "split": "train",
+        "cube_xyz": [
+          0.225,
+          0.06,
+          0.76
+        ],
+        "cube_yaw_deg": 15.0,
+        "home_q_rad": [
+          0.04,
+          -0.475,
+          0.585,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-374966807eb8|2026120758",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120758",
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 418,
+      "pipeline_wall_seconds": 178.24268672289327,
+      "physical_gpu": 1
+    },
+    {
+      "seed": 2026120759,
+      "split": "train",
+      "case": {
+        "seed": 2026120759,
+        "split": "train",
+        "cube_xyz": [
+          0.24,
+          0.06,
+          0.76
+        ],
+        "cube_yaw_deg": -15.0,
+        "home_q_rad": [
+          -0.04,
+          -0.525,
+          0.615,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-1db686b088d5|2026120759",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120759",
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 351,
+      "pipeline_wall_seconds": 169.31707529211417,
+      "physical_gpu": 0
+    },
+    {
+      "seed": 2026120760,
+      "split": "train",
+      "case": {
+        "seed": 2026120760,
+        "split": "train",
+        "cube_xyz": [
+          0.24,
+          0.06,
+          0.76
+        ],
+        "cube_yaw_deg": 15.0,
+        "home_q_rad": [
+          0.04,
+          -0.475,
+          0.585,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-ccfc04edd5a1|2026120760",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120760",
+      "success": false,
+      "termination": "payload slip during transfer: 0.0311m",
+      "control_steps": 211,
+      "pipeline_wall_seconds": 88.1267338199541,
+      "physical_gpu": 1
+    },
+    {
+      "seed": 2026120761,
+      "split": "train",
+      "case": {
+        "seed": 2026120761,
+        "split": "train",
+        "cube_xyz": [
+          0.255,
+          0.06,
+          0.76
+        ],
+        "cube_yaw_deg": -15.0,
+        "home_q_rad": [
+          -0.04,
+          -0.525,
+          0.615,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-ad9fb2ff1b45|2026120761",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120761",
+      "success": false,
+      "termination": "physical grasp verification failed",
+      "control_steps": 116,
+      "pipeline_wall_seconds": 188.49990509310737,
+      "physical_gpu": 0
+    },
+    {
+      "seed": 2026120762,
+      "split": "train",
+      "case": {
+        "seed": 2026120762,
+        "split": "train",
+        "cube_xyz": [
+          0.255,
+          0.06,
+          0.76
+        ],
+        "cube_yaw_deg": 15.0,
+        "home_q_rad": [
+          0.04,
+          -0.475,
+          0.585,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-32c9c07e9c3f|2026120762",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120762",
+      "success": false,
+      "termination": "No collision-free automatic route: [{'candidate_index': 1, 'checks': [{'segment': 'approach', 'trajectory': {'duration_seconds': 3.6790000000000003, 'ruckig_minimum_duration_seconds': 3.6788230860983417, 'limits': {'velocity': 0.45, 'acceleration': 3.0, 'jerk': 45.0}, 'initial_q': [0.04000001400709152, -0.47196754813194275, 0.5903903841972351, 5.079280981590273e-06, 0.506583571434021, 2.1374464154177986e-07], 'initial_v': [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)], 'initial_a': [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)], 'goal_q': [np.float64(-0.27313476980294665), np.float64(0.12670017906005168), np.float64(-0.31648187951064877), np.float64(0.005476960416883749), np.float64(1.3584404371243517), np.float64(1.5579706024888949)], 'goal_v': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'goal_a': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}, 'passed': True, 'sampling_seconds': 0.01, 'tested_samples': 369, 'minimum_reported_distance_m': None, 'penetrations': [], 'penetration_count': 0, 'wall_seconds': 0.011082020588219166, 'scope': 'sampled full-mesh collision check; not a continuous-time guarantee'}, {'segment': 'descend', 'trajectory': {'generator': 'CUDA Cartesian line IK + C2 quintic joint spline + minimum-jerk progress with automatic time scaling', 'duration_seconds': 5.7090000000000005, 'limits': {'velocity': 0.45, 'acceleration': 3.0, 'jerk': 45.0}, 'initial_q': [-0.27313476980294665, 0.12670017906005168, -0.31648187951064877, 0.005476960416883749, 1.3584404371243517, 1.5579706024888949], 'goal_q': [-0.2892613075284635, 0.16732456533191886, 0.1864161513833233, 0.03915794585772343, 0.8124731054893811, 1.5173009958233208], 'goal_v': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'goal_a': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'pose_nodes': 17, 'position_node_error_max_m': 1.737886483004795e-05, 'orientation_node_error_max_rad': 0.007848527981243645, 'analytic_peak_velocity_rad_s': 0.19481940291944325, 'analytic_peak_acceleration_rad_s2': 1.2021105688087594, 'analytic_peak_jerk_rad_s3': 44.28609203115438, 'ordinary_node_velocity': 'continuous, not forced to zero', 'start_tcp_xyz': [0.2550113087711661, 0.05997868548490552, 0.8200054514114127], 'goal_tcp_xyz': [0.25498623363156003, 0.06002183487068903, 0.7449637208489093]}, 'passed': False, 'sampling_seconds': 0.01, 'tested_samples': 572, 'minimum_reported_distance_m': -0.0015264154644683003, 'penetrations': [{'sample_index': 5049, 'depth_m': 0.0005499720573425293, 'geoms'",
+      "control_steps": 0,
+      "pipeline_wall_seconds": 165.74906710581854,
+      "physical_gpu": 1
+    },
+    {
+      "seed": 2026120763,
+      "split": "validation",
+      "case": {
+        "seed": 2026120763,
+        "split": "validation",
+        "cube_xyz": [
+          0.2325,
+          0.0425,
+          0.76
+        ],
+        "cube_yaw_deg": -8.0,
+        "home_q_rad": [
+          0.0,
+          -0.5,
+          0.6,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-a9ef19d5e306|2026120763",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120763",
+      "success": false,
+      "termination": "payload slip during transfer: 0.0452m",
+      "control_steps": 195,
+      "pipeline_wall_seconds": 122.21672349516302,
+      "physical_gpu": 0
+    },
+    {
+      "seed": 2026120764,
+      "split": "validation",
+      "case": {
+        "seed": 2026120764,
+        "split": "validation",
+        "cube_xyz": [
+          0.2475,
+          0.0425,
+          0.76
+        ],
+        "cube_yaw_deg": 0.0,
+        "home_q_rad": [
+          0.0,
+          -0.5,
+          0.6,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-cd8bc39e473a|2026120764",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120764",
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 380,
+      "pipeline_wall_seconds": 134.1037710714154,
+      "physical_gpu": 1
+    },
+    {
+      "seed": 2026120765,
+      "split": "validation",
+      "case": {
+        "seed": 2026120765,
+        "split": "validation",
+        "cube_xyz": [
+          0.24,
+          0.0525,
+          0.76
+        ],
+        "cube_yaw_deg": 8.0,
+        "home_q_rad": [
+          0.0,
+          -0.5,
+          0.6,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-577fd2280a00|2026120765",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120765",
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 396,
+      "pipeline_wall_seconds": 165.72242109337822,
+      "physical_gpu": 0
+    },
+    {
+      "seed": 2026120766,
+      "split": "test",
+      "case": {
+        "seed": 2026120766,
+        "split": "test",
+        "cube_xyz": [
+          0.2175,
+          0.045,
+          0.76
+        ],
+        "cube_yaw_deg": -22.0,
+        "home_q_rad": [
+          0.0,
+          -0.5,
+          0.6,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-e8be7270380f|2026120766",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120766",
+      "success": false,
+      "termination": "feedback did not settle at descend_to_release poserr0.0106 speed0.380",
+      "control_steps": 238,
+      "pipeline_wall_seconds": 134.96161534823477,
+      "physical_gpu": 1
+    },
+    {
+      "seed": 2026120767,
+      "split": "test",
+      "case": {
+        "seed": 2026120767,
+        "split": "test",
+        "cube_xyz": [
+          0.2625,
+          0.045,
+          0.76
+        ],
+        "cube_yaw_deg": 0.0,
+        "home_q_rad": [
+          0.0,
+          -0.5,
+          0.6,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-b9ff3b1e2726|2026120767",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120767",
+      "success": false,
+      "termination": "No collision-free loaded route for actual grasp: {\"feasible\": 14, \"checked\": [{\"cell\": 2, \"height\": 0.8432957104591003, \"rotation_choice\": 0, \"segments\": [{\"name\": \"loaded_lift\", \"check\": {\"passed\": false, \"sampling_seconds\": 0.01, \"tested_samples\": 167, \"minimum_reported_distance_m\": -0.0018719731597229838, \"penetrations\": [{\"sample_index\": 309, \"depth_m\": 0.0017549693584442139, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_0_-1\"]}, {\"sample_index\": 309, \"depth_m\": 0.0016439544269815087, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_1_1\"]}, {\"sample_index\": 0, \"depth_m\": 0.0018719731597229838, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_0_-1\"]}, {\"sample_index\": 319, \"depth_m\": 0.001744210603646934, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_0_-1\"]}, {\"sample_index\": 269, \"depth_m\": 0.0017959177494049072, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_0_-1\"]}, {\"sample_index\": 269, \"depth_m\": 0.0016850229585543275, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_1_1\"]}, {\"sample_index\": 299, \"depth_m\": 0.0017656980780884624, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_0_-1\"]}, {\"sample_index\": 299, \"depth_m\": 0.0016547200502827764, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_1_1\"]}, {\"sample_index\": 159, \"depth_m\": 0.001858353614807129, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_0_-1\"]}, {\"sample_index\": 159, \"depth_m\": 0.0017477370565757155, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_1_1\"]}, {\"sample_index\": 259, \"depth_m\": 0.0018048882484436035, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_0_-1\"]}, {\"sample_index\": 259, \"depth_m\": 0.0016940186033025384, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_1_1\"]}, {\"sample_index\": 289, \"depth_m\": 0.001776188495568931, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_0_-1\"]}, {\"sample_index\": 289, \"depth_m\": 0.001665244111791253, \"geoms\": [\"blue_block_block\", \"transparent_box_wall_1_1\"]}, {\"sample_index\": 59, \"depth_m\": 0.0018712282180786133, \"geoms\": [\"blue_block_block\", \"transparen",
+      "control_steps": 158,
+      "pipeline_wall_seconds": 214.9420641302131,
+      "physical_gpu": 0
+    },
+    {
+      "seed": 2026120768,
+      "split": "test",
+      "case": {
+        "seed": 2026120768,
+        "split": "test",
+        "cube_xyz": [
+          0.24,
+          0.0675,
+          0.76
+        ],
+        "cube_yaw_deg": 22.0,
+        "home_q_rad": [
+          0.0,
+          -0.5,
+          0.6,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-dd6bc5775115|2026120768",
+      "source": "results/control_dataset_expansion_20261207_v1/seed_2026120768",
+      "success": false,
+      "termination": "physical grasp verification failed",
+      "control_steps": 198,
+      "pipeline_wall_seconds": 84.03515617409721,
+      "physical_gpu": 1
+    },
+    {
+      "seed": 2026120769,
+      "split": "train",
+      "case": {
+        "seed": 2026120769,
+        "split": "train",
+        "cube_xyz": [
+          0.24,
+          0.03,
+          0.76
+        ],
+        "cube_yaw_deg": -15.0,
+        "home_q_rad": [
+          0.04,
+          -0.475,
+          0.585,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-093070316b47|2026120769",
+      "source": "results/control_dataset_expansion_counterbalance_20261207_v1/seed_2026120769",
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 346,
+      "pipeline_wall_seconds": 162.8625583187677,
+      "physical_gpu": 1
+    },
+    {
+      "seed": 2026120770,
+      "split": "train",
+      "case": {
+        "seed": 2026120770,
+        "split": "train",
+        "cube_xyz": [
+          0.24,
+          0.03,
+          0.76
+        ],
+        "cube_yaw_deg": 15.0,
+        "home_q_rad": [
+          -0.04,
+          -0.525,
+          0.615,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-b46b42128580|2026120770",
+      "source": "results/control_dataset_expansion_counterbalance_20261207_v1/seed_2026120770",
+      "success": false,
+      "termination": "feedback did not settle at descend_to_release poserr0.0122 speed0.020",
+      "control_steps": 330,
+      "pipeline_wall_seconds": 169.04267328279093,
+      "physical_gpu": 1
+    },
+    {
+      "seed": 2026120771,
+      "split": "train",
+      "case": {
+        "seed": 2026120771,
+        "split": "train",
+        "cube_xyz": [
+          0.24,
+          0.03,
+          0.76
+        ],
+        "cube_yaw_deg": -15.0,
+        "home_q_rad": [
+          0.0,
+          -0.5,
+          0.6,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-baf856f6c668|2026120771",
+      "source": "results/control_dataset_expansion_counterbalance_20261207_v1/seed_2026120771",
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 347,
+      "pipeline_wall_seconds": 144.4012593710795,
+      "physical_gpu": 0
+    },
+    {
+      "seed": 2026120772,
+      "split": "train",
+      "case": {
+        "seed": 2026120772,
+        "split": "train",
+        "cube_xyz": [
+          0.24,
+          0.03,
+          0.76
+        ],
+        "cube_yaw_deg": 15.0,
+        "home_q_rad": [
+          0.0,
+          -0.5,
+          0.6,
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "combination_key": "VIOLA-DEMO-5c3844fed480|2026120772",
+      "source": "results/control_dataset_expansion_counterbalance_20261207_v1/seed_2026120772",
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 475,
+      "pipeline_wall_seconds": 107.3385455342941,
+      "physical_gpu": 1
+    }
+  ],
+  "limitations": [
+    "known-state teacher, not VLA inference",
+    "fixed tray/camera/blue cube task",
+    "22 explicitly assigned new scenarios, not a broad generalization benchmark",
+    "only successful whole tasks supply positive action supervision",
+    "failed tasks supply audit data and valid terminal halt samples where available",
+    "no automatic recovery expert or new target-task instruction",
+    "sequential task structure still permits shortcuts; no model trained"
+  ]
+}

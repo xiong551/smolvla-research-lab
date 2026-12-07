@@ -1,0 +1,34 @@
+{
+  "version": "viola-control-command-v1",
+  "tokens": {
+    "<GRASP>": 0,
+    "<TRANSFER>": 1,
+    "<PLACE>": 2,
+    "<STOP>": 3
+  },
+  "coordinate_frame": "robot_base",
+  "position_unit": "metre",
+  "orientation": "unit quaternion xyzw",
+  "model_input_fields": [
+    "image",
+    "q_rad",
+    "finger_q_m",
+    "instruction",
+    "previous_result"
+  ],
+  "goal_is": "desired gripper TCP pose, NOT cube centre",
+  "statuses": [
+    "running",
+    "completed",
+    "failed"
+  ],
+  "execution": "blocking Python submit; status events persisted by collection entry",
+  "idempotency": "same request_id and payload returns saved result; changed payload is rejected",
+  "stop_scope": "pause simulation advance; no real robot emergency-stop implementation",
+  "unsupported": [
+    "VLA fallback",
+    "arbitrary free-form tool calls",
+    "real robot transport"
+  ],
+  "training_interface": "discrete control IDs; adding language-vocabulary tokens remains a separate model change"
+}

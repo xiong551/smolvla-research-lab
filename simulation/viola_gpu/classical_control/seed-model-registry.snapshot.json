@@ -1,0 +1,714 @@
+{
+  "schema_version": 1,
+  "scope": "completed simulation keys only; full original traces retained outside this snapshot",
+  "combinations": {
+    "EXP1-OFFICIAL-NOMINAL-49c220d2ff37|2026120506": {
+      "model_id": "EXP1-OFFICIAL-NOMINAL-49c220d2ff37",
+      "seed": 2026120506,
+      "observations": [
+        {
+          "model_id": "EXP1-OFFICIAL-NOMINAL-49c220d2ff37",
+          "seed": 2026120506,
+          "success": false,
+          "task_id": 0,
+          "initial_state_id": 0,
+          "environment_id": "viola_blue_block_box_prototype_v3_effort_arm_gripper",
+          "evaluation_scope": "original_model_closed_loop_in_official_range_nominal_prototype",
+          "episode_seconds": 233.86693563917652,
+          "source_run": "exp1_official_nominal_seed2026120506",
+          "source_launch_pid": 4045190,
+          "source_line": 0,
+          "source_file": "simulation/viola_sim/results/exp1_official_nominal_seed2026120506/episodes.jsonl",
+          "local_file": "remote/viola_sim/results/exp1_official_nominal_seed2026120506/episodes.jsonl",
+          "source_row_sha256": "56880ec87d042e679df7ab97ba406635e173747a673a2a7c67027c794236fff9"
+        }
+      ],
+      "canonical_reference": {
+        "model_id": "EXP1-OFFICIAL-NOMINAL-49c220d2ff37",
+        "seed": 2026120506,
+        "success": false,
+        "task_id": 0,
+        "initial_state_id": 0,
+        "environment_id": "viola_blue_block_box_prototype_v3_effort_arm_gripper",
+        "evaluation_scope": "original_model_closed_loop_in_official_range_nominal_prototype",
+        "episode_seconds": 233.86693563917652,
+        "source_run": "exp1_official_nominal_seed2026120506",
+        "source_launch_pid": 4045190,
+        "source_line": 0,
+        "source_file": "simulation/viola_sim/results/exp1_official_nominal_seed2026120506/episodes.jsonl",
+        "local_file": "remote/viola_sim/results/exp1_official_nominal_seed2026120506/episodes.jsonl",
+        "source_row_sha256": "56880ec87d042e679df7ab97ba406635e173747a673a2a7c67027c794236fff9"
+      },
+      "observations_recorded": 1,
+      "condition_conflict": false,
+      "configuration": {
+        "checkpoint_archive_sha256": "e079482d76e10254e0b4a9c228f12dfcf35d20bbd547bf3115c02d574d0af86f",
+        "mapping_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+        "task_sha256": "dcb0a261054c56087761fb4a90446315f1ef6b8a9c51d1c53e0e23d400efb985",
+        "controllers_sha256": "cd85009e9efb9075f2b1ea5720765a813ea9b47c72d6d6772d606539a69a35d8",
+        "flow_steps": 10,
+        "execution_prefix": 10,
+        "action_chunk_size": 50,
+        "control_dt": 0.06666666666666667,
+        "max_control_steps": 225
+      }
+    },
+    "EXP1-OFFICIAL-NOMINAL-fd2e7894df8b|2026120506": {
+      "model_id": "EXP1-OFFICIAL-NOMINAL-fd2e7894df8b",
+      "seed": 2026120506,
+      "observations": [
+        {
+          "model_id": "EXP1-OFFICIAL-NOMINAL-fd2e7894df8b",
+          "seed": 2026120506,
+          "success": false,
+          "task_id": 0,
+          "initial_state_id": 0,
+          "environment_id": "viola_blue_block_box_prototype_v3_effort_arm_gripper",
+          "evaluation_scope": "original_model_closed_loop_in_official_range_nominal_prototype",
+          "episode_seconds": 235.93194156186655,
+          "source_run": "exp1_front_oblique_seed2026120506",
+          "source_launch_pid": 2939863,
+          "source_line": 0,
+          "source_file": "simulation/viola_sim/results/exp1_front_oblique_seed2026120506/episodes.jsonl",
+          "local_file": "remote/viola_sim/results/exp1_front_oblique_seed2026120506/episodes.jsonl",
+          "source_row_sha256": "cec61d9704b83175451a42c1b9d77fe015b8d01bff45d3d05949ed568c2bb52b"
+        }
+      ],
+      "canonical_reference": {
+        "model_id": "EXP1-OFFICIAL-NOMINAL-fd2e7894df8b",
+        "seed": 2026120506,
+        "success": false,
+        "task_id": 0,
+        "initial_state_id": 0,
+        "environment_id": "viola_blue_block_box_prototype_v3_effort_arm_gripper",
+        "evaluation_scope": "original_model_closed_loop_in_official_range_nominal_prototype",
+        "episode_seconds": 235.93194156186655,
+        "source_run": "exp1_front_oblique_seed2026120506",
+        "source_launch_pid": 2939863,
+        "source_line": 0,
+        "source_file": "simulation/viola_sim/results/exp1_front_oblique_seed2026120506/episodes.jsonl",
+        "local_file": "remote/viola_sim/results/exp1_front_oblique_seed2026120506/episodes.jsonl",
+        "source_row_sha256": "cec61d9704b83175451a42c1b9d77fe015b8d01bff45d3d05949ed568c2bb52b"
+      },
+      "observations_recorded": 1,
+      "condition_conflict": false,
+      "configuration": {
+        "checkpoint_archive_sha256": "e079482d76e10254e0b4a9c228f12dfcf35d20bbd547bf3115c02d574d0af86f",
+        "mapping_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+        "task_sha256": "195d9ded03fa30dce3ebb2047f562868326024ac28299eaadc718b011c810a1b",
+        "controllers_sha256": "cd85009e9efb9075f2b1ea5720765a813ea9b47c72d6d6772d606539a69a35d8",
+        "flow_steps": 10,
+        "execution_prefix": 10,
+        "action_chunk_size": 50,
+        "control_dt": 0.06666666666666667,
+        "max_control_steps": 225
+      }
+    },
+    "EXP1-OFFICIAL-NOMINAL-db06b5ef628e|2026120506": {
+      "model_id": "EXP1-OFFICIAL-NOMINAL-db06b5ef628e",
+      "seed": 2026120506,
+      "observations": [
+        {
+          "model_id": "EXP1-OFFICIAL-NOMINAL-db06b5ef628e",
+          "seed": 2026120506,
+          "success": false,
+          "task_id": 0,
+          "initial_state_id": 0,
+          "environment_id": "viola_blue_block_box_prototype_v3_effort_arm_gripper",
+          "evaluation_scope": "experiment_one_finetuned_model_with_user_selected_centered_wrist_camera",
+          "episode_seconds": 235.3463777238503,
+          "source_run": "exp1_wrist_centered_seed2026120506",
+          "source_launch_pid": 738623,
+          "source_line": 0,
+          "source_file": "simulation/viola_sim/results/exp1_wrist_centered_seed2026120506/episodes.jsonl",
+          "local_file": "remote/viola_sim/results/exp1_wrist_centered_seed2026120506/episodes.jsonl",
+          "source_row_sha256": "6d9cd3a024fef398bb7d5537c58b694c0b6129b87d21640c2bf9019225af59e0"
+        }
+      ],
+      "canonical_reference": {
+        "model_id": "EXP1-OFFICIAL-NOMINAL-db06b5ef628e",
+        "seed": 2026120506,
+        "success": false,
+        "task_id": 0,
+        "initial_state_id": 0,
+        "environment_id": "viola_blue_block_box_prototype_v3_effort_arm_gripper",
+        "evaluation_scope": "experiment_one_finetuned_model_with_user_selected_centered_wrist_camera",
+        "episode_seconds": 235.3463777238503,
+        "source_run": "exp1_wrist_centered_seed2026120506",
+        "source_launch_pid": 738623,
+        "source_line": 0,
+        "source_file": "simulation/viola_sim/results/exp1_wrist_centered_seed2026120506/episodes.jsonl",
+        "local_file": "remote/viola_sim/results/exp1_wrist_centered_seed2026120506/episodes.jsonl",
+        "source_row_sha256": "6d9cd3a024fef398bb7d5537c58b694c0b6129b87d21640c2bf9019225af59e0"
+      },
+      "observations_recorded": 1,
+      "condition_conflict": false,
+      "configuration": {
+        "checkpoint_archive_sha256": "e079482d76e10254e0b4a9c228f12dfcf35d20bbd547bf3115c02d574d0af86f",
+        "mapping_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+        "task_sha256": "2ea1bcab0c9a09d6e6a2b2c9c41015b805a2a95718047ac7d25f35cce7b4f5f5",
+        "controllers_sha256": "cd85009e9efb9075f2b1ea5720765a813ea9b47c72d6d6772d606539a69a35d8",
+        "flow_steps": 10,
+        "execution_prefix": 10,
+        "action_chunk_size": 50,
+        "control_dt": 0.06666666666666667,
+        "max_control_steps": 225
+      }
+    },
+    "EXP1-OFFICIAL-NOMINAL-633e56afeceb|2026120506": {
+      "model_id": "EXP1-OFFICIAL-NOMINAL-633e56afeceb",
+      "seed": 2026120506,
+      "observations": [
+        {
+          "model_id": "EXP1-OFFICIAL-NOMINAL-633e56afeceb",
+          "seed": 2026120506,
+          "success": false,
+          "task_id": 0,
+          "initial_state_id": 0,
+          "environment_id": "viola_blue_block_box_prototype_v3_effort_arm_gripper",
+          "evaluation_scope": "experiment_one_finetuned_model_with_user_selected_base_camera",
+          "episode_seconds": 235.50317838601768,
+          "source_run": "exp1_base_seed2026120506",
+          "source_launch_pid": 2113978,
+          "source_line": 0,
+          "source_file": "simulation/viola_sim/results/exp1_base_seed2026120506/episodes.jsonl",
+          "local_file": "remote/viola_sim/results/exp1_base_seed2026120506/episodes.jsonl",
+          "source_row_sha256": "6cfa5d69b414af63150833166f1ca0e1ca2de11920b049782b4573cdb1523667"
+        }
+      ],
+      "canonical_reference": {
+        "model_id": "EXP1-OFFICIAL-NOMINAL-633e56afeceb",
+        "seed": 2026120506,
+        "success": false,
+        "task_id": 0,
+        "initial_state_id": 0,
+        "environment_id": "viola_blue_block_box_prototype_v3_effort_arm_gripper",
+        "evaluation_scope": "experiment_one_finetuned_model_with_user_selected_base_camera",
+        "episode_seconds": 235.50317838601768,
+        "source_run": "exp1_base_seed2026120506",
+        "source_launch_pid": 2113978,
+        "source_line": 0,
+        "source_file": "simulation/viola_sim/results/exp1_base_seed2026120506/episodes.jsonl",
+        "local_file": "remote/viola_sim/results/exp1_base_seed2026120506/episodes.jsonl",
+        "source_row_sha256": "6cfa5d69b414af63150833166f1ca0e1ca2de11920b049782b4573cdb1523667"
+      },
+      "observations_recorded": 1,
+      "condition_conflict": false,
+      "configuration": {
+        "checkpoint_archive_sha256": "e079482d76e10254e0b4a9c228f12dfcf35d20bbd547bf3115c02d574d0af86f",
+        "mapping_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+        "task_sha256": "66b35a89899af9fc5502bfa580bcb6635215e329de9fe3fa7f1846349bd67d56",
+        "controllers_sha256": "cd85009e9efb9075f2b1ea5720765a813ea9b47c72d6d6772d606539a69a35d8",
+        "flow_steps": 10,
+        "execution_prefix": 10,
+        "action_chunk_size": 50,
+        "control_dt": 0.06666666666666667,
+        "max_control_steps": 225
+      }
+    },
+    "EXP1-OFFICIAL-NOMINAL-afc4925c149e|2026120506": {
+      "model_id": "EXP1-OFFICIAL-NOMINAL-afc4925c149e",
+      "seed": 2026120506,
+      "observations": [
+        {
+          "model_id": "EXP1-OFFICIAL-NOMINAL-afc4925c149e",
+          "seed": 2026120506,
+          "success": false,
+          "task_id": 0,
+          "initial_state_id": 0,
+          "environment_id": "viola_blue_block_box_prototype_v3_effort_arm_gripper",
+          "evaluation_scope": "experiment_one_finetuned_model_with_user_selected_between_fingers_camera",
+          "episode_seconds": 231.89592227106914,
+          "source_run": "exp1_between_fingers_seed2026120506",
+          "source_launch_pid": 63747,
+          "source_line": 0,
+          "source_file": "simulation/viola_sim/results/exp1_between_fingers_seed2026120506/episodes.jsonl",
+          "local_file": "remote/viola_sim/results/exp1_between_fingers_seed2026120506/episodes.jsonl",
+          "source_row_sha256": "473083c7ab7c7f1d7ecb60f7e62f65314fcdf36959d36620920e1eafedce5d9d"
+        }
+      ],
+      "canonical_reference": {
+        "model_id": "EXP1-OFFICIAL-NOMINAL-afc4925c149e",
+        "seed": 2026120506,
+        "success": false,
+        "task_id": 0,
+        "initial_state_id": 0,
+        "environment_id": "viola_blue_block_box_prototype_v3_effort_arm_gripper",
+        "evaluation_scope": "experiment_one_finetuned_model_with_user_selected_between_fingers_camera",
+        "episode_seconds": 231.89592227106914,
+        "source_run": "exp1_between_fingers_seed2026120506",
+        "source_launch_pid": 63747,
+        "source_line": 0,
+        "source_file": "simulation/viola_sim/results/exp1_between_fingers_seed2026120506/episodes.jsonl",
+        "local_file": "remote/viola_sim/results/exp1_between_fingers_seed2026120506/episodes.jsonl",
+        "source_row_sha256": "473083c7ab7c7f1d7ecb60f7e62f65314fcdf36959d36620920e1eafedce5d9d"
+      },
+      "observations_recorded": 1,
+      "condition_conflict": false,
+      "configuration": {
+        "checkpoint_archive_sha256": "e079482d76e10254e0b4a9c228f12dfcf35d20bbd547bf3115c02d574d0af86f",
+        "mapping_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+        "task_sha256": "7d542b254330e2c0dfff5f29164776a6c2dd0b4282844e39705129c065d5f8a5",
+        "controllers_sha256": "cd85009e9efb9075f2b1ea5720765a813ea9b47c72d6d6772d606539a69a35d8",
+        "flow_steps": 10,
+        "execution_prefix": 10,
+        "action_chunk_size": 50,
+        "control_dt": 0.06666666666666667,
+        "max_control_steps": 225
+      }
+    },
+    "EXP1-OFFICIAL-NOMINAL-cbb99674e055|2026120506": {
+      "model_id": "EXP1-OFFICIAL-NOMINAL-cbb99674e055",
+      "seed": 2026120506,
+      "observations": [
+        {
+          "model_id": "EXP1-OFFICIAL-NOMINAL-cbb99674e055",
+          "seed": 2026120506,
+          "success": false,
+          "task_id": 0,
+          "initial_state_id": 0,
+          "environment_id": "viola_blue_block_box_prototype_v4_training_view_acrylic_tray",
+          "evaluation_scope": "experiment_one_finetuned_model_in_v4_training_view_three_compartment_prototype",
+          "episode_seconds": 246.61978888791054,
+          "source_run": "exp1_training_reference_seed2026120506",
+          "source_launch_pid": 432055,
+          "source_line": 0,
+          "source_file": "simulation/viola_sim/results/exp1_training_reference_seed2026120506/episodes.jsonl",
+          "local_file": "remote/viola_sim/results/exp1_training_reference_seed2026120506/episodes.jsonl",
+          "source_row_sha256": "1d63e14bc10a9a802949cd706e94fce65c9ec282f27130d0ca67b7a600d7f9aa"
+        }
+      ],
+      "canonical_reference": {
+        "model_id": "EXP1-OFFICIAL-NOMINAL-cbb99674e055",
+        "seed": 2026120506,
+        "success": false,
+        "task_id": 0,
+        "initial_state_id": 0,
+        "environment_id": "viola_blue_block_box_prototype_v4_training_view_acrylic_tray",
+        "evaluation_scope": "experiment_one_finetuned_model_in_v4_training_view_three_compartment_prototype",
+        "episode_seconds": 246.61978888791054,
+        "source_run": "exp1_training_reference_seed2026120506",
+        "source_launch_pid": 432055,
+        "source_line": 0,
+        "source_file": "simulation/viola_sim/results/exp1_training_reference_seed2026120506/episodes.jsonl",
+        "local_file": "remote/viola_sim/results/exp1_training_reference_seed2026120506/episodes.jsonl",
+        "source_row_sha256": "1d63e14bc10a9a802949cd706e94fce65c9ec282f27130d0ca67b7a600d7f9aa"
+      },
+      "observations_recorded": 1,
+      "condition_conflict": false,
+      "configuration": {
+        "checkpoint_archive_sha256": "e079482d76e10254e0b4a9c228f12dfcf35d20bbd547bf3115c02d574d0af86f",
+        "mapping_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+        "task_sha256": "4a3195a14afce0a16e5382cca9cd0792b701313923d721f3f822d02deeb5fd6d",
+        "controllers_sha256": "cd85009e9efb9075f2b1ea5720765a813ea9b47c72d6d6772d606539a69a35d8",
+        "flow_steps": 10,
+        "execution_prefix": 10,
+        "action_chunk_size": 50,
+        "control_dt": 0.06666666666666667,
+        "max_control_steps": 225
+      }
+    },
+    "EXP1-MJWARP-e81ff17adaed|2026120506": {
+      "model_id": "EXP1-MJWARP-e81ff17adaed",
+      "seed": 2026120506,
+      "observations": [
+        {
+          "model_id": "EXP1-MJWARP-e81ff17adaed",
+          "seed": 2026120506,
+          "success": false,
+          "task_id": 0,
+          "initial_state_id": 0,
+          "environment_id": "viola_three_cells_mujoco_warp_gpu_prototype_v1",
+          "evaluation_scope": "gpu_size_diagnostic_with_later_identified_render_and_goal_scoring_defects",
+          "episode_seconds": 19.949058721773326,
+          "source_run": "size_diagnostic_v2/30mm",
+          "source_launch_pid": 3006361,
+          "source_line": 0,
+          "source_file": "simulation/viola_gpu/results/size_diagnostic_v2/30mm/episodes.jsonl",
+          "local_file": "remote/viola_gpu/results/size_diagnostic_v2/30mm/episodes.jsonl",
+          "source_row_sha256": "d01d845df14dad3138d00f279d08077828673b9f238bc41a87bfb9c2eb017fc4"
+        }
+      ],
+      "canonical_reference": {
+        "model_id": "EXP1-MJWARP-e81ff17adaed",
+        "seed": 2026120506,
+        "success": false,
+        "task_id": 0,
+        "initial_state_id": 0,
+        "environment_id": "viola_three_cells_mujoco_warp_gpu_prototype_v1",
+        "evaluation_scope": "gpu_size_diagnostic_with_later_identified_render_and_goal_scoring_defects",
+        "episode_seconds": 19.949058721773326,
+        "source_run": "size_diagnostic_v2/30mm",
+        "source_launch_pid": 3006361,
+        "source_line": 0,
+        "source_file": "simulation/viola_gpu/results/size_diagnostic_v2/30mm/episodes.jsonl",
+        "local_file": "remote/viola_gpu/results/size_diagnostic_v2/30mm/episodes.jsonl",
+        "source_row_sha256": "d01d845df14dad3138d00f279d08077828673b9f238bc41a87bfb9c2eb017fc4"
+      },
+      "observations_recorded": 1,
+      "condition_conflict": false,
+      "configuration": {
+        "checkpoint_archive_sha256": "e079482d76e10254e0b4a9c228f12dfcf35d20bbd547bf3115c02d574d0af86f",
+        "mapping_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+        "scene_xml_sha256": "53dca6192610dad56834e3e6773c6b9433c7391d651092e49d829e0600dbdfd2",
+        "scene_task_sha256": "e0d07173b16a9e35348bd5d5acafb014ad84d85cc82b68f97f4091e24a573eb4",
+        "environment_dynamics_sha256": "09a31940dfc5918ee26df6b7c0b6f4687f4db07fd3d63c1e50e326c34e86e032",
+        "backend": {
+          "mujoco": "3.5.0",
+          "mujoco_warp": "3.5.0.2",
+          "warp": "1.11.0"
+        },
+        "cube_size_m": 0.03,
+        "cube_mass_kg_fixed": 0.025,
+        "max_control_steps": 225,
+        "flow_steps": 10,
+        "action_chunk_size": 50,
+        "execution_prefix": 10,
+        "control_dt": 0.06666666666666667,
+        "model_device": "cuda:0",
+        "physics_device": "cuda:0",
+        "render_device": "cuda:0"
+      },
+      "quality_note": "Keep the original false score; raw trial used an unfixed dynamic ray-render BVH and an overstrict remote-jaw condition. Not suitable for a clean policy comparison.",
+      "posthoc_evaluations": [
+        {
+          "method": "release_and_retreat_goal_from_saved_trajectory",
+          "goal_success": true,
+          "first_goal_step": 60,
+          "source": "remote/viola_gpu/results/size_diagnostic_v2/30mm/goal_audit.json",
+          "new_physical_runs": 0
+        }
+      ]
+    },
+    "EXP1-MJWARP-84469e220b09|2026120506": {
+      "model_id": "EXP1-MJWARP-84469e220b09",
+      "seed": 2026120506,
+      "observations": [
+        {
+          "model_id": "EXP1-MJWARP-84469e220b09",
+          "seed": 2026120506,
+          "success": false,
+          "task_id": 0,
+          "initial_state_id": 0,
+          "environment_id": "viola_three_cells_mujoco_warp_gpu_prototype_v1",
+          "evaluation_scope": "gpu_size_diagnostic_with_later_identified_render_and_goal_scoring_defects",
+          "episode_seconds": 19.791980914771557,
+          "source_run": "size_diagnostic_v2/36mm",
+          "source_launch_pid": 3006361,
+          "source_line": 0,
+          "source_file": "simulation/viola_gpu/results/size_diagnostic_v2/36mm/episodes.jsonl",
+          "local_file": "remote/viola_gpu/results/size_diagnostic_v2/36mm/episodes.jsonl",
+          "source_row_sha256": "d6f6a340265ec72c245d10f76f4aa22f2e792a2b9557c09806776162de1a19d0"
+        }
+      ],
+      "canonical_reference": {
+        "model_id": "EXP1-MJWARP-84469e220b09",
+        "seed": 2026120506,
+        "success": false,
+        "task_id": 0,
+        "initial_state_id": 0,
+        "environment_id": "viola_three_cells_mujoco_warp_gpu_prototype_v1",
+        "evaluation_scope": "gpu_size_diagnostic_with_later_identified_render_and_goal_scoring_defects",
+        "episode_seconds": 19.791980914771557,
+        "source_run": "size_diagnostic_v2/36mm",
+        "source_launch_pid": 3006361,
+        "source_line": 0,
+        "source_file": "simulation/viola_gpu/results/size_diagnostic_v2/36mm/episodes.jsonl",
+        "local_file": "remote/viola_gpu/results/size_diagnostic_v2/36mm/episodes.jsonl",
+        "source_row_sha256": "d6f6a340265ec72c245d10f76f4aa22f2e792a2b9557c09806776162de1a19d0"
+      },
+      "observations_recorded": 1,
+      "condition_conflict": false,
+      "configuration": {
+        "checkpoint_archive_sha256": "e079482d76e10254e0b4a9c228f12dfcf35d20bbd547bf3115c02d574d0af86f",
+        "mapping_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+        "scene_xml_sha256": "b75f81dd2164463152427d104bd37160e74267269ff572788c928e99dde75230",
+        "scene_task_sha256": "80041cd5403a3b7db76cc49f47f75eb45a4526ef34fd1aea401326ffefcfc882",
+        "environment_dynamics_sha256": "09a31940dfc5918ee26df6b7c0b6f4687f4db07fd3d63c1e50e326c34e86e032",
+        "backend": {
+          "mujoco": "3.5.0",
+          "mujoco_warp": "3.5.0.2",
+          "warp": "1.11.0"
+        },
+        "cube_size_m": 0.036,
+        "cube_mass_kg_fixed": 0.025,
+        "max_control_steps": 225,
+        "flow_steps": 10,
+        "action_chunk_size": 50,
+        "execution_prefix": 10,
+        "control_dt": 0.06666666666666667,
+        "model_device": "cuda:0",
+        "physics_device": "cuda:0",
+        "render_device": "cuda:0"
+      },
+      "quality_note": "Keep the original false score; raw trial used an unfixed dynamic ray-render BVH and an overstrict remote-jaw condition. Not suitable for a clean policy comparison.",
+      "posthoc_evaluations": [
+        {
+          "method": "release_and_retreat_goal_from_saved_trajectory",
+          "goal_success": true,
+          "first_goal_step": 84,
+          "source": "remote/viola_gpu/results/size_diagnostic_v2/36mm/goal_audit.json",
+          "new_physical_runs": 0
+        }
+      ]
+    },
+    "EXP1-MJWARP-68c99dada6be|2026120506": {
+      "model_id": "EXP1-MJWARP-68c99dada6be",
+      "seed": 2026120506,
+      "observations": [
+        {
+          "model_id": "EXP1-MJWARP-68c99dada6be",
+          "seed": 2026120506,
+          "success": false,
+          "task_id": 0,
+          "initial_state_id": 0,
+          "environment_id": "viola_three_cells_mujoco_warp_gpu_prototype_v1",
+          "evaluation_scope": "gpu_size_diagnostic_with_later_identified_render_and_goal_scoring_defects",
+          "episode_seconds": 19.89878262206912,
+          "source_run": "size_diagnostic_v2/40mm",
+          "source_launch_pid": 3006361,
+          "source_line": 0,
+          "source_file": "simulation/viola_gpu/results/size_diagnostic_v2/40mm/episodes.jsonl",
+          "local_file": "remote/viola_gpu/results/size_diagnostic_v2/40mm/episodes.jsonl",
+          "source_row_sha256": "3911271b7601085fa4439e6a006fdc4cf30561b69c0be01744153455ea00858e"
+        }
+      ],
+      "canonical_reference": {
+        "model_id": "EXP1-MJWARP-68c99dada6be",
+        "seed": 2026120506,
+        "success": false,
+        "task_id": 0,
+        "initial_state_id": 0,
+        "environment_id": "viola_three_cells_mujoco_warp_gpu_prototype_v1",
+        "evaluation_scope": "gpu_size_diagnostic_with_later_identified_render_and_goal_scoring_defects",
+        "episode_seconds": 19.89878262206912,
+        "source_run": "size_diagnostic_v2/40mm",
+        "source_launch_pid": 3006361,
+        "source_line": 0,
+        "source_file": "simulation/viola_gpu/results/size_diagnostic_v2/40mm/episodes.jsonl",
+        "local_file": "remote/viola_gpu/results/size_diagnostic_v2/40mm/episodes.jsonl",
+        "source_row_sha256": "3911271b7601085fa4439e6a006fdc4cf30561b69c0be01744153455ea00858e"
+      },
+      "observations_recorded": 1,
+      "condition_conflict": false,
+      "configuration": {
+        "checkpoint_archive_sha256": "e079482d76e10254e0b4a9c228f12dfcf35d20bbd547bf3115c02d574d0af86f",
+        "mapping_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+        "scene_xml_sha256": "c86750ba6cd60593ccaa6b7595c2827f84c5fa7b5291193d3960d1c16f9875d6",
+        "scene_task_sha256": "90b06f6258af3a7184b2d136e7c82dff08f6d7e371afaa5443d6de81f6e2b45e",
+        "environment_dynamics_sha256": "09a31940dfc5918ee26df6b7c0b6f4687f4db07fd3d63c1e50e326c34e86e032",
+        "backend": {
+          "mujoco": "3.5.0",
+          "mujoco_warp": "3.5.0.2",
+          "warp": "1.11.0"
+        },
+        "cube_size_m": 0.04,
+        "cube_mass_kg_fixed": 0.025,
+        "max_control_steps": 225,
+        "flow_steps": 10,
+        "action_chunk_size": 50,
+        "execution_prefix": 10,
+        "control_dt": 0.06666666666666667,
+        "model_device": "cuda:0",
+        "physics_device": "cuda:0",
+        "render_device": "cuda:0"
+      },
+      "quality_note": "Keep the original false score; raw trial used an unfixed dynamic ray-render BVH and an overstrict remote-jaw condition. Not suitable for a clean policy comparison.",
+      "posthoc_evaluations": [
+        {
+          "method": "release_and_retreat_goal_from_saved_trajectory",
+          "goal_success": true,
+          "first_goal_step": 83,
+          "source": "remote/viola_gpu/results/size_diagnostic_v2/40mm/goal_audit.json",
+          "new_physical_runs": 0
+        }
+      ]
+    },
+    "EXP1-MJWARP-5f31dd9c39cc|2026120506": {
+      "model_id": "EXP1-MJWARP-5f31dd9c39cc",
+      "seed": 2026120506,
+      "observations": [
+        {
+          "model_id": "EXP1-MJWARP-5f31dd9c39cc",
+          "seed": 2026120506,
+          "success": true,
+          "task_id": 0,
+          "initial_state_id": 0,
+          "environment_id": "viola_three_cells_mujoco_warp_gpu_prototype_v1",
+          "evaluation_scope": "single_seed_gpu_cube_size_diagnostic_with_corrected_dynamic_rgb_and_release_goal",
+          "episode_seconds": 9.109208701178432,
+          "source_run": "size_diagnostic_v3/30mm",
+          "source_launch_pid": 3009686,
+          "source_line": 0,
+          "source_file": "simulation/viola_gpu/results/size_diagnostic_v3/30mm/episodes.jsonl",
+          "local_file": "remote/viola_gpu/results/size_diagnostic_v3/30mm/episodes.jsonl",
+          "source_row_sha256": "22c1c82b0468e3447bd732ad3d634d1c9112c9751c2968afb2c5163a0564d8e6"
+        }
+      ],
+      "canonical_reference": {
+        "model_id": "EXP1-MJWARP-5f31dd9c39cc",
+        "seed": 2026120506,
+        "success": true,
+        "task_id": 0,
+        "initial_state_id": 0,
+        "environment_id": "viola_three_cells_mujoco_warp_gpu_prototype_v1",
+        "evaluation_scope": "single_seed_gpu_cube_size_diagnostic_with_corrected_dynamic_rgb_and_release_goal",
+        "episode_seconds": 9.109208701178432,
+        "source_run": "size_diagnostic_v3/30mm",
+        "source_launch_pid": 3009686,
+        "source_line": 0,
+        "source_file": "simulation/viola_gpu/results/size_diagnostic_v3/30mm/episodes.jsonl",
+        "local_file": "remote/viola_gpu/results/size_diagnostic_v3/30mm/episodes.jsonl",
+        "source_row_sha256": "22c1c82b0468e3447bd732ad3d634d1c9112c9751c2968afb2c5163a0564d8e6"
+      },
+      "observations_recorded": 1,
+      "condition_conflict": false,
+      "configuration": {
+        "checkpoint_archive_sha256": "e079482d76e10254e0b4a9c228f12dfcf35d20bbd547bf3115c02d574d0af86f",
+        "mapping_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+        "scene_xml_sha256": "53dca6192610dad56834e3e6773c6b9433c7391d651092e49d829e0600dbdfd2",
+        "scene_task_sha256": "e0d07173b16a9e35348bd5d5acafb014ad84d85cc82b68f97f4091e24a573eb4",
+        "environment_dynamics_sha256": "324d4b7894277152f13eb2d3e634d1e2c3eb777a5dbb3429b38e1cf13e556e64",
+        "backend": {
+          "mujoco": "3.5.0",
+          "mujoco_warp": "3.5.0.2",
+          "warp": "1.11.0"
+        },
+        "cube_size_m": 0.03,
+        "cube_mass_kg_fixed": 0.025,
+        "max_control_steps": 225,
+        "flow_steps": 10,
+        "action_chunk_size": 50,
+        "execution_prefix": 10,
+        "control_dt": 0.06666666666666667,
+        "model_device": "cuda:0",
+        "physics_device": "cuda:0",
+        "render_device": "cuda:0"
+      }
+    },
+    "EXP1-MJWARP-ff3582ae94b9|2026120506": {
+      "model_id": "EXP1-MJWARP-ff3582ae94b9",
+      "seed": 2026120506,
+      "observations": [
+        {
+          "model_id": "EXP1-MJWARP-ff3582ae94b9",
+          "seed": 2026120506,
+          "success": true,
+          "task_id": 0,
+          "initial_state_id": 0,
+          "environment_id": "viola_three_cells_mujoco_warp_gpu_prototype_v1",
+          "evaluation_scope": "single_seed_gpu_cube_size_diagnostic_with_corrected_dynamic_rgb_and_release_goal",
+          "episode_seconds": 7.443932941183448,
+          "source_run": "size_diagnostic_v3/36mm",
+          "source_launch_pid": 3009686,
+          "source_line": 0,
+          "source_file": "simulation/viola_gpu/results/size_diagnostic_v3/36mm/episodes.jsonl",
+          "local_file": "remote/viola_gpu/results/size_diagnostic_v3/36mm/episodes.jsonl",
+          "source_row_sha256": "9a46cd67b4fd25b12d7fb861743760bb943a52393d3b05d530313f0fb8b7a313"
+        }
+      ],
+      "canonical_reference": {
+        "model_id": "EXP1-MJWARP-ff3582ae94b9",
+        "seed": 2026120506,
+        "success": true,
+        "task_id": 0,
+        "initial_state_id": 0,
+        "environment_id": "viola_three_cells_mujoco_warp_gpu_prototype_v1",
+        "evaluation_scope": "single_seed_gpu_cube_size_diagnostic_with_corrected_dynamic_rgb_and_release_goal",
+        "episode_seconds": 7.443932941183448,
+        "source_run": "size_diagnostic_v3/36mm",
+        "source_launch_pid": 3009686,
+        "source_line": 0,
+        "source_file": "simulation/viola_gpu/results/size_diagnostic_v3/36mm/episodes.jsonl",
+        "local_file": "remote/viola_gpu/results/size_diagnostic_v3/36mm/episodes.jsonl",
+        "source_row_sha256": "9a46cd67b4fd25b12d7fb861743760bb943a52393d3b05d530313f0fb8b7a313"
+      },
+      "observations_recorded": 1,
+      "condition_conflict": false,
+      "configuration": {
+        "checkpoint_archive_sha256": "e079482d76e10254e0b4a9c228f12dfcf35d20bbd547bf3115c02d574d0af86f",
+        "mapping_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+        "scene_xml_sha256": "b75f81dd2164463152427d104bd37160e74267269ff572788c928e99dde75230",
+        "scene_task_sha256": "80041cd5403a3b7db76cc49f47f75eb45a4526ef34fd1aea401326ffefcfc882",
+        "environment_dynamics_sha256": "324d4b7894277152f13eb2d3e634d1e2c3eb777a5dbb3429b38e1cf13e556e64",
+        "backend": {
+          "mujoco": "3.5.0",
+          "mujoco_warp": "3.5.0.2",
+          "warp": "1.11.0"
+        },
+        "cube_size_m": 0.036,
+        "cube_mass_kg_fixed": 0.025,
+        "max_control_steps": 225,
+        "flow_steps": 10,
+        "action_chunk_size": 50,
+        "execution_prefix": 10,
+        "control_dt": 0.06666666666666667,
+        "model_device": "cuda:0",
+        "physics_device": "cuda:0",
+        "render_device": "cuda:0"
+      }
+    },
+    "EXP1-MJWARP-8f67d8181a26|2026120506": {
+      "model_id": "EXP1-MJWARP-8f67d8181a26",
+      "seed": 2026120506,
+      "observations": [
+        {
+          "model_id": "EXP1-MJWARP-8f67d8181a26",
+          "seed": 2026120506,
+          "success": true,
+          "task_id": 0,
+          "initial_state_id": 0,
+          "environment_id": "viola_three_cells_mujoco_warp_gpu_prototype_v1",
+          "evaluation_scope": "single_seed_gpu_cube_size_diagnostic_with_corrected_dynamic_rgb_and_release_goal",
+          "episode_seconds": 6.902121693361551,
+          "source_run": "size_diagnostic_v3/40mm",
+          "source_launch_pid": 3009686,
+          "source_line": 0,
+          "source_file": "simulation/viola_gpu/results/size_diagnostic_v3/40mm/episodes.jsonl",
+          "local_file": "remote/viola_gpu/results/size_diagnostic_v3/40mm/episodes.jsonl",
+          "source_row_sha256": "10ad4ab69ba94f23dd261a5cd29b8118b89799a4af9f611315ca9f91f4cd20dc"
+        }
+      ],
+      "canonical_reference": {
+        "model_id": "EXP1-MJWARP-8f67d8181a26",
+        "seed": 2026120506,
+        "success": true,
+        "task_id": 0,
+        "initial_state_id": 0,
+        "environment_id": "viola_three_cells_mujoco_warp_gpu_prototype_v1",
+        "evaluation_scope": "single_seed_gpu_cube_size_diagnostic_with_corrected_dynamic_rgb_and_release_goal",
+        "episode_seconds": 6.902121693361551,
+        "source_run": "size_diagnostic_v3/40mm",
+        "source_launch_pid": 3009686,
+        "source_line": 0,
+        "source_file": "simulation/viola_gpu/results/size_diagnostic_v3/40mm/episodes.jsonl",
+        "local_file": "remote/viola_gpu/results/size_diagnostic_v3/40mm/episodes.jsonl",
+        "source_row_sha256": "10ad4ab69ba94f23dd261a5cd29b8118b89799a4af9f611315ca9f91f4cd20dc"
+      },
+      "observations_recorded": 1,
+      "condition_conflict": false,
+      "configuration": {
+        "checkpoint_archive_sha256": "e079482d76e10254e0b4a9c228f12dfcf35d20bbd547bf3115c02d574d0af86f",
+        "mapping_sha256": "7a14f4add23466ae5cca1041b6ac8a0168e75708d4fa18a4e2e1ee28f1f341c6",
+        "scene_xml_sha256": "c86750ba6cd60593ccaa6b7595c2827f84c5fa7b5291193d3960d1c16f9875d6",
+        "scene_task_sha256": "90b06f6258af3a7184b2d136e7c82dff08f6d7e371afaa5443d6de81f6e2b45e",
+        "environment_dynamics_sha256": "324d4b7894277152f13eb2d3e634d1e2c3eb777a5dbb3429b38e1cf13e556e64",
+        "backend": {
+          "mujoco": "3.5.0",
+          "mujoco_warp": "3.5.0.2",
+          "warp": "1.11.0"
+        },
+        "cube_size_m": 0.04,
+        "cube_mass_kg_fixed": 0.025,
+        "max_control_steps": 225,
+        "flow_steps": 10,
+        "action_chunk_size": 50,
+        "execution_prefix": 10,
+        "control_dt": 0.06666666666666667,
+        "model_device": "cuda:0",
+        "physics_device": "cuda:0",
+        "render_device": "cuda:0"
+      }
+    }
+  }
+}

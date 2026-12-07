@@ -1,0 +1,77 @@
+{
+  "scope": "仿真已知物体位置的三阶段传统控制；没有调用VLA或真实机械臂",
+  "phases": {
+    "grasp": {
+      "Q_normalized_groups_each_six_axes": [25, 0.1, 0.08, 0.02, 0.004],
+      "R_normalized": 0.02,
+      "reference_velocity_rad_s": 0.45,
+      "reference_acceleration_rad_s2": 3,
+      "reference_jerk_rad_s3": 45,
+      "proof_lift_requested_m": 0.04,
+      "proof_lift_minimum_actual_m": 0.018,
+      "required_fingertips_in_contact": 2
+    },
+    "transfer": {
+      "Q_normalized_groups_each_six_axes": [16, 0.08, 0.08, 0.02, 0.004],
+      "R_normalized": 0.08,
+      "reference_velocity_rad_s": 0.65,
+      "reference_acceleration_rad_s2": 4,
+      "reference_jerk_rad_s3": 60,
+      "maximum_payload_slip_from_verified_grasp_m": 0.03
+    },
+    "place": {
+      "Q_normalized_groups_each_six_axes": [36, 0.12, 0.08, 0.02, 0.004],
+      "R_normalized": 0.04,
+      "reference_velocity_rad_s": 0.35,
+      "reference_acceleration_rad_s2": 2,
+      "reference_jerk_rad_s3": 30,
+      "opening_swept_volume_checked": true,
+      "success": "沿用原环境：方块完全进入一个格子、落稳、手退出，并保持0.4秒"
+    }
+  },
+  "state_group_order": ["q-center", "q_velocity", "correction_position", "correction_velocity", "correction_acceleration"],
+  "normalization_scales_groups_each_six_axes": [0.1, 1, 0.015, 0.2, 2],
+  "LQR_jerk_input_normalization_scale": 30,
+  "LQR_nominal_preview": "16个反馈周期，精确从1ms模型提升到10ms/7ms",
+  "feedback_blocks_ms_per_observation": [10, 10, 10, 10, 10, 10, 7],
+  "linearization": {
+    "source": "当前GPU物理状态中央差分，包括当前夹爪/方块接触",
+    "probe_worlds": 37,
+    "dt_seconds": 0.001,
+    "refresh_maximum_observation_steps": 6,
+    "refresh_position_change_rad": 0.16,
+    "q_perturbation_rad": 0.002,
+    "velocity_perturbation_rad_s": 0.02,
+    "position_command_perturbation_rad": 0.002,
+    "real_hardware_identification": false
+  },
+  "correction_governor": {
+    "library": "本地Ruckig 0.12.2",
+    "desired_position_limit_rad": 0.01,
+    "absolute_position_limit_rad": 0.015,
+    "velocity_rad_s": 0.08,
+    "acceleration_rad_s2": 1,
+    "jerk_rad_s3": 20,
+    "invalid_candidate": "延续上次已检查的完整可行轨迹"
+  },
+  "transition_gate": {
+    "actual_tcp_position_error_m": 0.004,
+    "actual_maximum_joint_speed_rad_s": 0.06,
+    "consecutive_observations": 3,
+    "settle_time_budget_seconds": 2
+  },
+  "trajectory_generation": {
+    "initial_goals": "从方块和三格托盘几何自动搜索抓取姿态、高度及可达格内位置",
+    "before_grasp": "检查靠近和下降路径，实际抓稳后才以测得的夹持偏移规划载荷路径",
+    "loaded_targets": "自动选择跨框高度、夹爪朝向、格子和释放位置",
+    "cartesian_segments": "空间位置直线、姿态插值、17点GPU逆运动学、C2五次关节样条、最小jerk进度及自动时间缩放",
+    "other_segments": "本地Ruckig靠近/回位",
+    "ordinary_waypoints_stop": false,
+    "critical_end_state_velocity_and_acceleration": 0,
+    "joint_margin_rad": 0.02,
+    "full_mesh_collision_sampling_seconds": 0.01,
+    "manually_supplied_joint_trajectory": false
+  },
+  "actuators": "原仿真位置伺服PD、夹力、摩擦及接触参数保持；无物体绑定",
+  "limits_boundary": "约束命令不等于真实接触冲击下的实际关节加速度硬保证"
+}

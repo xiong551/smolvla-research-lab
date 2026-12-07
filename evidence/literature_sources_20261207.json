@@ -1,0 +1,72 @@
+{
+  "checked_date": "2026-12-07",
+  "items": [
+    {
+      "name": "STAGE",
+      "paper": "https://arxiv.org/html/2611.35981v1",
+      "paper_date": "2026-11-26",
+      "read_scope": [
+        "Method 3.1-3.3",
+        "stage protocol",
+        "physical-action review cadence",
+        "RTC handoff context"
+      ],
+      "project_category": "A: paper and corresponding method implementation checked",
+      "code": [
+        {
+          "repository": "https://github.com/embodied-manipulation/stage-robotics",
+          "revision": "463cc908b4f5936dbd433da792244ff44b713c93",
+          "path": "stage/runtime/subgoal_core/protocol.py",
+          "sha256": "32258bf303d7a4915b5cfe23a6497ea4374bf963f775bbd32c762c2772e803e5"
+        },
+        {
+          "repository": "https://github.com/embodied-manipulation/stage-robotics",
+          "revision": "463cc908b4f5936dbd433da792244ff44b713c93",
+          "path": "stage/runtime/subgoal_core/cadence.py",
+          "sha256": "5f429bea4514b94125c92211eaa4b9ad0dab769d47a6f76b30c1be619a9e9618"
+        },
+        {
+          "repository": "https://github.com/embodied-manipulation/stage-robotics",
+          "revision": "463cc908b4f5936dbd433da792244ff44b713c93",
+          "path": "stage/stage_bridge/libero_rtc.py",
+          "sha256": "84ecbdc682320ee8cc8bbdc0cfefe961966820e2a9319ed1e626cb22c42df55e"
+        }
+      ]
+    },
+    {
+      "name": "APPLV",
+      "paper": "https://arxiv.org/html/2603.08862v2",
+      "paper_revision_date": "2026-07-14",
+      "read_scope": [
+        "APPL parameter-policy formulation",
+        "architecture and supervision",
+        "navigation planner parameter outputs"
+      ],
+      "project_category": "B: paper read; method-code evidence being collected",
+      "implementation_search_scope": [
+        "paper HTML",
+        "author publication page",
+        "GitHub/repository search leads"
+      ],
+      "author_publications": "https://yuanjielu-64.github.io/publications/"
+    },
+    {
+      "name": "VLA-ADP",
+      "paper": "https://arxiv.org/html/2509.22093",
+      "read_scope": [
+        "Method 4.2",
+        "net displacement versus path sum",
+        "consecutive pruning windows"
+      ],
+      "project_category": "A: paper and corresponding method implementation checked",
+      "code": [
+        {
+          "repository": "https://github.com/chen7086/VLA-ADP",
+          "revision": "d7094b09a4996847772c1fa975f09d863e1b759a",
+          "path": "experiments/robot/libero/run_libero_eval_prune_v2.py",
+          "sha256": "1040d1c010a45c05c02b92c11d8dc021c351b176392acc1c3352f14748b1fe6b"
+        }
+      ]
+    }
+  ]
+}

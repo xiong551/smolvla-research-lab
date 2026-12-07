@@ -1,0 +1,93 @@
+[
+  {
+    "episode_key": "VIOLA-AUTO3-LQR-5887bbe7d0ad|2026120718",
+    "split": "train",
+    "source": "results/staged_control_20261207_development_v9",
+    "success": true,
+    "control_steps": 368,
+    "hashes": {
+      "episode.json": "53f7277209fc034715517771fc63ca3df60382ff64eb851c9cf60e00cde3763c",
+      "steps.jsonl": "92212fda7cfabba89079e97841a34d9253293c477f026b4b889ea3792b355d58",
+      "dense_trace.npz": "e70a2fa3db4a244a14ad256e91b0e3b46c40ac3e174de233e35472384bedcfaa"
+    },
+    "new_physics_for_export": 0
+  },
+  {
+    "episode_key": "VIOLA-AUTO3-LQR-b51100d99cf2|2026120731",
+    "split": "validation",
+    "source": "results/staged_control_20261207_frozen_validation_v2/lqr_position_2026120731",
+    "success": true,
+    "control_steps": 367,
+    "hashes": {
+      "episode.json": "6f319cd23bed13ec3449e6187cba81ff37a310f21f738c99bfa1b2d601237092",
+      "steps.jsonl": "0a9be24215f7e03f39ee3ce775235fa343ccfc8b55a676ad3a2ff450b06a71d5",
+      "dense_trace.npz": "b825d7d6b6b21383da59afeaae3af21c136dd0c7581b2f5a90682530db95fff5"
+    },
+    "new_physics_for_export": 0
+  },
+  {
+    "episode_key": "VIOLA-AUTO3-LQR-b51100d99cf2|2026120732",
+    "split": "test",
+    "source": "results/staged_control_20261207_frozen_validation_v2/lqr_position_2026120732",
+    "success": true,
+    "control_steps": 367,
+    "hashes": {
+      "episode.json": "12c4ebcf930505477205bf601ddb8c6e165fa36f27c830ce433da11d88d82621",
+      "steps.jsonl": "bda4dc9a0799547ec9a9835e13183d28069c888ec99d3bedb1eae807978dc5b2",
+      "dense_trace.npz": "8267a43151bd560d8c2f655ef86e7531c89c3fc107155b3cb32405640853d847"
+    },
+    "new_physics_for_export": 0
+  },
+  {
+    "episode_key": "VIOLA-AUTO3-LQR-b51100d99cf2|2026120733",
+    "split": "test",
+    "source": "results/staged_control_20261207_frozen_validation_v2/lqr_position_2026120733",
+    "success": true,
+    "control_steps": 368,
+    "hashes": {
+      "episode.json": "1c4346d4fad50bb206da002b9180fee7da9305e59f5ec01352d04ac8c045c752",
+      "steps.jsonl": "208a41754d26be03f5dc6cfd94f9d3a0585678c6b9cec14ea65f6d411d87dd15",
+      "dense_trace.npz": "ecb0874a58208bb2d87511ef18d512ee382cabfebf2ec44e49a1cd603417904b"
+    },
+    "new_physics_for_export": 0
+  },
+  {
+    "episode_key": "VIOLA-AUTO3-LQR-b51100d99cf2|2026120741",
+    "split": "train",
+    "source": "results/control_dataset_20261207_live_v1/seed_2026120741",
+    "success": false,
+    "control_steps": 366,
+    "hashes": {
+      "episode.json": "58a786f306714443a641cbdfbedfc93c98c4a4f1f59c6743005fc2d8c91ba9cc",
+      "steps.jsonl": "69b03ea23033fea05ee334f054a936eaac1fd6250ae1bc4b399e984b2ab84071",
+      "dense_trace.npz": "43c1146b014d0539d15a92b78e1080fc38c51b6fd18a2a79d7766f8c95ffa68c"
+    },
+    "new_physics_for_export": 0
+  },
+  {
+    "episode_key": "VIOLA-AUTO3-LQR-b51100d99cf2|2026120742",
+    "split": "validation",
+    "source": "results/control_dataset_20261207_live_v1/seed_2026120742",
+    "success": true,
+    "control_steps": 373,
+    "hashes": {
+      "episode.json": "b19e69e5effc9bc44174d76568117883e80631d638b7c0f065a7cfb9b834c1c3",
+      "steps.jsonl": "ffa8b20f8c3417ba052edd51fc54644db62a044ae36d4824915ac2816fedb203",
+      "dense_trace.npz": "3f9cc3532a0d085e57c30a86b0c5409a3bf0978cef15dfd21d148110f3cd0652"
+    },
+    "new_physics_for_export": 0
+  },
+  {
+    "episode_key": "VIOLA-AUTO3-NOMINAL-3c80716da069|2026120718",
+    "split": "audit_only",
+    "source": "results/staged_control_20261207_frozen_validation_v2/nominal_ablation",
+    "success": false,
+    "control_steps": 226,
+    "hashes": {
+      "episode.json": "61972b089d6128fb696d0976ae8f48672eea63bd7dbc8fd4cb7e324b5f23305d",
+      "steps.jsonl": "7fd1ee4530e067d8ea43c0a9ee690e25f17c0675038b3c72529602ae864b3ec3",
+      "dense_trace.npz": "98c4dc3bfa7dea4ebdc451ecf0bdaa08ee55ab59b8cbd6cb6b41f3fec5cf12a9"
+    },
+    "new_physics_for_export": 0
+  }
+]

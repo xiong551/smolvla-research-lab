@@ -1,0 +1,38 @@
+{
+  "status": "validated_simulation_prototype",
+  "source_version": "viola-three-stage-d25ba97980b3",
+  "entry": "staged_control/rollout.py",
+  "method": "three-phase preview LQR with bounded correction trajectory governor",
+  "trajectory": "automatic Cartesian path and C2 joint spline/time scaling; Ruckig approach/return and correction",
+  "simulation_only": true,
+  "uses_VLA": false,
+  "object_pose_source": "known simulator state",
+  "parameters": "staged_control/parameters.json",
+  "verified_core_source_sha256": {
+    "staged_control/planner.py": "b4718486465eda3a73d6f0630a87310e7f2a7da1cdb7823e4c3d48df83975295",
+    "staged_control/physics.py": "a91ec602dd558eb5c208b5b4b35658df4f70b887c81e1a1d620a6b19fc2a114f",
+    "staged_control/executor.py": "56a1b1763ae5b5a043f9bd28fe1fc26ccec5988d858594718db9049314afa175",
+    "staged_control/routes.py": "fc71a9dfcbf6f28ceede85f1c23d11d411a8d111c7d2304e1c6547f02692c85e",
+    "staged_control/online_plan.py": "1933812f4963deb052e54e0b6d963be00903026145c74f5b46183bec4df88ab0",
+    "staged_control/cartesian.py": "3ce6f60a534959c81c93fd8ff2bc9ea0dd5490bc9d6b1e25868302b3faf73c84",
+    "staged_control/run.py": "a872ee44a5baa0623cfeb87387677a9aa48f109d1ff617ad2fa192d53da8aa24",
+    "gpu_sim.py": "324d4b7894277152f13eb2d3e634d1e2c3eb777a5dbb3429b38e1cf13e556e64",
+    "control_integrated/controller.py": "cfb95d91bb8697ae9e4a1aa8cdfeb8455125dd53fa1029ec865caa452e2aa4b0",
+    "results/measured_scene_20261207_v1/scene/scene.xml": "1706b7c7c568bbc821871bd58a18cd5cffbf4d76b8f98419189e7bf3f70746e8",
+    "results/measured_scene_20261207_v1/scene/task.json": "992ab897f0695a8d40cfc32be666170debe79dcfdcf16493db7a11aab5ca0431"
+  },
+  "equivalent_completed_model_ids_for_zero_jitter": [
+    "VIOLA-AUTO3-LQR-5887bbe7d0ad"
+  ],
+  "equivalence_evidence": "results/staged_control_20261207_release_reordering_check.json",
+  "validation_model_ids": [
+    "VIOLA-AUTO3-LQR-b51100d99cf2"
+  ],
+  "validation_seeds": [
+    2026120731,
+    2026120732,
+    2026120733
+  ],
+  "new_episode_rule": "lookup first; completed success/failure are reused. Only missing seed/configuration keys may run.",
+  "VLA_entry_preserved": "control_integrated/rollout.py remains separate"
+}

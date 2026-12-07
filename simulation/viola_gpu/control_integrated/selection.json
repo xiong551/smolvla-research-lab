@@ -1,0 +1,201 @@
+{
+  "selected_label": "lqr_r008",
+  "method": "lqr",
+  "input_weight": 0.08,
+  "model_id": "EXP1-FULLCHAIN-LQR-cdac3fd7c44f",
+  "combination_key_development": "EXP1-FULLCHAIN-LQR-cdac3fd7c44f|2026120506",
+  "development_seed": 2026120506,
+  "validation_seeds": [
+    2026120711,
+    2026120712,
+    2026120713
+  ],
+  "decision_scope": "development choice only; no independent validation consulted",
+  "selection_rule": "among successful, limit-compliant, feasible new controls, prioritize non-slower-than-ablation and non-rougher-than-historical-legacy; then lowest sim time; prefer LQR on time ties",
+  "candidate_labels_considered": [
+    "lqr_r002",
+    "lqr_r008",
+    "mpc_r002"
+  ],
+  "all_results": [
+    {
+      "label": "nominal",
+      "model_id": "EXP1-FULLCHAIN-NOMINAL-3e16288e4000",
+      "success": true,
+      "control_steps": 127,
+      "simulated_episode_seconds": 8.509,
+      "episode_wall_seconds": 15.797119602095336,
+      "actual_15hz_motion": {
+        "joint_velocity_rms_rad_s": 0.22987848437177158,
+        "joint_acceleration_rms_rad_s2": 1.6119685475396897,
+        "joint_jerk_rms_rad_s3": 25.41402886336774,
+        "peak_joint_velocity_rad_s": 0.8243114423395982,
+        "peak_joint_acceleration_rad_s2": 5.9616860474475795,
+        "total_joint_travel_rad": 6.722136280266568,
+        "reversals_over_2mrad_per_joint": [
+          9,
+          8,
+          7,
+          2,
+          8,
+          1
+        ],
+        "sample_dt_seconds": 0.067,
+        "note": "Finite differences at stated rate; not an actuator vibration spectrum"
+      },
+      "identified_feedback_blocks": 0,
+      "feedback_blocks_total": 889,
+      "mode_blocks": {
+        "empty_home": 20,
+        "fallback": 833,
+        "empty_tray": 36
+      },
+      "constraint_infeasible_blocks": 0,
+      "command_limits_passed": true
+    },
+    {
+      "label": "lqr_r002",
+      "model_id": "EXP1-FULLCHAIN-LQR-55c7407d3c7d",
+      "success": true,
+      "control_steps": 114,
+      "simulated_episode_seconds": 7.638,
+      "episode_wall_seconds": 14.266892299987376,
+      "actual_15hz_motion": {
+        "joint_velocity_rms_rad_s": 0.2311103678264951,
+        "joint_acceleration_rms_rad_s2": 1.5182008820235837,
+        "joint_jerk_rms_rad_s3": 26.007098684174657,
+        "peak_joint_velocity_rad_s": 0.8357361848674603,
+        "peak_joint_acceleration_rad_s2": 5.995372165468334,
+        "total_joint_travel_rad": 6.099820525094401,
+        "reversals_over_2mrad_per_joint": [
+          5,
+          7,
+          4,
+          3,
+          9,
+          1
+        ],
+        "sample_dt_seconds": 0.067,
+        "note": "Finite differences at stated rate; not an actuator vibration spectrum"
+      },
+      "identified_feedback_blocks": 46,
+      "feedback_blocks_total": 798,
+      "mode_blocks": {
+        "empty_home": 20,
+        "fallback": 752,
+        "empty_tray": 26
+      },
+      "constraint_infeasible_blocks": 0,
+      "command_limits_passed": true
+    },
+    {
+      "label": "lqr_r008",
+      "model_id": "EXP1-FULLCHAIN-LQR-cdac3fd7c44f",
+      "success": true,
+      "control_steps": 114,
+      "simulated_episode_seconds": 7.638,
+      "episode_wall_seconds": 13.780511938035488,
+      "actual_15hz_motion": {
+        "joint_velocity_rms_rad_s": 0.23147455737310946,
+        "joint_acceleration_rms_rad_s2": 1.5024615379049322,
+        "joint_jerk_rms_rad_s3": 25.394512383667383,
+        "peak_joint_velocity_rad_s": 0.8260840133054932,
+        "peak_joint_acceleration_rad_s2": 6.1527355977596105,
+        "total_joint_travel_rad": 6.0573233415489085,
+        "reversals_over_2mrad_per_joint": [
+          9,
+          10,
+          6,
+          2,
+          8,
+          1
+        ],
+        "sample_dt_seconds": 0.067,
+        "note": "Finite differences at stated rate; not an actuator vibration spectrum"
+      },
+      "identified_feedback_blocks": 62,
+      "feedback_blocks_total": 798,
+      "mode_blocks": {
+        "empty_home": 20,
+        "fallback": 736,
+        "empty_tray": 42
+      },
+      "constraint_infeasible_blocks": 0,
+      "command_limits_passed": true
+    },
+    {
+      "label": "mpc_r002",
+      "model_id": "EXP1-FULLCHAIN-MPC-9f19dc75eafb",
+      "success": true,
+      "control_steps": 118,
+      "simulated_episode_seconds": 7.906000000000001,
+      "episode_wall_seconds": 15.53088909201324,
+      "actual_15hz_motion": {
+        "joint_velocity_rms_rad_s": 0.23277608103376973,
+        "joint_acceleration_rms_rad_s2": 1.537754572925514,
+        "joint_jerk_rms_rad_s3": 25.32980805692825,
+        "peak_joint_velocity_rad_s": 0.8352431121157176,
+        "peak_joint_acceleration_rad_s2": 5.912039853013366,
+        "total_joint_travel_rad": 6.40100820385851,
+        "reversals_over_2mrad_per_joint": [
+          8,
+          7,
+          8,
+          1,
+          9,
+          1
+        ],
+        "sample_dt_seconds": 0.067,
+        "note": "Finite differences at stated rate; not an actuator vibration spectrum"
+      },
+      "identified_feedback_blocks": 60,
+      "feedback_blocks_total": 826,
+      "mode_blocks": {
+        "empty_home": 20,
+        "fallback": 766,
+        "empty_tray": 40
+      },
+      "constraint_infeasible_blocks": 0,
+      "command_limits_passed": true
+    },
+    {
+      "label": "mpc_r008",
+      "model_id": "EXP1-FULLCHAIN-MPC-958fd8e5c71d",
+      "success": true,
+      "control_steps": 178,
+      "simulated_episode_seconds": 11.926,
+      "episode_wall_seconds": 22.033621029928327,
+      "actual_15hz_motion": {
+        "joint_velocity_rms_rad_s": 0.23150788993636276,
+        "joint_acceleration_rms_rad_s2": 1.8366657924202923,
+        "joint_jerk_rms_rad_s3": 28.19166594566914,
+        "peak_joint_velocity_rad_s": 0.8320423649318183,
+        "peak_joint_acceleration_rad_s2": 7.010430369777598,
+        "total_joint_travel_rad": 9.705082196218427,
+        "reversals_over_2mrad_per_joint": [
+          12,
+          20,
+          10,
+          1,
+          12,
+          1
+        ],
+        "sample_dt_seconds": 0.067,
+        "note": "Finite differences at stated rate; not an actuator vibration spectrum"
+      },
+      "identified_feedback_blocks": 39,
+      "feedback_blocks_total": 1246,
+      "mode_blocks": {
+        "empty_home": 20,
+        "fallback": 1207,
+        "empty_tray": 19
+      },
+      "constraint_infeasible_blocks": 0,
+      "command_limits_passed": true
+    }
+  ],
+  "source_development": "viola_gpu_20261205/results/integrated_control_20261207_development_v1",
+  "source_baseline": "simulation/viola_gpu/results/measured_scene_20261207_v1/model_trial_gpu1/episode.json",
+  "weights_modified": false,
+  "real_robot_connected": false
+}

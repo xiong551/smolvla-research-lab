@@ -1,0 +1,11 @@
+{
+  "label": "legacy",
+  "method": "lqr",
+  "input_weight": 0.04,
+  "model_id": "EXP1-MEASURED-LQR-RG-bfaba819f4ae",
+  "validation_result": "viola_gpu_20261205/results/integrated_control_20261207_comparison.json",
+  "simulation_only": true,
+  "entry_point": "control_integrated/rollout.py",
+  "seed_registry": "control_integrated/seed-model-registry.snapshot.json",
+  "note": "Reuses completed seed/configuration records. Does not connect a physical robot."
+}

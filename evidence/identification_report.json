@@ -1,0 +1,974 @@
+{
+  "completed": true,
+  "model_id": "VIOLA-FULL-CHAIN-1f27c71f788f",
+  "coverage": {
+    "modes": 4,
+    "training_segments": 12,
+    "validation_segments": 12,
+    "train_dense_samples": 72360,
+    "validation_dense_samples": 48240,
+    "all_loaded_streams_held": true,
+    "delays_injected_ms_simulated": [
+      0,
+      20,
+      67
+    ],
+    "postures_and_loads": [
+      [
+        "empty_home",
+        false,
+        25,
+        0
+      ],
+      [
+        "empty_lift",
+        false,
+        25,
+        61
+      ],
+      [
+        "empty_tray",
+        false,
+        25,
+        76
+      ],
+      [
+        "held25_lift",
+        true,
+        25,
+        61
+      ]
+    ],
+    "original_planned_modes": [
+      [
+        "empty_home",
+        false,
+        25,
+        0
+      ],
+      [
+        "empty_lift",
+        false,
+        25,
+        61
+      ],
+      [
+        "empty_tray",
+        false,
+        25,
+        76
+      ],
+      [
+        "held25_lift",
+        true,
+        25,
+        61
+      ],
+      [
+        "held25_transfer",
+        true,
+        25,
+        66
+      ],
+      [
+        "held50_lift_stress",
+        true,
+        50,
+        61
+      ]
+    ],
+    "coverage_exclusions": [
+      {
+        "mode": "held50_lift_stress",
+        "reason": "payload could not remain physically held; remaining conditions not run",
+        "invalid_segment": "held50_lift_stress_d000_train",
+        "mass_grams": 50
+      },
+      {
+        "mode": "held25_transfer",
+        "reason": "payload could not remain physically held; remaining conditions not run",
+        "invalid_segment": "held25_transfer_d000_train",
+        "mass_grams": 25
+      }
+    ],
+    "invalid_segments_count": 2,
+    "not_run_segments": 10,
+    "all_joints_min_rad": [
+      -0.24705886840820312,
+      -0.5549063682556152,
+      -0.6608860492706299,
+      -0.06336018443107605,
+      0.44288256764411926,
+      -0.23752476274967194
+    ],
+    "all_joints_max_rad": [
+      0.4055320620536804,
+      0.50385981798172,
+      0.6677266955375671,
+      0.13410498201847076,
+      1.573043942451477,
+      1.3557504415512085
+    ]
+  },
+  "validation": [
+    {
+      "identifier": "empty_home_d000_validation",
+      "mode": "empty_home",
+      "loaded": false,
+      "mass_grams": 25,
+      "injected_delay_ms_simulated": 0,
+      "delay_used_from_training_ms": 0,
+      "delay_estimate_correct": true,
+      "regenerated_governor_max_position_error_rad": 2.9800682699310244e-08,
+      "governor_reproduction_within_float32_roundoff": true,
+      "horizons": [
+        {
+          "horizon_seconds": 0.067,
+          "joint_position_rmse_rad": 1.4512821871954193e-05,
+          "joint_position_rmse_deg": 0.0008315234420881261,
+          "joint_velocity_rmse_rad_s": 0.0005851229558497718,
+          "per_joint_position_rmse_rad": [
+            1.3468974308143645e-05,
+            1.3714829292696855e-05,
+            9.30398169326732e-06,
+            2.0204004287293548e-05,
+            1.987579099179013e-05,
+            2.099821073860233e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.009934458367475743,
+          "ablation_ignore_delay_position_rmse_rad": 1.4512821871954193e-05,
+          "ablation_ignore_smoother_position_rmse_rad": 0.01032949606515392,
+          "predictions": 60
+        },
+        {
+          "horizon_seconds": 0.335,
+          "joint_position_rmse_rad": 1.4567964486935006e-05,
+          "joint_position_rmse_deg": 0.0008346828811978415,
+          "joint_velocity_rmse_rad_s": 0.000581504109406063,
+          "per_joint_position_rmse_rad": [
+            1.3850701990378065e-05,
+            1.3796261778599336e-05,
+            8.479440139460356e-06,
+            2.0813793411959588e-05,
+            1.953387759150636e-05,
+            2.118366359087886e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.009814428768725002,
+          "ablation_ignore_delay_position_rmse_rad": 1.4567964486935006e-05,
+          "ablation_ignore_smoother_position_rmse_rad": 0.009830573485442348,
+          "predictions": 56
+        },
+        {
+          "horizon_seconds": 0.67,
+          "joint_position_rmse_rad": 1.475489106034853e-05,
+          "joint_position_rmse_deg": 0.0008453929849332787,
+          "joint_velocity_rmse_rad_s": 0.0005946809269854507,
+          "per_joint_position_rmse_rad": [
+            1.3748191799717394e-05,
+            1.4248181744324688e-05,
+            8.752950996470763e-06,
+            2.0732453645187174e-05,
+            2.0076099218744825e-05,
+            2.17229263637603e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.009811779823876337,
+          "ablation_ignore_delay_position_rmse_rad": 1.475489106034853e-05,
+          "ablation_ignore_smoother_position_rmse_rad": 0.009833107347648359,
+          "predictions": 51
+        }
+      ]
+    },
+    {
+      "identifier": "empty_home_d020_validation",
+      "mode": "empty_home",
+      "loaded": false,
+      "mass_grams": 25,
+      "injected_delay_ms_simulated": 20,
+      "delay_used_from_training_ms": 20,
+      "delay_estimate_correct": true,
+      "regenerated_governor_max_position_error_rad": 2.980199453883614e-08,
+      "governor_reproduction_within_float32_roundoff": true,
+      "horizons": [
+        {
+          "horizon_seconds": 0.067,
+          "joint_position_rmse_rad": 1.785285581726845e-05,
+          "joint_position_rmse_deg": 0.0010228932905850623,
+          "joint_velocity_rmse_rad_s": 0.0008190126087015406,
+          "per_joint_position_rmse_rad": [
+            2.1788856673203786e-05,
+            9.60936941611161e-06,
+            7.977302370954996e-06,
+            2.796917445237534e-05,
+            2.2093594673529342e-05,
+            3.3486580937868133e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.013546218177436318,
+          "ablation_ignore_delay_position_rmse_rad": 0.002808461358073509,
+          "ablation_ignore_smoother_position_rmse_rad": 0.013412997695388501,
+          "predictions": 60
+        },
+        {
+          "horizon_seconds": 0.335,
+          "joint_position_rmse_rad": 1.777743526269041e-05,
+          "joint_position_rmse_deg": 0.0010185720111192044,
+          "joint_velocity_rmse_rad_s": 0.0008239564661774266,
+          "per_joint_position_rmse_rad": [
+            2.2210356105390638e-05,
+            9.492511537123065e-06,
+            7.428043480758878e-06,
+            2.72004978625639e-05,
+            2.2508775623300892e-05,
+            3.335811673449332e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.013523818630412313,
+          "ablation_ignore_delay_position_rmse_rad": 0.0028294142858002083,
+          "ablation_ignore_smoother_position_rmse_rad": 0.013083481455588788,
+          "predictions": 56
+        },
+        {
+          "horizon_seconds": 0.67,
+          "joint_position_rmse_rad": 1.8221991559088042e-05,
+          "joint_position_rmse_deg": 0.0010440432106587556,
+          "joint_velocity_rmse_rad_s": 0.0008400729207055705,
+          "per_joint_position_rmse_rad": [
+            2.300758720768311e-05,
+            9.862806248017027e-06,
+            7.5507658645517814e-06,
+            2.769615137403738e-05,
+            2.3025712928689256e-05,
+            3.3686080393104997e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.013722023989004864,
+          "ablation_ignore_delay_position_rmse_rad": 0.0028537304067586485,
+          "ablation_ignore_smoother_position_rmse_rad": 0.013266517743026262,
+          "predictions": 51
+        }
+      ]
+    },
+    {
+      "identifier": "empty_home_d067_validation",
+      "mode": "empty_home",
+      "loaded": false,
+      "mass_grams": 25,
+      "injected_delay_ms_simulated": 67,
+      "delay_used_from_training_ms": 67,
+      "delay_estimate_correct": true,
+      "regenerated_governor_max_position_error_rad": 2.9800892531461898e-08,
+      "governor_reproduction_within_float32_roundoff": true,
+      "horizons": [
+        {
+          "horizon_seconds": 0.067,
+          "joint_position_rmse_rad": 1.7307316339956738e-05,
+          "joint_position_rmse_deg": 0.0009916361809773281,
+          "joint_velocity_rmse_rad_s": 0.0005369948085707245,
+          "per_joint_position_rmse_rad": [
+            1.2297823499468765e-05,
+            1.6423738987483625e-05,
+            1.2917185288967688e-05,
+            1.8289113511448695e-05,
+            2.9495473162273005e-05,
+            2.2260373546685844e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.016597262158796918,
+          "ablation_ignore_delay_position_rmse_rad": 0.008644668263304166,
+          "ablation_ignore_smoother_position_rmse_rad": 0.009876291588336712,
+          "predictions": 60
+        },
+        {
+          "horizon_seconds": 0.335,
+          "joint_position_rmse_rad": 1.742870062989869e-05,
+          "joint_position_rmse_deg": 0.0009985909884901941,
+          "joint_velocity_rmse_rad_s": 0.0005005889793923229,
+          "per_joint_position_rmse_rad": [
+            1.250642389561155e-05,
+            1.6334924727672077e-05,
+            1.2211305300275324e-05,
+            1.8784474107590943e-05,
+            2.987198741979131e-05,
+            2.238113563001675e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.016419382158633557,
+          "ablation_ignore_delay_position_rmse_rad": 0.008658598518774104,
+          "ablation_ignore_smoother_position_rmse_rad": 0.009246732817820102,
+          "predictions": 56
+        },
+        {
+          "horizon_seconds": 0.67,
+          "joint_position_rmse_rad": 1.7763347931553098e-05,
+          "joint_position_rmse_deg": 0.0010177648665004332,
+          "joint_velocity_rmse_rad_s": 0.0005105863518621043,
+          "per_joint_position_rmse_rad": [
+            1.2933848785965242e-05,
+            1.7015975446989274e-05,
+            1.2716833907316404e-05,
+            1.9170138696024688e-05,
+            3.004567112017214e-05,
+            2.106389869200954e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.016761815014635716,
+          "ablation_ignore_delay_position_rmse_rad": 0.00883515396088186,
+          "ablation_ignore_smoother_position_rmse_rad": 0.009457743537099206,
+          "predictions": 51
+        }
+      ]
+    },
+    {
+      "identifier": "empty_lift_d000_validation",
+      "mode": "empty_lift",
+      "loaded": false,
+      "mass_grams": 25,
+      "injected_delay_ms_simulated": 0,
+      "delay_used_from_training_ms": 0,
+      "delay_estimate_correct": true,
+      "regenerated_governor_max_position_error_rad": 2.978654745078302e-08,
+      "governor_reproduction_within_float32_roundoff": true,
+      "horizons": [
+        {
+          "horizon_seconds": 0.067,
+          "joint_position_rmse_rad": 2.827655491360501e-05,
+          "joint_position_rmse_deg": 0.0016201272557194773,
+          "joint_velocity_rmse_rad_s": 0.0011321865517118705,
+          "per_joint_position_rmse_rad": [
+            2.4714839198295366e-05,
+            2.9119811563833314e-05,
+            1.9407506892134606e-05,
+            3.2996438795156975e-05,
+            4.3195774730758986e-05,
+            2.7024790583260344e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.009978305354637786,
+          "ablation_ignore_delay_position_rmse_rad": 2.827655491360501e-05,
+          "ablation_ignore_smoother_position_rmse_rad": 0.010963870330253894,
+          "predictions": 60
+        },
+        {
+          "horizon_seconds": 0.335,
+          "joint_position_rmse_rad": 2.7412190973215924e-05,
+          "joint_position_rmse_deg": 0.0015706028499718851,
+          "joint_velocity_rmse_rad_s": 0.0011260879497031146,
+          "per_joint_position_rmse_rad": [
+            2.329754036179771e-05,
+            2.8003804983434114e-05,
+            1.876308753576026e-05,
+            2.884175212760771e-05,
+            4.4619838045176726e-05,
+            2.598217929619185e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.009151204936044967,
+          "ablation_ignore_delay_position_rmse_rad": 2.7412190973215924e-05,
+          "ablation_ignore_smoother_position_rmse_rad": 0.009517947270148057,
+          "predictions": 56
+        },
+        {
+          "horizon_seconds": 0.67,
+          "joint_position_rmse_rad": 2.5398345694764088e-05,
+          "joint_position_rmse_deg": 0.0014552180149242468,
+          "joint_velocity_rmse_rad_s": 0.0011167647218198917,
+          "per_joint_position_rmse_rad": [
+            2.2332101737640663e-05,
+            2.722779012991886e-05,
+            1.7292719779735495e-05,
+            2.8623141722039252e-05,
+            3.8806649279582295e-05,
+            2.4702293570242295e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.009107211337342366,
+          "ablation_ignore_delay_position_rmse_rad": 2.5398345694764088e-05,
+          "ablation_ignore_smoother_position_rmse_rad": 0.00948152282630981,
+          "predictions": 51
+        }
+      ]
+    },
+    {
+      "identifier": "empty_lift_d020_validation",
+      "mode": "empty_lift",
+      "loaded": false,
+      "mass_grams": 25,
+      "injected_delay_ms_simulated": 20,
+      "delay_used_from_training_ms": 20,
+      "delay_estimate_correct": true,
+      "regenerated_governor_max_position_error_rad": 2.979868707342348e-08,
+      "governor_reproduction_within_float32_roundoff": true,
+      "horizons": [
+        {
+          "horizon_seconds": 0.067,
+          "joint_position_rmse_rad": 2.0869555923249247e-05,
+          "joint_position_rmse_deg": 0.0011957374747144302,
+          "joint_velocity_rmse_rad_s": 0.00082212157217022,
+          "per_joint_position_rmse_rad": [
+            2.5860423815875742e-05,
+            1.5130372019916631e-05,
+            1.022820193402836e-05,
+            2.9119407222365383e-05,
+            2.7538807363301888e-05,
+            2.144436155664343e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.012754451658683648,
+          "ablation_ignore_delay_position_rmse_rad": 0.002851852462928468,
+          "ablation_ignore_smoother_position_rmse_rad": 0.013635167700833676,
+          "predictions": 60
+        },
+        {
+          "horizon_seconds": 0.335,
+          "joint_position_rmse_rad": 2.071814094331318e-05,
+          "joint_position_rmse_deg": 0.0011870620354090355,
+          "joint_velocity_rmse_rad_s": 0.0008183753410578914,
+          "per_joint_position_rmse_rad": [
+            2.5465482314581453e-05,
+            1.5319322063276523e-05,
+            9.990165142727885e-06,
+            2.8001114800816546e-05,
+            2.835596614973771e-05,
+            2.0854546115257753e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.012804971043463146,
+          "ablation_ignore_delay_position_rmse_rad": 0.002876097080629366,
+          "ablation_ignore_smoother_position_rmse_rad": 0.013046069420233182,
+          "predictions": 56
+        },
+        {
+          "horizon_seconds": 0.67,
+          "joint_position_rmse_rad": 2.1212580237848786e-05,
+          "joint_position_rmse_deg": 0.0012153913202113513,
+          "joint_velocity_rmse_rad_s": 0.0008262151241716701,
+          "per_joint_position_rmse_rad": [
+            2.6191495081432407e-05,
+            1.545851243477035e-05,
+            1.0166053157829596e-05,
+            2.8599261628615726e-05,
+            2.914263967463245e-05,
+            2.0788196340950673e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.013065160407174923,
+          "ablation_ignore_delay_position_rmse_rad": 0.0029113403443621058,
+          "ablation_ignore_smoother_position_rmse_rad": 0.013331423073364513,
+          "predictions": 51
+        }
+      ]
+    },
+    {
+      "identifier": "empty_lift_d067_validation",
+      "mode": "empty_lift",
+      "loaded": false,
+      "mass_grams": 25,
+      "injected_delay_ms_simulated": 67,
+      "delay_used_from_training_ms": 67,
+      "delay_estimate_correct": true,
+      "regenerated_governor_max_position_error_rad": 2.9795902745100022e-08,
+      "governor_reproduction_within_float32_roundoff": true,
+      "horizons": [
+        {
+          "horizon_seconds": 0.067,
+          "joint_position_rmse_rad": 2.5528628726821586e-05,
+          "joint_position_rmse_deg": 0.001462682682803309,
+          "joint_velocity_rmse_rad_s": 0.0008368649718539562,
+          "per_joint_position_rmse_rad": [
+            3.9609704355838005e-05,
+            1.7563377176066456e-05,
+            1.2389577992651507e-05,
+            2.8455835615418935e-05,
+            3.262017192064393e-05,
+            2.3563895063491045e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.01816530878337899,
+          "ablation_ignore_delay_position_rmse_rad": 0.00948124748186839,
+          "ablation_ignore_smoother_position_rmse_rad": 0.011357932960196392,
+          "predictions": 60
+        },
+        {
+          "horizon_seconds": 0.335,
+          "joint_position_rmse_rad": 2.624525932333355e-05,
+          "joint_position_rmse_deg": 0.0015037425914533873,
+          "joint_velocity_rmse_rad_s": 0.0008647819203983113,
+          "per_joint_position_rmse_rad": [
+            4.0756566539521806e-05,
+            1.7281463701368592e-05,
+            1.1972736404438984e-05,
+            2.8964915984480833e-05,
+            3.4423974802377184e-05,
+            2.4108715745680894e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.019028436868618433,
+          "ablation_ignore_delay_position_rmse_rad": 0.009819615476040324,
+          "ablation_ignore_smoother_position_rmse_rad": 0.011190630980456091,
+          "predictions": 56
+        },
+        {
+          "horizon_seconds": 0.67,
+          "joint_position_rmse_rad": 2.52098177420584e-05,
+          "joint_position_rmse_deg": 0.0014444161589139688,
+          "joint_velocity_rmse_rad_s": 0.0008743003496386715,
+          "per_joint_position_rmse_rad": [
+            4.2020235410345745e-05,
+            1.4234042567839244e-05,
+            1.0332623417213433e-05,
+            2.8227784039218012e-05,
+            3.0616751837567084e-05,
+            1.986182326232045e-06
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.019254826344609195,
+          "ablation_ignore_delay_position_rmse_rad": 0.009899812191696588,
+          "ablation_ignore_smoother_position_rmse_rad": 0.011231139932112255,
+          "predictions": 51
+        }
+      ]
+    },
+    {
+      "identifier": "empty_tray_d000_validation",
+      "mode": "empty_tray",
+      "loaded": false,
+      "mass_grams": 25,
+      "injected_delay_ms_simulated": 0,
+      "delay_used_from_training_ms": 0,
+      "delay_estimate_correct": true,
+      "regenerated_governor_max_position_error_rad": 5.952436721301524e-08,
+      "governor_reproduction_within_float32_roundoff": true,
+      "horizons": [
+        {
+          "horizon_seconds": 0.067,
+          "joint_position_rmse_rad": 0.0030920327626416033,
+          "joint_position_rmse_deg": 0.1771604274155401,
+          "joint_velocity_rmse_rad_s": 0.061725985698325145,
+          "per_joint_position_rmse_rad": [
+            0.0021750347184029874,
+            0.00200668889460085,
+            0.0016367537592724788,
+            0.0016866876356398165,
+            0.006172794940340172,
+            0.002231400426037337
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.010550822523197402,
+          "ablation_ignore_delay_position_rmse_rad": 0.0030920327626416033,
+          "ablation_ignore_smoother_position_rmse_rad": 0.020547386572454546,
+          "predictions": 60
+        },
+        {
+          "horizon_seconds": 0.335,
+          "joint_position_rmse_rad": 0.004554027387895239,
+          "joint_position_rmse_deg": 0.2609265491133838,
+          "joint_velocity_rmse_rad_s": 0.09692251566704274,
+          "per_joint_position_rmse_rad": [
+            0.0032166590557589953,
+            0.0045000036223200365,
+            0.0035300759113133192,
+            0.0031646395403194935,
+            0.008211290824130408,
+            0.0019840333308877205
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.010701106837681048,
+          "ablation_ignore_delay_position_rmse_rad": 0.004554027387895239,
+          "ablation_ignore_smoother_position_rmse_rad": 0.01546090981629989,
+          "predictions": 56
+        },
+        {
+          "horizon_seconds": 0.67,
+          "joint_position_rmse_rad": 0.004429593018701914,
+          "joint_position_rmse_deg": 0.2537969849322336,
+          "joint_velocity_rmse_rad_s": 0.1075281673922374,
+          "per_joint_position_rmse_rad": [
+            0.0030435722876309725,
+            0.004243474846469121,
+            0.003340283436201555,
+            0.0032656517370529127,
+            0.008047145235470494,
+            0.0019694754841607966
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.010644147898417586,
+          "ablation_ignore_delay_position_rmse_rad": 0.004429593018701914,
+          "ablation_ignore_smoother_position_rmse_rad": 0.016827724645676934,
+          "predictions": 51
+        }
+      ]
+    },
+    {
+      "identifier": "empty_tray_d020_validation",
+      "mode": "empty_tray",
+      "loaded": false,
+      "mass_grams": 25,
+      "injected_delay_ms_simulated": 20,
+      "delay_used_from_training_ms": 20,
+      "delay_estimate_correct": true,
+      "regenerated_governor_max_position_error_rad": 5.958427395924559e-08,
+      "governor_reproduction_within_float32_roundoff": true,
+      "horizons": [
+        {
+          "horizon_seconds": 0.067,
+          "joint_position_rmse_rad": 0.0029006850865681854,
+          "joint_position_rmse_deg": 0.1661970131568969,
+          "joint_velocity_rmse_rad_s": 0.06705587571124405,
+          "per_joint_position_rmse_rad": [
+            0.0014501642869848299,
+            0.0014671017614904997,
+            0.0014137514404627227,
+            0.001547709761983827,
+            0.006284617331764204,
+            0.0015290409220679014
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.011934476673642287,
+          "ablation_ignore_delay_position_rmse_rad": 0.0047957632478057045,
+          "ablation_ignore_smoother_position_rmse_rad": 0.019581488776616685,
+          "predictions": 60
+        },
+        {
+          "horizon_seconds": 0.335,
+          "joint_position_rmse_rad": 0.004525764709325021,
+          "joint_position_rmse_deg": 0.25930721691357556,
+          "joint_velocity_rmse_rad_s": 0.09924676102202543,
+          "per_joint_position_rmse_rad": [
+            0.0025593205025706773,
+            0.004190165460931812,
+            0.0033780449710439277,
+            0.0032446231447460236,
+            0.008486119342233565,
+            0.00219879069756967
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.011860800288507027,
+          "ablation_ignore_delay_position_rmse_rad": 0.00459383102882312,
+          "ablation_ignore_smoother_position_rmse_rad": 0.016994998409036007,
+          "predictions": 56
+        },
+        {
+          "horizon_seconds": 0.67,
+          "joint_position_rmse_rad": 0.004641554829002555,
+          "joint_position_rmse_deg": 0.2659415020804129,
+          "joint_velocity_rmse_rad_s": 0.11068783368306657,
+          "per_joint_position_rmse_rad": [
+            0.0026068561895237173,
+            0.004532056852160436,
+            0.003571662402753471,
+            0.0033564510711138825,
+            0.008528626332056746,
+            0.0022735315383502364
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.012052873133858059,
+          "ablation_ignore_delay_position_rmse_rad": 0.004645600567962203,
+          "ablation_ignore_smoother_position_rmse_rad": 0.018073533022103315,
+          "predictions": 51
+        }
+      ]
+    },
+    {
+      "identifier": "empty_tray_d067_validation",
+      "mode": "empty_tray",
+      "loaded": false,
+      "mass_grams": 25,
+      "injected_delay_ms_simulated": 67,
+      "delay_used_from_training_ms": 67,
+      "delay_estimate_correct": true,
+      "regenerated_governor_max_position_error_rad": 5.953633586130991e-08,
+      "governor_reproduction_within_float32_roundoff": true,
+      "horizons": [
+        {
+          "horizon_seconds": 0.067,
+          "joint_position_rmse_rad": 0.00447108864242162,
+          "joint_position_rmse_deg": 0.2561745090396357,
+          "joint_velocity_rmse_rad_s": 0.10391374682227081,
+          "per_joint_position_rmse_rad": [
+            0.005774249582601323,
+            0.0018036764395291264,
+            0.0014012211513000925,
+            0.006588525426722017,
+            0.005714875285527194,
+            0.0023057986484345924
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.01714146042833632,
+          "ablation_ignore_delay_position_rmse_rad": 0.01256911539720176,
+          "ablation_ignore_smoother_position_rmse_rad": 0.01770584043426566,
+          "predictions": 60
+        },
+        {
+          "horizon_seconds": 0.335,
+          "joint_position_rmse_rad": 0.005722016730161792,
+          "joint_position_rmse_deg": 0.32784740894151826,
+          "joint_velocity_rmse_rad_s": 0.11890354551575463,
+          "per_joint_position_rmse_rad": [
+            0.00777024899450979,
+            0.004260333690007708,
+            0.003218822002546761,
+            0.006568756274626245,
+            0.007529597125997103,
+            0.0027780268564700527
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.017371338130305464,
+          "ablation_ignore_delay_position_rmse_rad": 0.010319761568238169,
+          "ablation_ignore_smoother_position_rmse_rad": 0.015467674833277135,
+          "predictions": 56
+        },
+        {
+          "horizon_seconds": 0.67,
+          "joint_position_rmse_rad": 0.005891168576381337,
+          "joint_position_rmse_deg": 0.3375390958267442,
+          "joint_velocity_rmse_rad_s": 0.1393117854313792,
+          "per_joint_position_rmse_rad": [
+            0.00798881662349432,
+            0.00437471512544472,
+            0.0032725706630413716,
+            0.006912235682554861,
+            0.007684331061319942,
+            0.0027817647211245745
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.016998272865278462,
+          "ablation_ignore_delay_position_rmse_rad": 0.010692393186775728,
+          "ablation_ignore_smoother_position_rmse_rad": 0.017482440401631046,
+          "predictions": 51
+        }
+      ]
+    },
+    {
+      "identifier": "held25_lift_d000_validation",
+      "mode": "held25_lift",
+      "loaded": true,
+      "mass_grams": 25,
+      "injected_delay_ms_simulated": 0,
+      "delay_used_from_training_ms": 0,
+      "delay_estimate_correct": true,
+      "regenerated_governor_max_position_error_rad": 5.958705795450214e-08,
+      "governor_reproduction_within_float32_roundoff": true,
+      "horizons": [
+        {
+          "horizon_seconds": 0.067,
+          "joint_position_rmse_rad": 0.00017888879612440014,
+          "joint_position_rmse_deg": 0.010249573020104366,
+          "joint_velocity_rmse_rad_s": 0.005411751446159058,
+          "per_joint_position_rmse_rad": [
+            2.2468229617553137e-05,
+            1.8559585343309508e-05,
+            2.046589852906122e-05,
+            4.449568094925752e-05,
+            0.00043410755571007196,
+            1.7602277478989034e-05
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.0015500029344592693,
+          "ablation_ignore_delay_position_rmse_rad": 0.00017888879612440014,
+          "ablation_ignore_smoother_position_rmse_rad": 0.0007174834691307913,
+          "predictions": 60
+        },
+        {
+          "horizon_seconds": 0.335,
+          "joint_position_rmse_rad": 0.00017574652741007629,
+          "joint_position_rmse_deg": 0.010069534284677611,
+          "joint_velocity_rmse_rad_s": 0.007004605952989762,
+          "per_joint_position_rmse_rad": [
+            2.214995342694248e-05,
+            2.1628036281425906e-05,
+            2.7405142984370454e-05,
+            4.40592692171545e-05,
+            0.00042583431570295915,
+            1.8317573361307516e-05
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.002162103691588139,
+          "ablation_ignore_delay_position_rmse_rad": 0.00017574652741007629,
+          "ablation_ignore_smoother_position_rmse_rad": 0.0005507652899690761,
+          "predictions": 56
+        },
+        {
+          "horizon_seconds": 0.67,
+          "joint_position_rmse_rad": 0.00016810240161888016,
+          "joint_position_rmse_deg": 0.00963155813877497,
+          "joint_velocity_rmse_rad_s": 0.006796312744426297,
+          "per_joint_position_rmse_rad": [
+            2.162658789763724e-05,
+            2.0081934334311163e-05,
+            2.6436554764684795e-05,
+            4.472226870259125e-05,
+            0.00040703958468999975,
+            1.7300720770229234e-05
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.002198523460939708,
+          "ablation_ignore_delay_position_rmse_rad": 0.00016810240161888016,
+          "ablation_ignore_smoother_position_rmse_rad": 0.0005177631771556866,
+          "predictions": 51
+        }
+      ]
+    },
+    {
+      "identifier": "held25_lift_d020_validation",
+      "mode": "held25_lift",
+      "loaded": true,
+      "mass_grams": 25,
+      "injected_delay_ms_simulated": 20,
+      "delay_used_from_training_ms": 20,
+      "delay_estimate_correct": true,
+      "regenerated_governor_max_position_error_rad": 5.959772808594721e-08,
+      "governor_reproduction_within_float32_roundoff": true,
+      "horizons": [
+        {
+          "horizon_seconds": 0.067,
+          "joint_position_rmse_rad": 0.00016429588254046994,
+          "joint_position_rmse_deg": 0.009413460660946038,
+          "joint_velocity_rmse_rad_s": 0.007848219388547479,
+          "per_joint_position_rmse_rad": [
+            2.5421278088136987e-05,
+            1.4441436387141391e-05,
+            3.115662875791424e-05,
+            5.06950497828667e-05,
+            0.00039653165503811456,
+            1.8054047154063816e-05
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.0016528073566596038,
+          "ablation_ignore_delay_position_rmse_rad": 0.00032830701979271896,
+          "ablation_ignore_smoother_position_rmse_rad": 0.000846885520789106,
+          "predictions": 60
+        },
+        {
+          "horizon_seconds": 0.335,
+          "joint_position_rmse_rad": 0.00015212087448121165,
+          "joint_position_rmse_deg": 0.008715884083612773,
+          "joint_velocity_rmse_rad_s": 0.008743221743943085,
+          "per_joint_position_rmse_rad": [
+            2.3323744176686264e-05,
+            1.8057521545381237e-05,
+            3.866955443997235e-05,
+            4.689913387343174e-05,
+            0.00036599094856528384,
+            1.8172890810480053e-05
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.0021604492250952294,
+          "ablation_ignore_delay_position_rmse_rad": 0.0002976014400842952,
+          "ablation_ignore_smoother_position_rmse_rad": 0.0007205946615662848,
+          "predictions": 56
+        },
+        {
+          "horizon_seconds": 0.67,
+          "joint_position_rmse_rad": 0.00013021798378365056,
+          "joint_position_rmse_deg": 0.007460940887506172,
+          "joint_velocity_rmse_rad_s": 0.007536457582992424,
+          "per_joint_position_rmse_rad": [
+            2.1902834448039205e-05,
+            1.3461473663579942e-05,
+            2.818194002164747e-05,
+            4.175617560198385e-05,
+            0.00031358496963357916,
+            1.4354833668168353e-05
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.002162513288404881,
+          "ablation_ignore_delay_position_rmse_rad": 0.0002803013700060882,
+          "ablation_ignore_smoother_position_rmse_rad": 0.000635341459195401,
+          "predictions": 51
+        }
+      ]
+    },
+    {
+      "identifier": "held25_lift_d067_validation",
+      "mode": "held25_lift",
+      "loaded": true,
+      "mass_grams": 25,
+      "injected_delay_ms_simulated": 67,
+      "delay_used_from_training_ms": 67,
+      "delay_estimate_correct": true,
+      "regenerated_governor_max_position_error_rad": 5.95887421628305e-08,
+      "governor_reproduction_within_float32_roundoff": true,
+      "horizons": [
+        {
+          "horizon_seconds": 0.067,
+          "joint_position_rmse_rad": 0.00016245387324104584,
+          "joint_position_rmse_deg": 0.009307921302265187,
+          "joint_velocity_rmse_rad_s": 0.005291259957161514,
+          "per_joint_position_rmse_rad": [
+            1.9122616834306263e-05,
+            1.577760674210146e-05,
+            2.1078553975955112e-05,
+            5.209004647435286e-05,
+            0.0003927282966432704,
+            1.843271204312125e-05
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.0019141189683314925,
+          "ablation_ignore_delay_position_rmse_rad": 0.0008951498983944011,
+          "ablation_ignore_smoother_position_rmse_rad": 0.0006521849296844299,
+          "predictions": 60
+        },
+        {
+          "horizon_seconds": 0.335,
+          "joint_position_rmse_rad": 0.0001409297470371644,
+          "joint_position_rmse_deg": 0.008074679713075837,
+          "joint_velocity_rmse_rad_s": 0.006157228443694186,
+          "per_joint_position_rmse_rad": [
+            1.781917672669405e-05,
+            1.5223735919127295e-05,
+            2.3356018222575082e-05,
+            4.666637643031041e-05,
+            0.0003400065672488203,
+            1.7033976533009344e-05
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.002360721083821154,
+          "ablation_ignore_delay_position_rmse_rad": 0.0008391904397503073,
+          "ablation_ignore_smoother_position_rmse_rad": 0.0005895849820520676,
+          "predictions": 56
+        },
+        {
+          "horizon_seconds": 0.67,
+          "joint_position_rmse_rad": 0.0001268312340080018,
+          "joint_position_rmse_deg": 0.0072668944190946196,
+          "joint_velocity_rmse_rad_s": 0.006314627624357641,
+          "per_joint_position_rmse_rad": [
+            1.7421276770797017e-05,
+            1.4388489768705149e-05,
+            2.3389708971709047e-05,
+            4.640109591546851e-05,
+            0.0003050127594671276,
+            1.653839085632637e-05
+          ],
+          "old_incomplete_chain_position_rmse_rad": 0.0024090266337933246,
+          "ablation_ignore_delay_position_rmse_rad": 0.0008113344157733508,
+          "ablation_ignore_smoother_position_rmse_rad": 0.0005625486959537461,
+          "predictions": 51
+        }
+      ]
+    }
+  ],
+  "aggregates": [
+    {
+      "horizon_seconds": 0.067,
+      "new_position_rmse_rad": 0.001780762372479707,
+      "old_position_rmse_rad": 0.011924285607110015,
+      "no_delay_position_rmse_rad": 0.005568734331772351,
+      "no_smoother_position_rmse_rad": 0.012715013925794596,
+      "new_position_rmse_deg": 0.10203016825879066,
+      "reduction_vs_old_percent": 85.06608755313691
+    },
+    {
+      "horizon_seconds": 0.335,
+      "new_position_rmse_rad": 0.0024839447359607807,
+      "old_position_rmse_rad": 0.0120085973871502,
+      "no_delay_position_rmse_rad": 0.00529809935674951,
+      "no_smoother_position_rmse_rad": 0.011208739435116535,
+      "new_position_rmse_deg": 0.14231954991429038,
+      "reduction_vs_old_percent": 79.31528007909795
+    },
+    {
+      "horizon_seconds": 0.67,
+      "new_position_rmse_rad": 0.002515536554904251,
+      "old_position_rmse_rad": 0.012085582852932271,
+      "no_delay_position_rmse_rad": 0.005392757731284628,
+      "no_smoother_position_rmse_rad": 0.011805199631068571,
+      "new_position_rmse_deg": 0.14412962780689267,
+      "reduction_vs_old_percent": 79.18564139176856
+    }
+  ],
+  "all_delay_recoveries_correct": true,
+  "governor_reconstruction_checks_passed": true,
+  "actual_remote_wall_timings": {
+    "planning_wall_seconds": {
+      "median_ms": 0.7358051370829344,
+      "p95_ms": 0.8160770637914538,
+      "measurement": "actual remote program wall time; not physical UART transport latency"
+    },
+    "physics_wall_seconds": {
+      "median_ms": 37.017432041466236,
+      "p95_ms": 51.24999082181603,
+      "measurement": "actual remote program wall time; not physical UART transport latency"
+    },
+    "call_wall_seconds": {
+      "median_ms": 38.19569409824908,
+      "p95_ms": 52.451786515302956,
+      "measurement": "actual remote program wall time; not physical UART transport latency"
+    }
+  },
+  "fit_and_validation_wall_seconds": 1.5991666740737855,
+  "validation_is_independent_excitation": true,
+  "real_robot_connected": false,
+  "all_fitted_local_servo_A_stable": true,
+  "all_reported_prediction_errors_finite": true,
+  "scope": "simulation posture/load-local MIMO bank plus known governor and synthetic transport; not globally identified real hardware",
+  "limitation": "No hardware UART data, no unseen-load guarantee, no automatic mode selector. Do not deploy these matrices as production feedback without separate control checks."
+}

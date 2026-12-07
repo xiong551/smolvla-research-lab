@@ -1,0 +1,347 @@
+{
+  "user_date": "2026-12-07 America/Phoenix",
+  "version": "varied-demonstrations-v1",
+  "cases": [
+    {
+      "seed": 2026120751,
+      "split": "train",
+      "cube_xyz": [
+        0.225,
+        0.03,
+        0.76
+      ],
+      "cube_yaw_deg": -15.0,
+      "home_q_rad": [
+        -0.04,
+        -0.525,
+        0.615,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120752,
+      "split": "train",
+      "cube_xyz": [
+        0.225,
+        0.03,
+        0.76
+      ],
+      "cube_yaw_deg": 15.0,
+      "home_q_rad": [
+        0.04,
+        -0.475,
+        0.585,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120753,
+      "split": "train",
+      "cube_xyz": [
+        0.24,
+        0.03,
+        0.76
+      ],
+      "cube_yaw_deg": -15.0,
+      "home_q_rad": [
+        -0.04,
+        -0.525,
+        0.615,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120754,
+      "split": "train",
+      "cube_xyz": [
+        0.24,
+        0.03,
+        0.76
+      ],
+      "cube_yaw_deg": 15.0,
+      "home_q_rad": [
+        0.04,
+        -0.475,
+        0.585,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120755,
+      "split": "train",
+      "cube_xyz": [
+        0.255,
+        0.03,
+        0.76
+      ],
+      "cube_yaw_deg": -15.0,
+      "home_q_rad": [
+        -0.04,
+        -0.525,
+        0.615,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120756,
+      "split": "train",
+      "cube_xyz": [
+        0.255,
+        0.03,
+        0.76
+      ],
+      "cube_yaw_deg": 15.0,
+      "home_q_rad": [
+        0.04,
+        -0.475,
+        0.585,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120757,
+      "split": "train",
+      "cube_xyz": [
+        0.225,
+        0.06,
+        0.76
+      ],
+      "cube_yaw_deg": -15.0,
+      "home_q_rad": [
+        -0.04,
+        -0.525,
+        0.615,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120758,
+      "split": "train",
+      "cube_xyz": [
+        0.225,
+        0.06,
+        0.76
+      ],
+      "cube_yaw_deg": 15.0,
+      "home_q_rad": [
+        0.04,
+        -0.475,
+        0.585,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120759,
+      "split": "train",
+      "cube_xyz": [
+        0.24,
+        0.06,
+        0.76
+      ],
+      "cube_yaw_deg": -15.0,
+      "home_q_rad": [
+        -0.04,
+        -0.525,
+        0.615,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120760,
+      "split": "train",
+      "cube_xyz": [
+        0.24,
+        0.06,
+        0.76
+      ],
+      "cube_yaw_deg": 15.0,
+      "home_q_rad": [
+        0.04,
+        -0.475,
+        0.585,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120761,
+      "split": "train",
+      "cube_xyz": [
+        0.255,
+        0.06,
+        0.76
+      ],
+      "cube_yaw_deg": -15.0,
+      "home_q_rad": [
+        -0.04,
+        -0.525,
+        0.615,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120762,
+      "split": "train",
+      "cube_xyz": [
+        0.255,
+        0.06,
+        0.76
+      ],
+      "cube_yaw_deg": 15.0,
+      "home_q_rad": [
+        0.04,
+        -0.475,
+        0.585,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120763,
+      "split": "validation",
+      "cube_xyz": [
+        0.2325,
+        0.0425,
+        0.76
+      ],
+      "cube_yaw_deg": -8.0,
+      "home_q_rad": [
+        0.0,
+        -0.5,
+        0.6,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120764,
+      "split": "validation",
+      "cube_xyz": [
+        0.2475,
+        0.0425,
+        0.76
+      ],
+      "cube_yaw_deg": 0.0,
+      "home_q_rad": [
+        0.0,
+        -0.5,
+        0.6,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120765,
+      "split": "validation",
+      "cube_xyz": [
+        0.24,
+        0.0525,
+        0.76
+      ],
+      "cube_yaw_deg": 8.0,
+      "home_q_rad": [
+        0.0,
+        -0.5,
+        0.6,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120766,
+      "split": "test",
+      "cube_xyz": [
+        0.2175,
+        0.045,
+        0.76
+      ],
+      "cube_yaw_deg": -22.0,
+      "home_q_rad": [
+        0.0,
+        -0.5,
+        0.6,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120767,
+      "split": "test",
+      "cube_xyz": [
+        0.2625,
+        0.045,
+        0.76
+      ],
+      "cube_yaw_deg": 0.0,
+      "home_q_rad": [
+        0.0,
+        -0.5,
+        0.6,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "seed": 2026120768,
+      "split": "test",
+      "cube_xyz": [
+        0.24,
+        0.0675,
+        0.76
+      ],
+      "cube_yaw_deg": 22.0,
+      "home_q_rad": [
+        0.0,
+        -0.5,
+        0.6,
+        0.0,
+        0.5,
+        0.0
+      ]
+    }
+  ],
+  "purpose": "expand teacher demonstrations before training; fixed 18 scenarios",
+  "policy": "cube-yaw-aligned-grasp-candidates-v1",
+  "physical_gpus": [
+    0,
+    1
+  ],
+  "first_two_training_cases_are_integration_checks": true,
+  "no_tuning_from_validation_test": true,
+  "freeze_all_scenarios_before_running": true,
+  "controller_gains_unchanged": true,
+  "failures_preserved": true,
+  "no_model_training": true,
+  "no_real_robot": true,
+  "new_targets_or_recovery_not_in_this_batch": true,
+  "scope": "fixed tray/camera; changed object XY/yaw and initial arm posture; no recovery expert",
+  "rule": "completed seed/control/initial-condition keys are reused, irrespective of success; no first-failure early termination for data collection",
+  "data_split_rule": "entire preregistered layouts and episodes remain in the assigned split"
+}

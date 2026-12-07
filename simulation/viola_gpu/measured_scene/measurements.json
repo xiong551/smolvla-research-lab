@@ -1,0 +1,23 @@
+{
+  "date_user_timezone": "2026-12-07 America/Phoenix",
+  "box_outer_size_m": [0.12, 0.215, 0.068],
+  "box_size_basis": "outer_dimensions_including_panels_confirmed_by_user",
+  "cube_size_m": 0.04,
+  "camera_height_above_table_m": 0.64,
+  "camera_angle_triangle": {
+    "hypotenuse_m": 0.30,
+    "horizontal_offset_from_plumb_m": 0.18,
+    "interpretation": "angle_ratio_only_not_full_camera_to_table_distance_confirmed_by_user"
+  },
+  "retained_assumptions": {
+    "wall_and_floor_thickness_m": 0.0025,
+    "compartments": 3,
+    "partition_axis": 1,
+    "partition_spacing": "equal_free_width",
+    "cube_mass_kg": 0.025,
+    "camera_azimuth": "retain_previous_camera_to_look_at_horizontal_direction",
+    "camera_roll_and_fov": "retain_previous_values",
+    "look_at_xy": "retain_previous_composition_target",
+    "table_robot_and_object_xy": "retain_previous_values"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "review_date": "2026-12-07",
+  "lerobot": {
+    "repository": "https://github.com/huggingface/lerobot",
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/huggingface/lerobot/45cca1a6ba368cf29cc8b4e0f49a1db875d15f61/src/lerobot/policies/smolvla/configuration_smolvla.py",
+        "file": "configuration_smolvla.py",
+        "sha256": "A6DF6A6B513D76B5369CD333A04EFE7A1D31939B0200570424807961CFFD9A89"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/huggingface/lerobot/45cca1a6ba368cf29cc8b4e0f49a1db875d15f61/src/lerobot/policies/smolvla/modeling_smolvla.py",
+        "file": "modeling_smolvla.py",
+        "sha256": "919CB4223E337067D6728D03D10D6CA730B65ADB0CD59969AC25E11F900929AB"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/huggingface/lerobot/45cca1a6ba368cf29cc8b4e0f49a1db875d15f61/src/lerobot/policies/smolvla/processor_smolvla.py",
+        "file": "processor_smolvla.py",
+        "sha256": "B28E31C7B97C564EDC6AD1AABE451FB59931B406FF7A6ED1FDFF9D1AF365D7EC"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/huggingface/lerobot/45cca1a6ba368cf29cc8b4e0f49a1db875d15f61/src/lerobot/policies/smolvla/smolvlm_with_expert.py",
+        "file": "smolvlm_with_expert.py",
+        "sha256": "7A97D06B9AEB83D0F4A2990B32AEC5086D38613FEB2B39DD59105C9DC2F57141"
+      }
+    ],
+    "revision": "45cca1a6ba368cf29cc8b4e0f49a1db875d15f61"
+  },
+  "smolvla_base": {
+    "repository": "lerobot/smolvla_base",
+    "config_url": "https://huggingface.co/lerobot/smolvla_base/resolve/main/config.json",
+    "sha256": "650584B56C104720F7A3C91D1EC6BEC9E8DE8AC11E60C92BA2FA82D93EDA147D",
+    "revision": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6"
+  },
+  "robot_assets": {
+    "repository": "https://github.com/Seeed-Projects/fashionstar-starai-arm-ros2",
+    "revision": "be498c0034f30bfbe1ceacafeb773ffd95309a69",
+    "bundled": false,
+    "package_license_field_seen": "TODO: License declaration"
+  },
+  "trained_policy_source": "https://github.com/ggggggxy111/smolvla-starai-model/releases/tag/exp1-spatial90-v1",
+  "checkpoint_bundled": false,
+  "historical_environment": {
+    "python": "3.12.4",
+    "mujoco": "3.5.0",
+    "mujoco_warp": "3.5.0.2",
+    "warp": "1.11.0",
+    "torch": "2.7.1",
+    "cuda_runtime": "12.6",
+    "gpu": "RTX 4090"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "stage": "initial_screening",
+  "highlighted_families": [
+    "F02",
+    "F08"
+  ],
+  "results": [
+    {
+      "family": "F01",
+      "category": "轻度双相机剪枝与短执行前缀",
+      "successes": 3,
+      "episodes": 5,
+      "success_rate": 0.6,
+      "status": "initial_screening_recorded"
+    },
+    {
+      "family": "F02",
+      "category": "轻度双相机剪枝与少步积分",
+      "successes": 6,
+      "episodes": 6,
+      "success_rate": 1.0,
+      "status": "initial_screening_recorded"
+    },
+    {
+      "family": "F03",
+      "category": "双相机剪枝、少步积分与短前缀",
+      "successes": 0,
+      "episodes": 1,
+      "success_rate": 0.0,
+      "status": "initial_screening_recorded"
+    },
+    {
+      "family": "F04",
+      "category": "固定配额剪枝与编译",
+      "successes": null,
+      "episodes": null,
+      "success_rate": null,
+      "status": "planned"
+    },
+    {
+      "family": "F05",
+      "category": "固定配额剪枝、短前缀与编译",
+      "successes": null,
+      "episodes": null,
+      "success_rate": null,
+      "status": "planned"
+    },
+    {
+      "family": "F06",
+      "category": "分相机集中度与动态剪枝",
+      "successes": 3,
+      "episodes": 4,
+      "success_rate": 0.75,
+      "status": "initial_screening_recorded"
+    },
+    {
+      "family": "F07",
+      "category": "动态剪枝与短执行前缀",
+      "successes": 0,
+      "episodes": 1,
+      "success_rate": 0.0,
+      "status": "initial_screening_recorded"
+    },
+    {
+      "family": "F08",
+      "category": "运动窗口与保护性剪枝开关",
+      "successes": 6,
+      "episodes": 6,
+      "success_rate": 1.0,
+      "status": "initial_screening_recorded"
+    },
+    {
+      "family": "F09",
+      "category": "运动门控剪枝与自适应执行前缀",
+      "successes": 3,
+      "episodes": 4,
+      "success_rate": 0.75,
+      "status": "initial_screening_recorded"
+    },
+    {
+      "family": "F10",
+      "category": "运动保护、动态视觉预算与自适应生成/执行",
+      "successes": 3,
+      "episodes": 4,
+      "success_rate": 0.75,
+      "status": "initial_screening_recorded"
+    }
+  ]
+}

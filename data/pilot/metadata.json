@@ -1,0 +1,60 @@
+{
+  "status": "pilot_export_complete",
+  "version": "viola-control-dataset-v1",
+  "source_plan_sha256": "95c7354251e708ccd59940cb972f595b9610d359563f312ff5541a1ba8b9d0d9",
+  "physics_episodes_replayed_not_rerun": 7,
+  "new_physics_episodes_during_export": 0,
+  "source_complete_episodes": 7,
+  "positive_samples": 23,
+  "negative_or_audit_samples": 4,
+  "quarantined_identical_inputs": 0,
+  "samples_by_split": {
+    "train": 7,
+    "validation": 8,
+    "test": 8
+  },
+  "labels_by_token": {
+    "<GRASP>": 6,
+    "<TRANSFER>": 6,
+    "<PLACE>": 5,
+    "<STOP>": 6
+  },
+  "maximum_saved_observation_error": 0.0,
+  "maximum_render_assignment_error": 0.0,
+  "render_wall_seconds": 2.4559601079672575,
+  "physical_gpu": 1,
+  "image_shape": [
+    480,
+    640,
+    3
+  ],
+  "image_contains": "raw RGB camera; no overlays or phase/status labels",
+  "state_layout": [
+    "q1_rad",
+    "q2_rad",
+    "q3_rad",
+    "q4_rad",
+    "q5_rad",
+    "q6_rad",
+    "left_finger_m",
+    "right_finger_m"
+  ],
+  "goal_frame": "robot_base",
+  "world_to_base_translation_m": [
+    0.0,
+    0.0,
+    -0.72
+  ],
+  "labels_are_requested_reference_not_eventual_actual_pose": true,
+  "split_rule": "preregistered whole episodes; shared exact initial layout forbidden across splits; not random frames",
+  "model_training_started": false,
+  "real_robot_connected": false,
+  "limitations": [
+    "pilot data for interface verification, not sufficient evidence of training coverage",
+    "fixed scene/camera and only millimetre position changes",
+    "single fixed grasp-transfer-place sequence allows sequence shortcuts",
+    "no VLA fallback or automatic recovery expert demonstrated",
+    "real robot and language-vocabulary token generation remain separate work"
+  ],
+  "not_native_unmodified_lerobot_action_dataset": true
+}

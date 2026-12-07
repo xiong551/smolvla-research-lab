@@ -1,0 +1,82 @@
+{
+  "status": "complete",
+  "user_date_timezone": "2026-12-07 America/Phoenix",
+  "source_version": "viola-integrated-control-3cf473daf883",
+  "request": "完成新辨识模型的控制接入、参数筛选与闭环验证，只留结构化数据",
+  "default_controller": {
+    "label": "legacy",
+    "method": "lqr",
+    "input_weight": 0.04,
+    "model_id": "EXP1-MEASURED-LQR-RG-bfaba819f4ae",
+    "validation_result": "viola_gpu_20261205/results/integrated_control_20261207_comparison.json",
+    "simulation_only": true,
+    "entry_point": "control_integrated/rollout.py",
+    "seed_registry": "control_integrated/seed-model-registry.snapshot.json",
+    "note": "Reuses completed seed/configuration records. Does not connect a physical robot."
+  },
+  "new_candidate": "EXP1-FULLCHAIN-LQR-cdac3fd7c44f",
+  "development_episodes": 5,
+  "paired_validation_episodes": 6,
+  "seeds": [
+    2026120506,
+    2026120711,
+    2026120712,
+    2026120713
+  ],
+  "aggregate": {
+    "legacy_mean_success": 1,
+    "candidate_mean_success": 1,
+    "legacy_mean_sim_seconds": 9.625666666666667,
+    "candidate_mean_sim_seconds": 9.625666666666667,
+    "sim_seconds_reduction_percent": 0.0,
+    "legacy_mean_wall_seconds": 14.600023881997913,
+    "candidate_mean_wall_seconds": 18.039492052358884,
+    "wall_seconds_reduction_percent": -23.55796263184129,
+    "legacy_mean_jerk_rms": 32.63072840733841,
+    "candidate_mean_jerk_rms": 29.16211637634082,
+    "jerk_rms_reduction_percent": 10.62989458187371,
+    "legacy_success_count": 3,
+    "candidate_success_count": 3,
+    "episodes_per_controller": 3,
+    "candidate_mean_model_active_fraction": 0.03702762792945077
+  },
+  "default_changed": false,
+  "limitation": "Only about 3.7% of validation feedback blocks used the new local identified model; no held-model feedback activation in these VLA tasks.",
+  "no_charts_generated": true,
+  "no_real_robot_connected": true,
+  "own_gpu_processes_after": [],
+  "registry_unique_complete_keys": 120,
+  "registry_total_historical_observations": 134,
+  "entry_points": {
+    "rollout": "control_integrated/rollout.py",
+    "usage": "control_integrated/usage.json",
+    "selection": "control_integrated/selection.json",
+    "current": "control_integrated/current_controller.json"
+  },
+  "evidence": {
+    "independent_controller_math": "results/integrated_control_20261207_math_v1.json",
+    "execution_diagnostics": "results/integrated_control_20261207_diagnostic_v2/summary.json",
+    "development": "results/integrated_control_20261207_development_v1/summary.json",
+    "paired_validation": "results/integrated_control_20261207_validation_v1/summary.json",
+    "comparison": "results/integrated_control_20261207_comparison.json",
+    "raw_delivery_checks": "results/integrated_control_20261207_delivery_checks.json",
+    "runtime_after": "results/integrated_control_20261207_runtime_after.json"
+  },
+  "formats": {
+    "conditions_and_results": "JSON",
+    "each_action_and_feedback": "JSONL",
+    "1ms_physics_and_commands": "NPZ"
+  },
+  "local_root": "simulation/viola_gpu",
+  "remote_root": "simulation/viola_gpu",
+  "dependencies": "Existing GPU Viola assets, experiment-one weights and pinned venv; no retraining or dependency upgrades",
+  "source_sha256": {
+    "control_integrated/controller.py": "cfb95d91bb8697ae9e4a1aa8cdfeb8455125dd53fa1029ec865caa452e2aa4b0",
+    "control_integrated/executor.py": "918d5e68d3beb84ea950d5ce78ec80a519dd3a331654ec49ae6f5fba1436a28e",
+    "control_integrated/finalize.py": "6f5f9c580891985d8e568f7835c047671d76c3dd774fe118c377a92c9b900e93",
+    "control_integrated/register_local.py": "eebab5a212e66c00c0c078a1bd4538703f967ee8a00469859e1fcfd724ce3312",
+    "control_integrated/rollout.py": "26413bb9d73e1532555e085f986ebfc2a3acff71209deeb813f938eab550f622",
+    "control_integrated/run.py": "f549880852ea6021125443f23747745dcc726ec8792848f3abcee34a68f3dcf1",
+    "control_integrated/verify.py": "d00423447b999858ec39ca28a2e4ba2c3b006246650364d91a59c7ac23f795ab"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "checks": {
+    "rollout_formula_matches_recursive_reference": true,
+    "train_validation_seeds_disjoint": true,
+    "every_included_payload_segment_clear_of_static_environment": true,
+    "local_servo_state_matrices_stable": true,
+    "delays_recovered_from_training_streams": true,
+    "known_smoother_regeneration_checks": true
+  },
+  "recursive_vs_closed_form_max_difference": 1.0030171138097899e-14,
+  "payload_clearance_checks": [
+    {
+      "segment": "held25_lift_d000_train",
+      "minimum_static_environment_clearance_m": 0.01626500650529695,
+      "sample_interval_seconds": 0.067,
+      "clearance_method": "4cm cube enclosing sphere vs every static collision box",
+      "all_logged_samples_clear": true
+    },
+    {
+      "segment": "held25_lift_d000_validation",
+      "minimum_static_environment_clearance_m": 0.02552222337659428,
+      "sample_interval_seconds": 0.067,
+      "clearance_method": "4cm cube enclosing sphere vs every static collision box",
+      "all_logged_samples_clear": true
+    },
+    {
+      "segment": "held25_lift_d020_train",
+      "minimum_static_environment_clearance_m": 0.014411445034044831,
+      "sample_interval_seconds": 0.067,
+      "clearance_method": "4cm cube enclosing sphere vs every static collision box",
+      "all_logged_samples_clear": true
+    },
+    {
+      "segment": "held25_lift_d020_validation",
+      "minimum_static_environment_clearance_m": 0.026120204670720626,
+      "sample_interval_seconds": 0.067,
+      "clearance_method": "4cm cube enclosing sphere vs every static collision box",
+      "all_logged_samples_clear": true
+    },
+    {
+      "segment": "held25_lift_d067_train",
+      "minimum_static_environment_clearance_m": 0.015599015434199094,
+      "sample_interval_seconds": 0.067,
+      "clearance_method": "4cm cube enclosing sphere vs every static collision box",
+      "all_logged_samples_clear": true
+    },
+    {
+      "segment": "held25_lift_d067_validation",
+      "minimum_static_environment_clearance_m": 0.025712802338944123,
+      "sample_interval_seconds": 0.067,
+      "clearance_method": "4cm cube enclosing sphere vs every static collision box",
+      "all_logged_samples_clear": true
+    }
+  ],
+  "naive_reference_checks": [
+    {
+      "horizon_seconds": 0.067,
+      "hold_rmse_deg": 0.45650506200359225,
+      "delivered_reference_rmse_deg": 0.2825327026189355,
+      "delivered_reference_note": "Privileged exact delivered reference baseline, not a blind hardware predictor"
+    },
+    {
+      "horizon_seconds": 0.335,
+      "hold_rmse_deg": 1.8646184255992817,
+      "delivered_reference_rmse_deg": 0.28304265216272606,
+      "delivered_reference_note": "Privileged exact delivered reference baseline, not a blind hardware predictor"
+    },
+    {
+      "horizon_seconds": 0.67,
+      "hold_rmse_deg": 2.685585885933258,
+      "delivered_reference_rmse_deg": 0.28356104602768956,
+      "delivered_reference_note": "Privileged exact delivered reference baseline, not a blind hardware predictor"
+    }
+  ],
+  "scope": "Local saved-model numerical checks and sampled geometry evidence, no new model task test"
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "source_version": "viola-control-data-b7218dff616d",
+  "scope": "pre-training simulation/control-data platform",
+  "implemented": [
+    "shared command contract and feedback",
+    "frozen three-stage LQR skill backend",
+    "automatic teacher collection and completed-key reuse",
+    "saved-state camera replay",
+    "causal command/goal supervision",
+    "episode/layout splits",
+    "PyTorch data reader",
+    "data/source/trace verification"
+  ],
+  "model_training_started": false,
+  "real_robot_connected": false,
+  "uses_VLA_in_this_pipeline": false,
+  "new_live_trials": [
+    {
+      "seed": 2026120741,
+      "combination_key": "VIOLA-AUTO3-LQR-b51100d99cf2|2026120741",
+      "success": false,
+      "termination": "released object did not satisfy original placement checker",
+      "control_steps": 366,
+      "simulated_episode_seconds": 24.522000000000002,
+      "pipeline_wall_seconds": 163.14700109837577
+    },
+    {
+      "seed": 2026120742,
+      "combination_key": "VIOLA-AUTO3-LQR-b51100d99cf2|2026120742",
+      "success": true,
+      "termination": "original_environment_success_after_grasp_transfer_place",
+      "control_steps": 373,
+      "simulated_episode_seconds": 24.991000000000003,
+      "pipeline_wall_seconds": 176.5475840009749
+    }
+  ],
+  "new_physics_trials": 2,
+  "successes": 1,
+  "failures": 1,
+  "historical_source_replays_without_physics": 5,
+  "dataset": {
+    "metadata": "results/control_dataset_20261207_pilot_v1/metadata.json",
+    "positive_samples": 23,
+    "negative_or_audit_samples": 4,
+    "samples_by_split": {
+      "train": 7,
+      "validation": 8,
+      "test": 8
+    },
+    "labels_by_token": {
+      "<GRASP>": 6,
+      "<TRANSFER>": 6,
+      "<PLACE>": 5,
+      "<STOP>": 6
+    }
+  },
+  "all_required_checks_passed": true,
+  "registry_unique_keys": 139,
+  "registry_historical_observations": 153,
+  "own_gpu_processes_after": [],
+  "automatic_idle_guard_active": true,
+  "entry": "control_dataset/prepare.py",
+  "usage": "control_dataset/usage.json",
+  "README": "control_dataset/README.md",
+  "evidence": {
+    "platform_checks": "results/control_dataset_20261207_platform_checks.json",
+    "dataset_checks": "results/control_dataset_20261207_pilot_v1/validation.json",
+    "runtime_after": "results/control_dataset_20261207_runtime_after.json",
+    "source_version": "control_dataset/source_version.json"
+  },
+  "limitations": [
+    "pilot data for interface verification, not sufficient evidence of training coverage",
+    "fixed scene/camera and only millimetre position changes",
+    "single fixed grasp-transfer-place sequence allows sequence shortcuts",
+    "no VLA fallback or automatic recovery expert demonstrated",
+    "real robot and language-vocabulary token generation remain separate work"
+  ],
+  "no_charts": true
+}
